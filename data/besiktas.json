@@ -7,7 +7,7 @@
   "a": "#FFFFFF",
   "b": "#111111"
  },
- "guncellendi": "2026-11-26",
+ "guncellendi": "2026-11-28",
  "bilet": {
   "fiyat": 50,
   "yazi": "Deplasman tribünü biletleri kulüp üzerinden satılır. UEFA'nın deplasman bileti tavanı 2025-26'da 50 €'du; bu sezonun tavanını kulübün duyurusundan teyit et. İkinci el sitelerde fiyatlar çok daha yüksek ve deplasman tribününe giriş garanti değil.",
@@ -16,9 +16,9 @@
  "robot": {
   "aciklama": "scripts/deplasman-fiyat.mjs: yaklaşan maçların uçak + otel (+ tren) fiyatını 2 günde bir günceller.",
   "her_kac_gun": 2,
-  "son_arama": "2026-11-26",
+  "son_arama": "2026-11-28",
   "butce_payi_usd": 5,
-  "son_maliyet_usd": 0.02
+  "son_maliyet_usd": 0.05
  },
  "bagimsiz": "Bağımsız bir seyahat planlayıcısıyız; Beşiktaş Jimnastik Kulübü ile resmî bir bağımız yoktur. Kulüp adı yalnızca maç bilgisini belirtmek için kullanılır.",
  "maclar": [
@@ -45,25 +45,31 @@
    ],
    "ucus": {
     "oneri": {
-     "fiyat": 142,
-     "havayolu": "Pegasus",
+     "fiyat": 150,
+     "havayolu": "AJet",
      "aktarma": 0,
      "havalimani": "Köln/Bonn (CGN)",
-     "gidis": "Çarşamba SAW 22:20 → CGN 23:45 (PC1013)",
+     "gidis": "Çarşamba SAW 21:40 → CGN 23:15 (VF91)",
      "donus": "Cuma CGN 11:25 → SAW 16:30"
     },
     "secenekler": [
      {
-      "fiyat": 142,
-      "havayolu": "Pegasus",
+      "fiyat": 150,
+      "havayolu": "AJet",
       "havalimani": "Köln/Bonn",
-      "not": "Çarşamba SAW 22:20 → CGN 23:45, Cuma 11:25 dönüş"
+      "not": "Çarşamba SAW 21:40 → CGN 23:15"
      },
      {
       "fiyat": 155,
-      "havayolu": "AJet",
+      "havayolu": "Pegasus",
       "havalimani": "Köln/Bonn",
-      "not": "Çarşamba SAW 21:40 → CGN 23:15, Cuma 15:55 dönüş"
+      "not": "Çarşamba SAW 22:20 → CGN 23:45"
+     },
+     {
+      "fiyat": 398,
+      "havayolu": "THY",
+      "havalimani": "Köln/Bonn",
+      "not": "Çarşamba IST 09:05 → CGN 10:30"
      }
     ],
     "seviye": "normal",
@@ -74,13 +80,13 @@
      "ad": "Excelsior Hotel Ernst",
      "kategori": "ikonik",
      "arama": "Excelsior Hotel Ernst Köln",
-     "toplam": 1260
+     "toplam": 1264
     },
     {
      "ad": "Hyatt Regency Köln",
      "kategori": "pahali",
      "arama": "Hyatt Regency Köln",
-     "toplam": 559
+     "toplam": 560
     },
     {
      "ad": "Dorint Hotel am Heumarkt",
@@ -100,26 +106,27 @@
      "ad": "25hours Hotel The Circle",
      "kategori": "konforlu",
      "arama": "25hours Hotel The Circle Köln",
-     "toplam": 480
+     "toplam": 480,
+     "eski": true
     },
     {
      "ad": "NH Collection Köln Mediapark",
      "kategori": "konforlu",
      "arama": "NH Collection Köln Mediapark",
-     "toplam": 475
+     "toplam": 499
     },
     {
      "ad": "Motel One Köln-Altstadt",
      "kategori": "ucuz",
      "arama": "Motel One Köln-Altstadt",
-     "toplam": null,
-     "eski": true
+     "toplam": 457
     },
     {
      "ad": "ibis Köln Centrum",
      "kategori": "ucuz",
      "arama": "ibis Köln Centrum",
-     "toplam": 342
+     "toplam": 342,
+     "eski": true
     }
    ],
    "trenler": [
@@ -328,16 +335,16 @@
    ],
    "butce": {
     "konforlu": {
-     "ucus": 142,
+     "ucus": 150,
      "transfer": 18,
-     "otel": 238,
+     "otel": 250,
      "bilet": 50,
      "ulasim": 8,
      "yemek": 120,
      "gezi": 20
     },
     "ucuz": {
-     "ucus": 142,
+     "ucus": 150,
      "transfer": 18,
      "otel": 171,
      "bilet": 50,
@@ -357,12 +364,12 @@
    "hikaye_not": "Ana sayfa hikâye görseli yapay zekâ ile üretildi (Higgsfield); bayraklar takım renklerinde, logosuz.",
    "uygun_plan": true,
    "uyarilar": [
-    "Dorint Hotel am Heumarkt (Lüks, 1402 €) üst sınıftaki Excelsior Hotel Ernst (İkonik, 1260 €) otelinden pahalı"
+    "Dorint Hotel am Heumarkt (Lüks, 1402 €) üst sınıftaki Excelsior Hotel Ernst (İkonik, 1264 €) otelinden pahalı"
    ],
    "foto_kaynak": "Unsplash · Florian Schmetz",
    "foto_alt": "Köln Katedrali ve Hohenzollern Köprüsü, Ren kıyısı",
    "foto_url": "https://unsplash.com/photos/BB2S2ZwOVpM",
-   "robot_son_arama": "2026-11-26"
+   "robot_son_arama": "2026-11-28"
   },
   {
    "id": "lefkosa",
