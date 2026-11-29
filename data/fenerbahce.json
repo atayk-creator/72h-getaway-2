@@ -3,7 +3,7 @@
  "takim": "Fenerbahçe",
  "slug": "fenerbahce",
  "turnuva": "UEFA Şampiyonlar Ligi 2026-27 · lig aşaması",
- "guncellendi": "2026-11-27",
+ "guncellendi": "2026-11-29",
  "bilet": {
   "fiyat": 50,
   "yazi": "Deplasman tribünü biletleri Fenerbahçe üzerinden satılır. UEFA'nın deplasman bileti tavanı 2025-26'da 50 €'du; bu sezonun tavanını kulübün duyurusundan teyit et. İkinci el sitelerde (Viagogo vb.) fiyatlar 170 €'dan başlıyor ve deplasman tribününe giriş garanti değil.",
@@ -401,7 +401,7 @@
     "konforlu": {
      "ucus": 168,
      "transfer": 30,
-     "otel": 345,
+     "otel": 335,
      "bilet": 50,
      "ulasim": 10,
      "yemek": 140,
@@ -410,7 +410,7 @@
     "ucuz": {
      "ucus": 168,
      "transfer": 30,
-     "otel": 155,
+     "otel": 138,
      "bilet": 50,
      "ulasim": 10,
      "yemek": 105,
@@ -803,37 +803,37 @@
       {
        "ad": "Hotel Sacher Wien",
        "kategori": "ikonik",
-       "toplam": 1385,
+       "toplam": 1654,
        "arama": "Hotel Sacher Vienna"
       },
       {
        "ad": "Park Hyatt Vienna",
        "kategori": "pahali",
-       "toplam": 1105,
+       "toplam": 1104,
        "arama": "Park Hyatt Vienna"
       },
       {
        "ad": "The Ritz-Carlton Vienna",
        "kategori": "pahali",
-       "toplam": 739,
+       "toplam": 728,
        "arama": "The Ritz-Carlton Vienna"
       },
       {
        "ad": "Hotel Kaiserhof Wien",
        "kategori": "konforlu",
-       "toplam": 281,
+       "toplam": 257,
        "arama": "Hotel Kaiserhof Wien"
       },
       {
        "ad": "Hotel MOTTO",
        "kategori": "konforlu",
-       "toplam": 490,
+       "toplam": 469,
        "arama": "Hotel MOTTO Vienna Mariahilfer Strasse"
       },
       {
        "ad": "Altstadt Vienna",
        "kategori": "konforlu",
-       "toplam": 424,
+       "toplam": 403,
        "arama": "Altstadt Vienna Hotel Neubau"
       },
       {
@@ -845,7 +845,7 @@
       {
        "ad": "Hotel Zipser",
        "kategori": "ucuz",
-       "toplam": 212,
+       "toplam": 230,
        "arama": "Hotel Zipser Vienna Josefstadt"
       }
      ]
@@ -868,7 +868,7 @@
       {
        "ad": "Park Inn by Radisson Linz",
        "kategori": "konforlu",
-       "toplam": 214,
+       "toplam": 213,
        "arama": "Park Inn by Radisson Linz"
       },
       {
@@ -881,12 +881,13 @@
        "ad": "Austria Classic Hotel Wolfinger",
        "kategori": "konforlu",
        "toplam": 195,
-       "arama": "Hotel Wolfinger Linz"
+       "arama": "Hotel Wolfinger Linz",
+       "eski": true
       },
       {
        "ad": "Hotel Schwarzer Bär",
        "kategori": "ucuz",
-       "toplam": 198,
+       "toplam": 165,
        "arama": "Hotel Schwarzer Bär Linz"
       },
       {
@@ -899,7 +900,8 @@
        "ad": "AMEDIA Hotel Linz",
        "kategori": "ucuz",
        "toplam": 96,
-       "arama": "AMEDIA Hotel Linz"
+       "arama": "AMEDIA Hotel Linz",
+       "eski": true
       }
      ]
     }
@@ -914,11 +916,8 @@
    "hikaye_video": "/img/hikaye/fenerbahce-linz.mp4",
    "hikaye_not": "Ana sayfa hikâye görseli yapay zekâ ile üretildi (Higgsfield); bayraklar takım renklerinde, logosuz.",
    "uygun_plan": true,
-   "uyarilar": [
-    "Hotel Schwarzer Bär (Uygun, 198 €) üst sınıftaki Hotel Schillerpark (Radisson) (Konforlu, 196 €) otelinden pahalı",
-    "Hotel Schwarzer Bär (Uygun, 198 €) üst sınıftaki Austria Classic Hotel Wolfinger (Konforlu, 195 €) otelinden pahalı"
-   ],
-   "robot_son_arama": "2026-11-27"
+   "uyarilar": [],
+   "robot_son_arama": "2026-11-29"
   },
   {
    "id": "madrid",
@@ -1202,9 +1201,9 @@
  "robot": {
   "aciklama": "scripts/deplasman-fiyat.mjs: yaklaşan maçların uçak + otel fiyatını günceller (2 günde bir). Kişi başı bütçenin uçak ve otel kalemleri buradan hesaplanır; diğer kalemler elle.",
   "her_kac_gun": 2,
-  "son_arama": "2026-11-27",
+  "son_arama": "2026-11-29",
   "butce_payi_usd": 5,
-  "son_maliyet_usd": 0.04
+  "son_maliyet_usd": 0.06
  },
  "bagimsiz": "Bağımsız bir seyahat planlayıcısıyız; Fenerbahçe Spor Kulübü ile resmî bir bağımız yoktur. Kulüp adı yalnızca maç bilgisini belirtmek için kullanılır.",
  "renk": {
