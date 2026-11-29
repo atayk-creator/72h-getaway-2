@@ -403,13 +403,13 @@ export function etkinlikPlan(E, { SITE, slugify }) {
       q: [u.kalkis, u.varis], k: "live", kay: `${u.kaynak} · ${kisaOlcum}`, tam: EKONOMIK.test(u.havayolu) ? 0 : 1 };
     return { ...r, ...havayoluLink({ ...r, hy0: u.havayolu }, E.gidis, E.donus) };
   }).sort((a, b) => a.pp - b.pp);
-  const otel = (E.otel || []).map((o) => ({ id: slugify(o.ad), ad: o.ad, kat: "uygun", tot: o.eur_toplam, oda: o.oda, not: o.not || "", q: o.arama || o.ad, kay: `${o.kaynak} · ${kisaOlcum} ölçümü`, dt: o.yazi + (o.not ? ` · ${o.not}` : "") }));
+  const otel = (E.otel || []).map((o) => ({ id: slugify(o.ad), ad: o.ad, kat: "uygun", tot: o.tl_toplam != null ? o.tl_toplam / kur : o.eur_toplam, totYazi: o.toplam_yazi || "", oda: o.oda, not: o.not || "", q: o.arama || o.ad, kay: `${o.kaynak} · ${o.olcum ? gunAy(o.olcum) : kisaOlcum} ölçümü`, dt: o.yazi + (o.not ? ` · ${o.not}` : "") }));
   const T = E.tren, B = E.bilet, Y = E.yemek_ulasim;
-  const transfer = T ? [{ id: "tren", ad: T.ad, dt: T.yazi, pp: chf(T.chf_kisi_tek_yon * 2), k: "off", url: T.url }] : [];
+  const transfer = T ? [{ id: "tren", ad: T.ad, dt: T.yazi, pp: chf(T.chf_kisi_toplam != null ? T.chf_kisi_toplam : T.chf_kisi_tek_yon * 2), k: "off", url: T.url }] : [];
   const bilet = B ? { ad: B.ad, kisa: B.kisa || "Bilet", grup: "Etkinlik bileti", dt: B.yazi, pp: chf(B.chf_kisi), ppYazi: `${B.chf_kisi} CHF`, k: "off", kay: "organizatörün sitesi", btn: B.btn || "Bilet sitesi", url: B.url } : null;
   const yemek = Y ? [{ id: "tahmin", ad: Y.ad, nm: `${Y.ad} · 3 gün`, dt: Y.yazi, pp: Y.eur_2kisi / 2, kay: "bizim tahminimiz" }] : [];
   const paket = { plan: { ad: "Videodaki", kat: "uygun", ucus: "enuygun", otel: otel.length ? otel[0].id : "", transfer: transfer.length ? "tren" : "", yemek: "tahmin", gezi: [] } };
-  const fiyatNot = `Fiyatlar ${olcumYazi}, ${E.olcum.saat} arasında ölçüldü; 1 € = ${String(kur).replace(".", ",")} TL, 1 € = ${String(E.kur.eurChf).replace(".", ",")} CHF (${E.kur.kaynak}). TL karşılıkları bu kurla sabit.`;
+  const fiyatNot = E.fiyat_not || `Fiyatlar ${olcumYazi}, ${E.olcum.saat} arasında ölçüldü; 1 € = ${String(kur).replace(".", ",")} TL, 1 € = ${String(E.kur.eurChf).replace(".", ",")} CHF (${E.kur.kaynak}). TL karşılıkları bu kurla sabit.`;
   return {
     yol, slug: `etkinlik-${E.id}`, url: SITE + yol, tur: "etkinlik", ad: E.etkinlik, ust: E.ust, kartAd: E.sehir,
     sehir: E.sehir, kisi: 2, kur, gun: gece(E.gidis, E.donus) + 1, baslik: E.baslik, giris: E.giris, foto: E.foto || "", fotoAlt: E.foto_alt || E.sehir, fotoKaynak: E.foto_kaynak || "",
