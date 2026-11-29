@@ -6,7 +6,8 @@
   var V = JSON.parse(el.textContent);
   var KUR = V.kur, K = V.kisi || 2, hi = 0, cur = "uygun", sel = null, selAd = "", dokundu = false;
   var $ = function (id) { return document.getElementById(id); };
-  var PAKETLER = ["uygun", "konforlu", "luks"];
+  var PAKETLER = V.paketler || ["uygun", "konforlu", "luks"]; /* etkinlik sayfası tek paketle gelebilir */
+  cur = PAKETLER[0];
   var ARROW = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>';
   var AY = ["Oca", "Şub", "Mar", "Nis", "May", "Haz", "Tem", "Ağu", "Eyl", "Eki", "Kas", "Ara"];
   var AYU = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"];
@@ -66,14 +67,14 @@
   function lines(s) {
     var h = H(), u = find(h.ucus, s.u), o = find(h.otel, s.o), t = find(V.transfer, s.t), y = find(V.yemek, s.y), L = [];
     if (u) L.push({ g: "ucus", nm: "Uçuş · " + u.ad, dt: u.dt + (u.pp != null ? " · " + u.pp + " € × " + K : " · fiyat sitede, toplama eklenmedi"), k: u.pp != null ? u.k || "live" : "est", kay: u.kay || "Google Flights", tl: u.pp != null ? kisiTl(u.pp) : 0, yok: u.pp == null, url: ucusLink(u), btn: "Uçuşa bak", alt: u.hy, altAd: u.hyAd });
-    if (o) L.push({ g: "otel", nm: "Otel · " + o.ad, dt: h.gece + " gece · çift kişilik oda" + (o.tot != null ? " · toplam " + Math.round(o.tot) + " €" : " · fiyat sitede, toplama eklenmedi"), k: o.tot != null ? "live" : "est", kay: o.kay || "Google Hotels", tl: o.tot != null ? o.tot * KUR : 0, yok: o.tot == null, url: bk(o.q), btn: "Oteli ayırt", alt: gh(o.q), altAd: "Google Hotels" });
-    if (V.bilet && s.bilet) L.push({ g: "bilet", nm: V.bilet.ad, dt: V.bilet.pp + " € × " + K + " · " + V.bilet.dt, k: V.bilet.k || "est", kay: V.bilet.kay || "tahmin", tl: kisiTl(V.bilet.pp), url: V.bilet.url, btn: V.bilet.btn || "Kulüp sitesi" });
+    if (o) L.push({ g: "otel", nm: "Otel · " + o.ad, dt: h.gece + " gece · " + (o.oda || "çift kişilik oda") + (o.tot != null ? " · toplam " + Math.round(o.tot) + " €" : " · fiyat sitede, toplama eklenmedi"), k: o.tot != null ? "live" : "est", kay: o.kay || "Google Hotels", tl: o.tot != null ? o.tot * KUR : 0, yok: o.tot == null, url: bk(o.q), btn: "Oteli ayırt", alt: gh(o.q), altAd: "Google Hotels" });
+    if (V.bilet && s.bilet) L.push({ g: "bilet", nm: V.bilet.ad, dt: (V.bilet.ppYazi || V.bilet.pp + " €") + " × " + K + " · " + V.bilet.dt, k: V.bilet.k || "est", kay: V.bilet.kay || "tahmin", tl: kisiTl(V.bilet.pp), url: V.bilet.url, btn: V.bilet.btn || "Kulüp sitesi" });
     var si = s.sehir && V.sehirIci ? V.sehirIci : null;
     if (t || si) {
       var ul = (t ? t.pp : 0) + (si ? si.pp : 0);
       L.push({ g: "ulasim", nm: "Ulaşım · " + (t ? t.ad + (si ? " + " + si.kisa : "") : si.ad), dt: (t ? t.dt : "") + (t && si ? " · " : "") + (si ? si.dt : ""), k: t ? t.k || "est" : si.k || "est", kay: (t ? t.k : si.k) === "off" ? "resmî site" : "tahmin", tl: kisiTl(ul), url: t ? t.url : si.url, btn: t ? "Bilet al" : "Bilgi", alt: t && si ? si.url : null, altAd: si ? si.kisa : "" });
     }
-    if (y) L.push({ g: "yemek", nm: "Yemek · " + y.ad + " · " + V.gun + " gün", dt: y.dt + " · kişi başı " + y.pp + " €", k: "est", kay: "şehir ortalaması", tl: kisiTl(y.pp), url: yemekLink(), btn: "Masa ayırt" });
+    if (y) L.push({ g: "yemek", nm: y.nm || "Yemek · " + y.ad + " · " + V.gun + " gün", dt: y.dt + " · kişi başı " + y.pp + " €", k: "est", kay: y.kay || "şehir ortalaması", tl: kisiTl(y.pp), url: yemekLink(), btn: "Masa ayırt" });
     var gz = (V.gezi || []).filter(function (g) { return s.g[g.id]; }), gp = 0, unp = [];
     gz.forEach(function (g) { if (g.pp) gp += g.pp; if (g.pp === null) unp.push(g.ad); });
     if (gz.length) L.push({ g: "gezi", nm: "Gezi · " + gz.map(function (g) { return g.ad; }).join(", "), dt: unp.length ? unp.join(", ") + ": fiyat sitede, toplama eklenmedi" : gp ? "giriş ücretleri" : "ücretsiz", k: gp ? "off" : unp.length ? "est" : "free", kay: "resmî site", tl: kisiTl(gp), url: gz[0].url, btn: "Biletler", multi: gz });

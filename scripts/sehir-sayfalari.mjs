@@ -6,7 +6,7 @@ import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { join, dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { renderTeamPage, renderRedirect, teamCard, renderDeplasmanIndex } from "./deplasman.mjs";
-import { planDosyalari } from "./plan-sayfalari.mjs";
+import { planDosyalari, etkinlikDosyalari } from "./plan-sayfalari.mjs";
 import { renderAnaSayfa, renderPlanimYer, renderSehirler, sekmeEki } from "./ana-sayfa.mjs";
 import { haritaVerisi } from "./harita.mjs";
 
@@ -614,6 +614,9 @@ export function generate({ root, today = process.env.BUGUN || todayIstanbul(), d
   // Yeni kalıp: plan dosyası (data/plan/<takim>-<mac>.json) olan maçların kendi sayfası
   const plan = planDosyalari({ root: root || ".", teams, models, d: data ? null : d, today, eurTry, esc, jsonLd, SITE, slugify, usableHotel, usableFlight, toEur });
   Object.assign(out, plan.dosyalar);
+  // Etkinlik sayfaları (data/etkinlik/<id>.json → /etkinlik/<id>/): elle girilmiş tek ölçüm
+  const etk = data ? { dosyalar: {}, yollar: [], liste: [] } : etkinlikDosyalari({ root: root || ".", today, esc, jsonLd, SITE, slugify });
+  Object.assign(out, etk.dosyalar);
   for (const t of teams) for (const m of t.maclar || []) { const pl = plan.liste.find((x) => x.takim === t.slug && x.mac === m.id); if (pl) m.plan_yol = pl.yol; }
   for (const t of teams) {
     out[`sehir/${t.slug}/index.html`] = renderTeamPage(t, { today, eurTry, esc, para, fmtTl, fmtEur, head, foot, SITE });
@@ -621,14 +624,14 @@ export function generate({ root, today = process.env.BUGUN || todayIstanbul(), d
   }
   out["deplasman/index.html"] = renderDeplasmanIndex(teams, { today, eurTry, esc, para, head, foot, SITE });
   out["sehir/index.html"] = renderIndexPage(models, today, teams.map((t) => teamCard(t, today, { esc, para, eurTry })));
-  const paths = ["/", "/sehirler/", "/hesapla.html", "/oteller.html", "/hakkinda.html", "/sehir/", "/deplasman/", ...teams.map((t) => `/sehir/${t.slug}/`), ...plan.yollar, ...models.map((m) => `/sehir/${m.slug}/`)];
+  const paths = ["/", "/sehirler/", "/hesapla.html", "/oteller.html", "/hakkinda.html", "/sehir/", "/deplasman/", ...teams.map((t) => `/sehir/${t.slug}/`), ...plan.yollar, ...etk.yollar, ...models.map((m) => `/sehir/${m.slug}/`)];
   out["sitemap.xml"] = renderSitemap(paths, today);
   out["data/vitrin.json"] = renderVitrin(models, today);
   if (!data) { // yeni ana sayfa ve kabuk sayfaları (yalnız gerçek depo üretiminde)
     // data/ana-sayfa.json > "harita": false yazılırsa ana sayfadaki harita kalkar
     const hrt = readJson(join(root || ".", "data/ana-sayfa.json"), {}).harita === false ? null : haritaVerisi(models, d.gezi, plan.liste);
     if (hrt) out["sehirler/harita.json"] = JSON.stringify(hrt.durak);
-    out["index.html"] = renderAnaSayfa({ models, d, today, eurTry, esc, jsonLd, SITE, root: root || ".", harita: hrt && hrt.nokta });
+    out["index.html"] = renderAnaSayfa({ models, d, today, eurTry, esc, jsonLd, SITE, root: root || ".", harita: hrt && hrt.nokta, etkinlikler: etk.liste });
     out["planim/index.html"] = renderPlanimYer({ esc, SITE, root: root || "." });
     out["sehirler/index.html"] = renderSehirler({ models, d, today, eurTry, esc, jsonLd, SITE, root: root || "." });
     // Eski kalıptaki liste sayfalarına alt sekme çubuğu

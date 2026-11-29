@@ -56,7 +56,7 @@ export function vitrinVerisi(models, d, today, eurTry) {
   return { haftalar, sehirler };
 }
 
-export function renderAnaSayfa({ models, d, today, eurTry, esc, jsonLd, SITE, root, harita = null }) {
+export function renderAnaSayfa({ models, d, today, eurTry, esc, jsonLd, SITE, root, harita = null, etkinlikler = [] }) {
   const V = vitrinVerisi(models, d, today, eurTry);
   const ayar = (() => { try { return JSON.parse(readFileSync(join(root, "data/ana-sayfa.json"), "utf8")); } catch { return {}; } })();
   const L = V.sehirler.filter((s) => s.t[0] != null).sort((a, b) => a.t[0] - b.t[0]), h0 = V.haftalar[0] || { g: today, kisa: "" };
@@ -123,7 +123,8 @@ ${harita ? haritaCss(root) + "\n" : ""}${ilk ? `<link rel="preload" as="image" h
 
 ${harita ? "  " + haritaBolumu(harita, { jsonLd, root }) + "\n\n" : ""}  <div class="kutular">
     <a class="kutu l" href="/sehir/noel/"><span>ARALIK</span><b>Noel pazarları</b></a>
-    <a class="kutu t" href="/deplasman/"><span>MAÇ + 72 SAAT</span><b>Deplasman</b></a>
+    <a class="kutu t" href="/deplasman/"><span>MAÇ + 72 SAAT</span><b>Deplasman</b></a>${etkinlikler.map((e) => `
+    <a class="kutu e" href="${esc(e.yol)}"><span>${esc(e.ust)}</span><b>${esc(e.kutu)}</b></a>`).join("")}
   </div>
 
   <section class="nasil" aria-labelledby="h-nasil">

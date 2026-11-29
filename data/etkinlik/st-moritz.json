@@ -1,0 +1,87 @@
+{
+  "aciklama": "Etkinlik sayfası (/etkinlik/<id>/), scripts/plan-sayfalari.mjs > etkinlikDosyalari üretir. Rakamlar elle girilmiş tek ölçümdür; robot güncellemez. TL karşılıkları 'kur' alanındaki ölçüm kuruyla sabit tutulur (video ve postla aynı rakam). Kaynak: 72h-code/uretim/p-20261127-2130-sm_st_moritz/fiyat_listesi_v1.txt (Yapım, 27 Kas 2026).",
+  "id": "st-moritz",
+  "etkinlik": "The I.C.E. St. Moritz",
+  "sehir": "St. Moritz",
+  "ulke": "İsviçre",
+  "yer": "St. Moritz Gölü",
+  "etkinlik_bas": "2027-01-29",
+  "etkinlik_bit": "2027-01-30",
+  "gidis": "2027-01-29",
+  "donus": "2027-01-31",
+  "ana_sayfa": { "ust": "OCAK 2027", "ad": "The I.C.E. St. Moritz" },
+  "olcum": { "tarih": "2026-11-27", "saat": "22:55–23:10" },
+  "kur": { "eurTry": 55.65, "eurChf": 0.9157, "kaynak": "72hgetaway.com/data.json, ECB, 27 Kas 2026" },
+  "toplam_tl": 99861,
+  "foto": "/img/sehir/st-moritz-ice.jpg",
+  "foto_alt": "St. Moritz'te donmuş gölün üstünde kırmızı klasik spor araba, arkada seyirciler ve karlı dağlar",
+  "foto_kaynak": "The I.C.E. St. Moritz, geçmiş yıllar (temsilî)",
+  "baslik": "The I.C.E. St. Moritz, 72 saatte",
+  "ust": "Etkinlik · The I.C.E. St. Moritz",
+  "giris": "The I.C.E. St. Moritz, 29–30 Ocak 2027: göl donunca klasik otomobiller buzun üstüne çıkıyor. Jüri en güzelini seçiyor, klasikler buzda tur atıyor, padokta hiper otomobiller sıralanıyor. Zürih'ten trenle, Bernina Express'in de geçtiği Landwasser viyadüğünün üstünden St. Moritz'e çıkılıyor. O hafta sonu St. Moritz'te otel odası kalmadığı için konaklama 15 km ötedeki Maloja'da.",
+  "bilgiler": [
+    ["Etkinlik", "29–30 OCAK 2027"],
+    ["Yer", "ST. MORITZ GÖLÜ"],
+    ["Kalış", "MALOJA · 15 KM"],
+    ["Kaçamak", "29–31 OCA · 2 GECE"]
+  ],
+  "uyari": {
+    "baslik": "Schengen vizesi gerekir.",
+    "yazi": "Vize ve bagaj toplama dahil değil. Etkinlik gölün buzuna ve havaya bağlıdır; gitmeden önce organizatörün sitesine bak:",
+    "link": "https://www.theicestmoritz.ch/",
+    "linkAd": "theicestmoritz.ch"
+  },
+  "ucus": [
+    {
+      "havayolu": "AJet", "kalkis": "SAW", "varis": "ZRH", "aktarma": 0,
+      "yazi": "Cuma 29 Oca 11:55 → 13:05 · aktarmasız · Pazar dönüş",
+      "eur_2kisi": 220, "kaynak": "Google Flights"
+    },
+    {
+      "havayolu": "Pegasus", "kalkis": "SAW", "varis": "ZRH", "aktarma": 0,
+      "yazi": "Cuma 29 Oca 08:40 kalkış · aktarmasız · Pazar dönüş",
+      "eur_2kisi": 268, "kaynak": "Google Flights"
+    }
+  ],
+  "otel": [
+    {
+      "ad": "Pra d'Sura, Maloja", "arama": "Pra d'Sura Maloja", "oda": "tek yatak odalı daire",
+      "yazi": "Daire · St. Moritz'e PostBus ile ~35 dk · Booking puanı 8,2",
+      "eur_toplam": 227, "kaynak": "Booking.com"
+    }
+  ],
+  "tren": {
+    "ad": "Tren · Zürih Havalimanı ↔ St. Moritz",
+    "yazi": "SBB, 2. sınıf, ~3 sa 23 dk · tam tarife kişi başı tek yön 84 CHF · Bernina Express panoramik vagonu dahil değil",
+    "chf_kisi_tek_yon": 84, "url": "https://www.sbb.ch/"
+  },
+  "bilet": {
+    "ad": "The I.C.E. bileti · Cumartesi", "kisa": "Bilet",
+    "yazi": "organizatörün sitesindeki fiyat; sitede yıl yazmıyor, 2027 için değişebilir",
+    "chf_kisi": 220, "url": "https://www.theicestmoritz.ch/ticket", "btn": "Bilet sitesi"
+  },
+  "yemek_ulasim": {
+    "ad": "Yemek + yerel ulaşım",
+    "yazi": "3 gün, Maloja–St. Moritz otobüsü dahil",
+    "eur_2kisi": 500
+  },
+  "plan": [
+    { "gun": "Cuma 29 Ocak · varış", "adimlar": [
+      ["11:55", "Sabiha Gökçen → Zürih", "AJet, aktarmasız, 13:05 varış"],
+      ["", "Zürih Havalimanı → St. Moritz", "SBB treni ~3 sa 23 dk, Landwasser viyadüğünden geçer"],
+      ["", "St. Moritz → Maloja", "PostBus ~35 dk, daireye yerleş"]
+    ] },
+    { "gun": "Cumartesi 30 Ocak · The I.C.E.", "adimlar": [
+      ["", "Maloja → St. Moritz", "PostBus ~35 dk"],
+      ["", "The I.C.E. · St. Moritz Gölü", "Zarafet yarışması, buzda tur atan klasikler, padokta hiper otomobiller"]
+    ] },
+    { "gun": "Pazar 31 Ocak · dönüş", "adimlar": [
+      ["", "Maloja → Zürih Havalimanı", "PostBus + SBB treni"],
+      ["", "Zürih → Sabiha Gökçen", "Dönüş uçuşu; saatini Google Flights'ta seç"]
+    ] }
+  ],
+  "plan_not": "Saatler yerel saat. Etkinliğin saat programı organizatörün sitesinde.",
+  "not": "Uçuş ve konaklama 27 Kasım 2026 ölçümü (Google Flights, Booking.com). Tren SBB tam tarifesi; bilet organizatörün sitesindeki fiyat (sitede yıl yazmıyor, 2027 için değişebilir). Yemek ve yerel ulaşım bizim tahminimiz. Almadan önce o sitede yeniden kontrol et.",
+  "title": "The I.C.E. St. Moritz 2027: 2 kişi 72 saatlik plan ve bütçe | 72h Getaway",
+  "description": "The I.C.E. St. Moritz (29–30 Ocak 2027) için İstanbul çıkışlı 2 kişilik 72 saatlik plan: uçuş, Zürih–St. Moritz treni, Maloja'da konaklama, etkinlik bileti; kalem kalem gerçek fiyat."
+}

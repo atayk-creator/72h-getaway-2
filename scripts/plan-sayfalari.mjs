@@ -3,7 +3,7 @@
 // Kalıp: css/plan.css + js/plan.js. Veri: takım dosyasındaki maç (data/<takim>.json) + elle bilgiler (data/plan/<slug>.json).
 // Bütün şehirler, deplasman maçları ve Noel şehirleri bu kalıpla üretilir; data/plan/<slug>.json isteğe bağlı elle bilgidir.
 // scripts/sehir-sayfalari.mjs çağırır.
-import { readFileSync } from "node:fs";
+import { readFileSync, readdirSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { join } from "node:path";
 
@@ -248,10 +248,12 @@ const UYARI_SVG = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" s
 /** Sayfa HTML'i. Görünüm, yönetim kurulunun deneme sayfasıyla aynıdır. */
 export function renderPlanPage(V, { esc, jsonLd, SITE, surum }) {
   const h0 = V.haftalar[0];
-  const veri = { ...V }; for (const k of ["title", "description", "giris", "bilgiler", "fotoAlt", "fotoKaynak", "ustLink", "takimYol", "takim", "planNot", "yol"]) delete veri[k];
+  const veri = { ...V }; for (const k of ["title", "description", "giris", "bilgiler", "fotoAlt", "fotoKaynak", "ustLink", "takimYol", "takim", "planNot", "yol", "etkinlikBas", "etkinlikBit", "yer", "ulke", "anaSayfa", "toplamTl"]) delete veri[k];
   const ld = { "@context": "https://schema.org", "@graph": [
     { "@type": "WebPage", "@id": V.url, url: V.url, name: V.title, description: V.description, inLanguage: "tr", isPartOf: { "@type": "WebSite", name: "72h Getaway", url: SITE + "/" } },
-    { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "72h Getaway", item: SITE + "/" }, { "@type": "ListItem", position: 2, name: V.ustLink.ad, item: SITE + V.ustLink.yol }, { "@type": "ListItem", position: 3, name: V.ad, item: V.url }] },
+    { "@type": "BreadcrumbList", itemListElement: (V.ustLink.yol === "/" ? [{ name: "72h Getaway", item: SITE + "/" }, { name: V.ad, item: V.url }] : [{ name: "72h Getaway", item: SITE + "/" }, { name: V.ustLink.ad, item: SITE + V.ustLink.yol }, { name: V.ad, item: V.url }]).map((x, i) => ({ "@type": "ListItem", position: i + 1, ...x })) },
+    ...(V.etkinlikBas ? [{ "@type": "Event", name: V.ad, startDate: V.etkinlikBas, endDate: V.etkinlikBit || V.etkinlikBas, eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+      location: { "@type": "Place", name: V.yer || V.sehir, address: { "@type": "PostalAddress", addressLocality: V.sehir, addressCountry: V.ulke || "" } } }] : []),
   ] };
   const gunler = V.plan.map((g) => `<div class="day"><h3>${esc(g.gun)}</h3><div class="stops">${g.duraklar.map((d) => `
       <div class="st"><span class="h">${esc(d[0] || "·")}</span><span>${esc(d[1])}${d[2] ? ` <span>· ${esc(d[2])}</span>` : ""}</span></div>`).join("")}
@@ -318,10 +320,8 @@ ${V.haftalar.length > 1 ? `<section id="takvim" aria-labelledby="h-tk">
     <span class="mono">1 · Hazır paketler</span>
     <h2>Seç, tıkla, al</h2>
   </div>
-  <div class="tabs seg" role="tablist" aria-label="Paket">
-    <button class="tab" role="tab" id="tab-uygun" data-p="uygun"><b>Uygun</b><span id="tp-uygun"></span></button>
-    <button class="tab" role="tab" id="tab-konforlu" data-p="konforlu"><b>Konforlu</b><span id="tp-konforlu"></span></button>
-    <button class="tab" role="tab" id="tab-luks" data-p="luks"><b>Lüks</b><span id="tp-luks"></span></button>
+  <div class="tabs seg" role="tablist" aria-label="Paket"${(V.paketler || []).length === 1 ? " hidden" : ""}>
+    ${(V.paketler || ["uygun", "konforlu", "luks"]).map((p) => `<button class="tab" role="tab" id="tab-${p}" data-p="${p}"><b>${esc(V.paket[p].ad)}</b><span id="tp-${p}"></span></button>`).join("\n    ")}
   </div>
 
   <div class="split" id="pk-split" aria-hidden="true"></div>
@@ -357,7 +357,7 @@ ${V.plan.length ? `<section id="plan">
   </div>` : `<section id="plan">`}
   <p class="hakkinda">${esc(V.giris)}</p>
   <p class="legal">${esc(V.yasal)} ${esc(V.fiyatNot)}</p>
-  <div class="site-foot">${V.tur === "sehir" ? "" : `<a href="${esc(V.takimYol)}">${esc(V.tur === "noel" ? "Tüm Noel şehirleri" : V.takim + " deplasmanları")}</a>`}<a href="/sehir/">Tüm şehirler</a><a href="/oteller.html">Otel fiyat takvimi</a><a href="/hesapla.html">Bütçe hesaplayıcı</a><a href="/hakkinda.html">Hakkında</a></div>
+  <div class="site-foot">${V.tur === "sehir" || !V.takimYol ? "" : `<a href="${esc(V.takimYol)}">${esc(V.tur === "noel" ? "Tüm Noel şehirleri" : V.takim + " deplasmanları")}</a>`}<a href="/sehir/">Tüm şehirler</a><a href="/oteller.html">Otel fiyat takvimi</a><a href="/hesapla.html">Bütçe hesaplayıcı</a><a href="/hakkinda.html">Hakkında</a></div>
 </section>
 </main>
 
@@ -392,6 +392,51 @@ ${V.plan.length ? `<section id="plan">
 </body>
 </html>
 `;
+}
+
+/** Etkinlik sayfası (data/etkinlik/<id>.json): elle girilmiş tek ölçüm, tek paket. TL karşılığı ölçüm kuruyla sabit (video/post ile aynı rakam). */
+export function etkinlikPlan(E, { SITE, slugify }) {
+  const yol = `/etkinlik/${E.id}/`, kur = E.kur.eurTry, chf = (x) => x / E.kur.eurChf; // CHF → €
+  const olcumYazi = `${gunAy(E.olcum.tarih, 1)} ${E.olcum.tarih.slice(0, 4)}`, kisaOlcum = gunAy(E.olcum.tarih);
+  const ucus = (E.ucus || []).map((u) => {
+    const r = { id: slugify(`${u.havayolu}-${u.kalkis}`), ad: `${u.havayolu} · ${u.kalkis} → ${u.varis === "ZRH" ? "Zürih" : u.varis}`, dt: u.yazi, pp: u.eur_2kisi / 2, ap: u.varis, kalkis: u.kalkis,
+      q: [u.kalkis, u.varis], k: "live", kay: `${u.kaynak} · ${kisaOlcum}`, tam: EKONOMIK.test(u.havayolu) ? 0 : 1 };
+    return { ...r, ...havayoluLink({ ...r, hy0: u.havayolu }, E.gidis, E.donus) };
+  }).sort((a, b) => a.pp - b.pp);
+  const otel = (E.otel || []).map((o) => ({ id: slugify(o.ad), ad: o.ad, kat: "uygun", tot: o.eur_toplam, oda: o.oda, q: o.arama || o.ad, kay: `${o.kaynak} · ${kisaOlcum}`, dt: o.yazi }));
+  const T = E.tren, B = E.bilet, Y = E.yemek_ulasim;
+  const transfer = T ? [{ id: "tren", ad: T.ad, dt: T.yazi, pp: chf(T.chf_kisi_tek_yon * 2), k: "off", url: T.url }] : [];
+  const bilet = B ? { ad: B.ad, kisa: B.kisa || "Bilet", grup: "Etkinlik bileti", dt: B.yazi, pp: chf(B.chf_kisi), ppYazi: `${B.chf_kisi} CHF`, k: "off", kay: "organizatörün sitesi", btn: B.btn || "Bilet sitesi", url: B.url } : null;
+  const yemek = Y ? [{ id: "tahmin", ad: Y.ad, nm: `${Y.ad} · 3 gün`, dt: Y.yazi, pp: Y.eur_2kisi / 2, kay: "bizim tahminimiz" }] : [];
+  const paket = { plan: { ad: "Videodaki", kat: "uygun", ucus: "enuygun", otel: otel.length ? otel[0].id : "", transfer: transfer.length ? "tren" : "", yemek: "tahmin", gezi: [] } };
+  const fiyatNot = `Fiyatlar ${olcumYazi}, ${E.olcum.saat} arasında ölçüldü; 1 € = ${String(kur).replace(".", ",")} TL, 1 € = ${String(E.kur.eurChf).replace(".", ",")} CHF (${E.kur.kaynak}). TL karşılıkları bu kurla sabit.`;
+  return {
+    yol, slug: `etkinlik-${E.id}`, url: SITE + yol, tur: "etkinlik", ad: E.etkinlik, ust: E.ust, kartAd: E.sehir,
+    sehir: E.sehir, kisi: 2, kur, gun: gece(E.gidis, E.donus) + 1, baslik: E.baslik, giris: E.giris, foto: E.foto || "", fotoAlt: E.foto_alt || E.sehir, fotoKaynak: E.foto_kaynak || "",
+    haftalar: [{ id: E.gidis, gidis: E.gidis, donus: E.donus, gece: gece(E.gidis, E.donus), ucus, otel }],
+    transfer, sehirIci: null, bilet, yemek, yemekLink: {}, gezi: [], paket, paketler: ["plan"], uyari: E.uyari || null, bilgiler: E.bilgiler || [],
+    plan: (E.plan || []).map((g) => ({ gun: g.gun, duraklar: g.adimlar })), planNot: E.plan_not || "",
+    haric: /vizesi gerekir/i.test((E.uyari || {}).baslik || "") ? "vize hariç" : "", not: E.not || "", fiyatNot,
+    yasal: "Bağımsız seyahat planlayıcısıyız; etkinlikle resmî bağımız yoktur. Rezervasyon yapmıyor, komisyon almıyoruz; seni doğrudan sağlayıcının sitesine yönlendiriyoruz.",
+    kontrol: ["Pasaport: dönüş tarihinden sonra en az 6 ay geçerli olsun", "Schengen vizesi", "Etkinlik bileti: organizatörün sitesinden al", "Uçuş: bagaj hakkına bak, online check-in yap", "Tren: SBB biletini erken al (Supersaver)", "Konaklama: rezervasyon onayını ve iptal koşulunu kaydet", "Seyahat sağlık sigortası", "Yurt dışı çıkış harcı", "Kışlık giysi: göl üstü çok soğuk"],
+    pdf: "", ustLink: { ad: "Ana sayfa", yol: "/" }, takimYol: "", takim: "",
+    title: E.title || `${E.etkinlik}: 72 saatlik plan ve bütçe | 72h Getaway`, description: E.description || E.giris,
+    etkinlikBas: E.etkinlik_bas, etkinlikBit: E.etkinlik_bit, yer: E.yer, ulke: E.ulke, anaSayfa: E.ana_sayfa || null, toplamTl: E.toplam_tl,
+  };
+}
+/** data/etkinlik/*.json → { dosyalar, yollar, liste }; dönüşü geçmiş etkinlik üretilmez. */
+export function etkinlikDosyalari({ root, today, esc, jsonLd, SITE, slugify }) {
+  const surum = { css: ozet(root, "css/plan.css"), js: ozet(root, "js/plan.js") };
+  const dosyalar = {}, yollar = [], liste = [];
+  let adlar = []; try { adlar = readdirSync(join(root, "data/etkinlik")).filter((f) => f.endsWith(".json")).sort(); } catch {}
+  for (const f of adlar) {
+    const E = readJson(join(root, "data/etkinlik", f), null);
+    if (!E || !E.id || !E.gidis || !E.donus || E.donus < today) continue;
+    const V = etkinlikPlan(E, { SITE, slugify });
+    dosyalar[`${V.yol.slice(1)}index.html`] = renderPlanPage(V, { esc, jsonLd, SITE, surum });
+    yollar.push(V.yol); liste.push({ yol: V.yol, ad: V.ad, sehir: V.sehir, ust: (V.anaSayfa || {}).ust || "ETKİNLİK", kutu: (V.anaSayfa || {}).ad || V.ad, bas: V.etkinlikBas });
+  }
+  return { dosyalar, yollar, liste };
 }
 
 /** Plan dosyası olan bütün maçların sayfaları: { dosyalar: {yol: html}, yollar: ["/deplasman/…/"], liste: [V] } */

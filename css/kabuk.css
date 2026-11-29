@@ -75,6 +75,7 @@ h1,h2,h3,p{margin:0}
 .kutu b{font-size:15px}
 .kutu.l{background:var(--navy);color:var(--on-navy)}.kutu.l span{color:var(--accent)}
 .kutu.t{background:var(--accent);color:var(--ink)}
+.kutu.e{grid-column:1/-1;background:var(--surface);color:var(--ink);border:1px solid var(--line)}.kutu.e span{color:var(--muted)}
 
 /* şehirler sayfası: arama, raflar (Ş3), biniş kartı listesi (Ş1) */
 .gizli{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
