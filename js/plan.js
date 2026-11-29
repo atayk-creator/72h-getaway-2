@@ -67,7 +67,7 @@
   function lines(s) {
     var h = H(), u = find(h.ucus, s.u), o = find(h.otel, s.o), t = find(V.transfer, s.t), y = find(V.yemek, s.y), L = [];
     if (u) L.push({ g: "ucus", nm: "Uçuş · " + u.ad, dt: u.dt + (u.pp != null ? " · " + u.pp + " € × " + K : " · fiyat sitede, toplama eklenmedi"), k: u.pp != null ? u.k || "live" : "est", kay: u.kay || "Google Flights", tl: u.pp != null ? kisiTl(u.pp) : 0, yok: u.pp == null, url: ucusLink(u), btn: "Uçuşa bak", alt: u.hy, altAd: u.hyAd });
-    if (o) L.push({ g: "otel", nm: "Otel · " + o.ad, dt: h.gece + " gece · " + (o.oda || "çift kişilik oda") + (o.tot != null ? " · toplam " + Math.round(o.tot) + " €" : " · fiyat sitede, toplama eklenmedi"), k: o.tot != null ? "live" : "est", kay: o.kay || "Google Hotels", tl: o.tot != null ? o.tot * KUR : 0, yok: o.tot == null, url: bk(o.q), btn: "Oteli ayırt", alt: gh(o.q), altAd: "Google Hotels" });
+    if (o) L.push({ g: "otel", nm: "Otel · " + o.ad, dt: h.gece + " gece · " + (o.oda || "çift kişilik oda") + (o.tot != null ? " · toplam " + Math.round(o.tot) + " €" : " · fiyat sitede, toplama eklenmedi") + (o.not ? " · " + o.not : ""), k: o.tot != null ? "live" : "est", kay: o.kay || "Google Hotels", tl: o.tot != null ? o.tot * KUR : 0, yok: o.tot == null, url: bk(o.q), btn: "Oteli ayırt", alt: gh(o.q), altAd: "Google Hotels" });
     if (V.bilet && s.bilet) L.push({ g: "bilet", nm: V.bilet.ad, dt: (V.bilet.ppYazi || V.bilet.pp + " €") + " × " + K + " · " + V.bilet.dt, k: V.bilet.k || "est", kay: V.bilet.kay || "tahmin", tl: kisiTl(V.bilet.pp), url: V.bilet.url, btn: V.bilet.btn || "Kulüp sitesi" });
     var si = s.sehir && V.sehirIci ? V.sehirIci : null;
     if (t || si) {

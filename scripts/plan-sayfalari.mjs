@@ -403,7 +403,7 @@ export function etkinlikPlan(E, { SITE, slugify }) {
       q: [u.kalkis, u.varis], k: "live", kay: `${u.kaynak} · ${kisaOlcum}`, tam: EKONOMIK.test(u.havayolu) ? 0 : 1 };
     return { ...r, ...havayoluLink({ ...r, hy0: u.havayolu }, E.gidis, E.donus) };
   }).sort((a, b) => a.pp - b.pp);
-  const otel = (E.otel || []).map((o) => ({ id: slugify(o.ad), ad: o.ad, kat: "uygun", tot: o.eur_toplam, oda: o.oda, q: o.arama || o.ad, kay: `${o.kaynak} · ${kisaOlcum}`, dt: o.yazi }));
+  const otel = (E.otel || []).map((o) => ({ id: slugify(o.ad), ad: o.ad, kat: "uygun", tot: o.eur_toplam, oda: o.oda, not: o.not || "", q: o.arama || o.ad, kay: `${o.kaynak} · ${kisaOlcum} ölçümü`, dt: o.yazi + (o.not ? ` · ${o.not}` : "") }));
   const T = E.tren, B = E.bilet, Y = E.yemek_ulasim;
   const transfer = T ? [{ id: "tren", ad: T.ad, dt: T.yazi, pp: chf(T.chf_kisi_tek_yon * 2), k: "off", url: T.url }] : [];
   const bilet = B ? { ad: B.ad, kisa: B.kisa || "Bilet", grup: "Etkinlik bileti", dt: B.yazi, pp: chf(B.chf_kisi), ppYazi: `${B.chf_kisi} CHF`, k: "off", kay: "organizatörün sitesi", btn: B.btn || "Bilet sitesi", url: B.url } : null;
