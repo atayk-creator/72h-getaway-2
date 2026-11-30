@@ -13,15 +13,19 @@
     var L = sirali(hi), h = V.haftalar[hi], one = null;
     // Açılışta öne çıkan şehir; bir hafta sonu çipine basılınca o hafta sonunun en uygun şehri
     if (!secildi && V.one) L.forEach(function (s) { if (s.slug === V.one) one = s; });
-    var ilk = one || L[0], kocan = one ? "ÖNE ÇIKAN" : "EN UYGUN";
-    L = L.filter(function (s) { return s !== ilk; });
-    var B = ilk ? [ilk].concat(L.slice(0, 5)) : [];
+    // Büyük şerit: popüler şehirler (V.pop sırasıyla, o hafta sonu fiyatı ve fotoğrafı olanlar); yoksa en uygunlar
+    var P = [];
+    (V.pop || []).forEach(function (sl) { L.forEach(function (s) { if (s.slug === sl && s.foto && P.length < 6) P.push(s); }); });
+    if (P.length) one = null;
+    var ilk = P[0] || one || L[0], kocan = P.length ? "POPÜLER" : one ? "ÖNE ÇIKAN" : "EN UYGUN";
+    var B = P.length ? P : ilk ? [ilk].concat(L.filter(function (s) { return s !== ilk; }).slice(0, 5)) : [];
+    L = L.filter(function (s) { return B.indexOf(s) < 0 && s.foto; });
     $("enuygun").innerHTML = ilk
-      ? '<div class="bkd" id="bkd" tabindex="0" role="group" aria-label="Öne çıkan şehirler; yana kaydır">' + B.map(function (s, n) { return '<a class="bk" href="' + yol(s) + '"><div class="bk-kocan"><span>' + (n === 0 ? kocan : "72 SAAT") + '</span></div><div class="bk-govde"><img src="' + esc(s.foto) + '" alt="' + esc(s.alt) + '" width="640" height="427"><div class="bk-yazi"><div class="bk-rota"><span>IST → ' + esc(s.iata) + '</span><span>2 KİŞİ · 2 GECE</span></div><div class="bk-alt"><span class="bk-ad"><b>' + esc(s.ad) + "</b><span>" + esc(s.ulke) + ' · uçak + otel</span></span><span class="bk-fiyat"><b>' + tl(s.t[hi]) + "</b><span>kişi başı " + tl(s.t[hi] / 2) + "</span></span></div></div></div></a>"; }).join("") + '</div><div class="bkn" id="bkn" aria-hidden="true">' + B.map(function (_, n) { return "<i" + (n === 0 ? ' class="a"' : "") + "></i>"; }).join("") + "</div>"
+      ? '<div class="bkd" id="bkd" tabindex="0" role="group" aria-label="Öne çıkan şehirler; yana kaydır">' + B.map(function (s, n) { return '<a class="bk" href="' + yol(s) + '"><div class="bk-kocan"><span>' + (n === 0 || P.length ? kocan : "72 SAAT") + '</span></div><div class="bk-govde"><img src="' + esc(s.foto) + '" alt="' + esc(s.alt) + '" width="640" height="427"><div class="bk-yazi"><div class="bk-rota"><span>IST → ' + esc(s.iata) + '</span><span>2 KİŞİ · 2 GECE</span></div><div class="bk-alt"><span class="bk-ad"><b>' + esc(s.ad) + "</b><span>" + esc(s.ulke) + ' · uçak + otel</span></span><span class="bk-fiyat"><b>' + tl(s.t[hi]) + "</b><span>kişi başı " + tl(s.t[hi] / 2) + "</span></span></div></div></div></a>"; }).join("") + '</div><div class="bkn" id="bkn" aria-hidden="true">' + B.map(function (_, n) { return "<i" + (n === 0 ? ' class="a"' : "") + "></i>"; }).join("") + "</div>"
       : '<p class="bos">Bu hafta sonu için fiyatlar henüz ölçülmedi; robot kontrol ediyor. Başka bir hafta sonu seç.</p>';
     serit();
-    $("raf-baslik").textContent = hi === 0 ? "Bu hafta sonu" : h.kisa + " hafta sonu";
-    $("raf").innerHTML = L.slice(5, 11).map(function (s) { return '<a class="rk" href="' + yol(s) + '"><img src="' + esc(s.foto) + '" alt="" loading="lazy" width="640" height="427"><div><b>' + esc(s.ad) + "</b><b>" + tl(s.t[hi]) + "</b></div></a>"; }).join("");
+    $("raf-baslik").textContent = hi === 0 ? "Bu hafta sonu en uygun" : h.kisa + " · en uygun";
+    $("raf").innerHTML = L.slice(0, 6).map(function (s) { return '<a class="rk" href="' + yol(s) + '"><img src="' + esc(s.foto) + '" alt="" loading="lazy" width="640" height="427"><div><b>' + esc(s.ad) + "</b><b>" + tl(s.t[hi]) + "</b></div></a>"; }).join("");
     var c = document.querySelectorAll(".cip");
     for (var i = 0; i < c.length; i++) c[i].setAttribute("aria-pressed", i === hi ? "true" : "false");
     try { document.dispatchEvent(new CustomEvent("72h-hafta", { detail: hi })); } catch (err) {} // js/harita.js dinler

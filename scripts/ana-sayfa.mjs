@@ -61,8 +61,13 @@ export function renderAnaSayfa({ models, d, today, eurTry, esc, jsonLd, SITE, ro
   const ayar = (() => { try { return JSON.parse(readFileSync(join(root, "data/ana-sayfa.json"), "utf8")); } catch { return {}; } })();
   const L = V.sehirler.filter((s) => s.t[0] != null).sort((a, b) => a.t[0] - b.t[0]), h0 = V.haftalar[0] || { g: today, kisa: "" };
   // Sayfa açılışında öne çıkan şehir (data/ana-sayfa.json); o hafta sonu fiyatı yoksa en uygun şehir gösterilir
-  const one = L.find((s) => s.ad === ayar.one_cikan) || null, ilk = one || L[0], kocan = one ? "ÖNE ÇIKAN" : "EN UYGUN";
-  const rafL = L.filter((s) => s !== ilk);
+  // Büyük şerit: popüler şehirler (data/ana-sayfa.json > populer), fiyatı ve fotoğrafı olanlar, o sırayla; liste boşsa eski düzen (en uygun)
+  const pop = (ayar.populer || []).map((ad) => V.sehirler.find((s) => s.ad === ad)).filter(Boolean);
+  V.pop = pop.map((s) => s.slug);
+  const P = pop.filter((s) => s.t[0] != null && s.foto).slice(0, 6);
+  const one = P.length ? null : L.find((s) => s.ad === ayar.one_cikan) || null, ilk = P[0] || one || L[0], kocan = P.length ? "POPÜLER" : one ? "ÖNE ÇIKAN" : "EN UYGUN";
+  const serit = P.length ? P : [ilk, ...L.filter((s) => s !== ilk).slice(0, 5)];
+  const rafL = L.filter((s) => !serit.includes(s) && s.foto);
   V.one = one ? one.slug : "";
   const yol = (s) => `/sehir/${s.slug}/?h=${h0.g}`;
   // Büyük biniş kartı (kaydırmalı şeritte 6 tane); js/ana.js aynı HTML'i üretir
@@ -115,11 +120,11 @@ ${harita ? haritaCss(root) + "\n" : ""}${ilk ? `<link rel="preload" as="image" h
 
 <main class="kap icerik" id="icerik">
   <div id="enuygun">${ilk
-    ? `<div class="bkd" id="bkd" tabindex="0" role="group" aria-label="Öne çıkan şehirler; yana kaydır">${[ilk, ...rafL.slice(0, 5)].map((s, n) => bkKart(s, s.t[0], yol(s), n === 0 ? kocan : "72 SAAT", n === 0)).join("")}</div><div class="bkn" id="bkn" aria-hidden="true">${[ilk, ...rafL.slice(0, 5)].map((_, n) => `<i${n === 0 ? ' class="a"' : ""}></i>`).join("")}</div>`
+    ? `<div class="bkd" id="bkd" tabindex="0" role="group" aria-label="Öne çıkan şehirler; yana kaydır">${serit.map((s, n) => bkKart(s, s.t[0], yol(s), n === 0 || P.length ? kocan : "72 SAAT", n === 0)).join("")}</div><div class="bkn" id="bkn" aria-hidden="true">${serit.map((_, n) => `<i${n === 0 ? ' class="a"' : ""}></i>`).join("")}</div>`
     : '<p class="bos">Bu hafta sonu için fiyatlar henüz ölçülmedi; robot kontrol ediyor. Başka bir hafta sonu seç.</p>'}</div>
 
-  <div class="raf-bas"><h2 id="raf-baslik">Bu hafta sonu</h2><a href="/sehirler/">${models.length} şehir</a></div>
-  <div class="izg" id="raf">${rafL.slice(5, 11).map((s) => `<a class="rk" href="${yol(s)}"><img src="${esc(s.foto)}" alt="" loading="lazy" width="640" height="427"><div><b>${esc(s.ad)}</b><b>${tl(s.t[0])}</b></div></a>`).join("")}</div>
+  <div class="raf-bas"><h2 id="raf-baslik">Bu hafta sonu en uygun</h2><a href="/sehirler/">${models.length} şehir</a></div>
+  <div class="izg" id="raf">${rafL.slice(0, 6).map((s) => `<a class="rk" href="${yol(s)}"><img src="${esc(s.foto)}" alt="" loading="lazy" width="640" height="427"><div><b>${esc(s.ad)}</b><b>${tl(s.t[0])}</b></div></a>`).join("")}</div>
 
 ${harita ? "  " + haritaBolumu(harita, { jsonLd, root }) + "\n\n" : ""}  <div class="kutular">
     <a class="kutu l" href="/sehir/noel/"><span>ARALIK</span><b>Noel pazarları</b></a>

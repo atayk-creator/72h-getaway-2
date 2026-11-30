@@ -2,5 +2,20 @@
   "aciklama": "Ana sayfa ayarları (scripts/ana-sayfa.mjs). one_cikan: sayfa ilk açıldığında büyük biniş kartında gösterilen şehir (boş bırakılırsa o hafta sonunun en uygun şehri çıkar). Hafta sonu çipine basılınca kart o hafta sonunun en uygun şehrine döner.",
   "harita_aciklama": "Ana sayfadaki uçuş haritası. false yazılırsa kalkar; sayfalar kendiliğinden yeniden üretilir.",
   "harita": true,
-  "one_cikan": "Amsterdam"
+  "one_cikan": "Amsterdam",
+  "populer_aciklama": "Ana sayfadaki büyük kayan şeritte gösterilen popüler şehirler, bu sırayla (Atay'ın isteği, 1 Ara 2026). O hafta sonu fiyatı ya da fotoğrafı olmayan şehir atlanır, sıradaki gelir; ilk 6 gösterilir. Alttaki ızgara: şeritte olmayan en uygun 6 şehir (fotoğraflı).",
+  "populer": [
+    "Amsterdam",
+    "Paris",
+    "Roma",
+    "Londra",
+    "Barselona",
+    "Prag",
+    "Viyana",
+    "Budapeşte",
+    "Berlin",
+    "Atina",
+    "Lizbon",
+    "Madrid"
+  ]
 }
