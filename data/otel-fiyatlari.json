@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-11-26T12:40:32.524Z",
+ "guncellendi": "2026-11-30T13:46:50.334Z",
  "kaynak": "Google Hotels (Apify: eiv/google-hotels-scraper)",
  "paraBirimi": "EUR",
  "konaklama": "Cuma giriş, Pazar çıkış, 2 gece, 2 yetişkin",
@@ -226,7 +226,94 @@
   "ber-ritz-carlton": "ChgIveLHqY3365ykARoLL2cvMTIzMjYwN3gQAQ",
   "beg-metropol": "ChcIgtybhJStg5jcARoKL20vMDJxYzk3NBAB",
   "lju-intercontinental": "ChoIwrO_2cD-q7KUARoNL2cvMTFjNV90NTFiehAB",
-  "sjj-stari-grad": "ChoQyZKS4rr-rqLQARoNL2cvMTFudHQ2Y3MzORAC"
+  "sjj-stari-grad": "ChoQyZKS4rr-rqLQARoNL2cvMTFudHQ2Y3MzORAC",
+  "lon-savoy": "ChUIqbjvp9r_u_oVGgkvbS8wMjIyMGQQAQ",
+  "lon-langham": "ChUIksOty5W00K8MGgkvbS8wNWdiZnIQAQ",
+  "lon-the-ned": "ChkI7vbcnoiep4FtGg0vZy8xMWM1NGN2anF3EAE",
+  "lon-hoxton-holborn": "ChkI6P3_gJfNg85iGg0vZy8xMWI2Nmc3ZGQ3EAE",
+  "lon-strand-palace": "ChUI24LFxcHr4N5sGgkvbS8wYzNnaGwQAQ",
+  "lon-park-plaza-westminster": "ChkIlpfjpu_YpugNGg0vZy8xMWJ4ZHhyeW1rEAE",
+  "lon-premier-inn-county-hall": "ChgIpbat173W_ulDGgwvZy8xMjIxNGZxdDEQAQ",
+  "lon-z-piccadilly": "ChkIpLr1kIC7y9JUGg0vZy8xMWI1cGtnZDdtEAE",
+  "brn-bellevue-palace": "ChYIoJGl-_jF-McpGgovbS8wNDY1cjEzEAE",
+  "brn-schweizerhof": "ChoI3o_ixr6p-L6ZARoNL2cvMTFnMThfZjN4XxAB",
+  "brn-savoy": "ChcI-7yUgNaQ0oIvGgsvZy8xdGN3a2dzYhAB",
+  "brn-bristol": "ChgIh8aY8KLol6OTARoLL2cvMXRxZl83NjQQAQ",
+  "brn-kreuz": "ChkIzoWn17WI-f_ZARoML2cvMTJocThrMzJfEAE",
+  "brn-city-am-bahnhof": "ChcI57ir6b_UxsM6GgsvZy8xdGxiaGdsNBAB",
+  "brn-ibis-styles-city": "ChcIseX0ga_s1vlVGgsvZy8xdGR3amRzNRAB",
+  "brn-national": "ChgImIPup-6R4ZDFARoLL2cvMXR6OTRuZHkQAQ",
+  "osl-grand": "ChYIoLThmbbLqrMnGgovbS8wM25weHF4EAE",
+  "osl-the-thief": "ChYIqsWg6avezKI_GgovbS8wdzMybXhnEAE",
+  "osl-sommerro": "ChkI57HCvaGinfTUARoML2cvMTFtdnJ2bjRrEAE",
+  "osl-the-hub": "ChYItbyirK-MzoZHGgovbS8wYzAyaGtjEAE",
+  "osl-rosenkrantz": "ChgI6sPmruO4lKbNARoLL2cvMXRsY3pzNDYQAQ",
+  "osl-citybox": "ChkIi4_iiqCd67uVARoML2cvMXB0eXQ3NXR2EAE",
+  "osl-smarthotel": "ChkI3u-Uz9mJrpzxARoML2cvMTJ2dGh3NTJoEAE",
+  "rey-borg": "ChgIiuvS49-igrS9ARoLL2cvMTIxcDFiYjcQAQ",
+  "rey-edition": "ChoI8_TGp63gx4OqARoNL2cvMTFuZmZxenRtbRAB",
+  "rey-konsulat": "ChoI-4PZpOKf5afNARoNL2cvMTFnZ2hmNDlndBAB",
+  "rey-canopy": "ChkIm8K-rYnxjuEnGg0vZy8xMWM1M2Q4NXJ3EAE",
+  "rey-sand": "ChkI3MzRq7a3i7xvGg0vZy8xMWMyam1iZGZyEAE",
+  "rey-leifur": "ChgI95S4p_uan86bARoLL2cvMXRqMmJsZGYQAQ",
+  "rey-lind": "ChgIjZ7ns7-Dr76TARoLL2cvMXRmaGZfc2wQAQ",
+  "kiv-nobil": "ChcIuMTSlsjL8KtVGgsvZy8xdGh0Ym42YhAB",
+  "kiv-leogrand": "ChcIkLTQoump5MA0GgsvZy8xdGZjeDluZxAB",
+  "kiv-bristol": "ChkIp_WYrYu6tNp-Gg0vZy8xMWNzMjhybHl0EAE",
+  "kiv-jolly-alon": "ChcIjrGI58mYl9s9GgsvZy8xdGY0MWdkcRAB",
+  "kiv-city-park": "ChkIrueiosyjh8tfGg0vZy8xMWNtZzN0aDV3EAE",
+  "kiv-chisinau": "ChkIqo-Z1M7L5Ka1ARoML2cvMXltODJscTlnEAE",
+  "tgd-hilton": "ChoIioqPjqnLuZioARoNL2cvMTFiYzVrdDIzOBAB",
+  "tgd-podgorica": "ChgIvoD4-erorYiaARoLL2cvMTIxbDVmZGcQAQ",
+  "tgd-aurel": "ChkI-dbN6a3f8YGiARoML2cvMWpreWpzeG5tEAE",
+  "tgd-ziya": "ChgI3-yYkNSZxZxJGgwvZy8xMmhwcDNoZ3AQAQ",
+  "tgd-philia": "ChcIguOR4vWGz5UqGgsvZy8xdGRmX3dfaBAB",
+  "tgd-kerber": "ChgIoKb5067TlNB3GgwvZy8xMXhnMTR0c3gQAQ",
+  "tgd-evropa": "ChkIyvSFzdH2woXmARoML2cvMTF4cDR6N2s3EAE",
+  "skp-stone-bridge": "ChoIyaaYs7qBm9egARoNL2cvMTFiYzZqc2c5NhAB",
+  "skp-marriott": "ChkIwLDg1cu98-XcARoML2cvMWhodnM0ZnJ6EAE",
+  "skp-solun": "ChkIx6bF9oX77IbHARoML2cvMTJtOF9odng1EAE",
+  "skp-senigallia": "ChoI0-nk6vjM-7uJARoNL2cvMTFjNTAzdHJneRAB",
+  "skp-arka": "ChgI6abDoPOWgOPBARoLL2cvMXR5aDRuZnEQAQ",
+  "skp-alexandar-square": "ChoI1vW2jp-EpJWQARoNL2cvMTFnczgxMW00YxAB",
+  "skp-premium": "ChoIov3bhOze9MibARoNL2cvMTFoemh5cmR4NBAB",
+  "skp-de-koka": "ChkIqOXZ293P4Ni0ARoML2cvMTFyOWRfdGpmEAE",
+  "tia-rogner": "ChoI6bGb5JGs_JPoARoNL2cvMTFiYzZoeDVnNhAB",
+  "tia-opera": "ChkIoLGu8Ina2Y5iGg0vZy8xMWNtX2h4anhrEAE",
+  "tia-lot-boutique": "ChoIpZ2E09KD8qj6ARoNL2cvMTFieGZrZmYwahAB",
+  "tia-colosseo": "ChoI7carwfWJlJetARoNL2cvMTFkXzc5cjA3NRAB",
+  "tia-centrum": "ChoImYy8zZSdz_HoARoNL2cvMTFmNHd2Y2I5cxAB",
+  "tia-la-voglia": "ChkI_rSemfPRkqd_Gg0vZy8xMXZxbTlnNzZ2EAE",
+  "prn-swiss-diamond": "ChYIhZKm2c-27u4gGgovbS8wd3lwNHNwEAE",
+  "prn-sirius": "ChgIlMvIkaXr5KWPARoLL2cvMXY0bHpkMWoQAQ",
+  "prn-garden": "ChgIivbtvonwjuW5ARoLL2cvMXRuOGhteGsQAQ",
+  "prn-pejton": "ChoI2qmd1ruk-a3sARoNL2cvMTFqdmw4Z3ZuZhAB",
+  "prn-afa": "ChkI6NX60f3a8fycARoML2cvMXE2MmR6NWtoEAE",
+  "prn-prima": "ChgI4N7K2bOtz89hGgwvZy8xaGhodGM5NGcQAQ",
+  "prn-begolli": "ChkIptqytOuQ2PRUGg0vZy8xMW5feHZoeF8wEAE",
+  "mil-park-hyatt": "ChcI9Ninvcy5_NotGgsvZy8xdHRkbHdiZxAB",
+  "mil-grand-hotel-et-de-milan": "ChYI6OHE6MPIs6R5GgovbS8weDF4ZmdqEAE",
+  "mil-principe-di-savoia": "ChYIuNzCkZvLqcIEGgovbS8wYmJ6cWw1EAE",
+  "mil-room-mate-giulia": "ChoIhLDWqNvJlsW8ARoNL2cvMTFjbHl4NnZfdxAB",
+  "mil-spadari-al-duomo": "ChgIqIqBnJSDpevXARoLL2cvMXRkenZsazgQAQ",
+  "mil-starhotels-rosa-grand": "ChcIgPSiwtb4udSmARoKL20vMGRzMHJubBAB",
+  "mil-ibis-centro": "ChcIxr3ZhOC39dNyGgsvZy8xdG0xMWg3YxAB",
+  "mil-hotel-berna": "ChcIrMPXnMPLhPV0GgsvZy8xdGQxdGIwNhAB",
+  "bcn-hotel-arts": "ChYI1YD9vLqNr5__ARoJL20vMGNrcnhxEAE",
+  "bcn-majestic": "ChkI2eyVn8e9kqU4Gg0vZy8xMWxobDhtMnQ3EAE",
+  "bcn-mandarin-oriental": "ChYIgLf_oYzurvJHGgovbS8wZ3d6ajlmEAE",
+  "bcn-h10-madison": "ChoI6_e8uNXy3Y3iARoNL2cvMTFnZHZuZDJiZhAB",
+  "bcn-hotel-jazz": "ChcIuOCjttDfuKwzGgsvZy8xdG14NWpiYxAB",
+  "bcn-catalonia-placa-catalunya": "ChcI1obF_77uu9EkGgsvZy8xdHM2cTYwchAB",
+  "bcn-lloret-ramblas": "ChcI3MLlgYHQx85QGgsvZy8xdl9xcjM5MBAB",
+  "bcn-travelodge-poblenou": "ChgI97WmvM3K_bYBGgwvZy8xMXh2eDBfdzgQAQ",
+  "muc-bayerischer-hof": "ChcIpI3r8Y2Sl-ONARoKL20vMDNxajRqZBAB",
+  "muc-mandarin-oriental": "ChYIg8u95qaqu_lvGgovbS8wZ3l0eHlmEAE",
+  "muc-vier-jahreszeiten": "ChcI9fiusqnspfnUARoKL20vMGMwMnN2cBAB",
+  "muc-platzl": "ChgIjZvwq_up5bGcARoLL2cvMXRmOHMyZ2gQAQ",
+  "muc-torbrau": "ChgI1_-Hp-fZjYH2ARoLL2cvMXRkaDJ2eHoQAQ",
+  "muc-cortiina": "ChgInYvQtfHw9Pi1ARoLL2cvMXRmbnJfODIQAQ",
+  "muc-motel-one-sendlinger-tor": "ChgI8pbpuojlg7j4ARoLL2cvMXRoNmN0eTUQAQ"
  },
  "konum": {
   "dub-shelbourne": [
@@ -482,8 +569,8 @@
    12.493649999999999
   ],
   "rom-hotel-locarno": [
-   41.90975,
-   12.47472
+   41.90976,
+   12.47471
   ],
   "rom-hotel-campo-de-fiori": [
    41.89561,
@@ -514,8 +601,8 @@
    14.51533
   ],
   "vlt-osborne-hotel": [
-   35.89855,
-   14.50875
+   35.89857,
+   14.50877
   ],
   "ath-grande-bretagne": [
    37.97618,
@@ -914,8 +1001,8 @@
    23.33225
   ],
   "sof-hyatt-regency": [
-   42.69649,
-   23.33577
+   42.69644,
+   23.33595
   ],
   "sof-sense": [
    42.694160000000004,
@@ -979,7 +1066,7 @@
   ],
   "vno-astorija": [
    54.67741,
-   25.28736
+   25.28745
   ],
   "vno-stikliai": [
    54.68047,
@@ -1124,34 +1211,382 @@
   "beg-metropol": [
    44.80682,
    20.473860000000002
+  ],
+  "lon-savoy": [
+   51.51015,
+   -0.12052
+  ],
+  "lon-langham": [
+   51.5178,
+   -0.14399
+  ],
+  "lon-the-ned": [
+   51.513690000000004,
+   -0.09017
+  ],
+  "lon-hoxton-holborn": [
+   51.517230000000005,
+   -0.122
+  ],
+  "lon-strand-palace": [
+   51.5111,
+   -0.12087
+  ],
+  "lon-park-plaza-westminster": [
+   51.501,
+   -0.1169
+  ],
+  "lon-premier-inn-county-hall": [
+   51.5025,
+   -0.11807
+  ],
+  "lon-z-piccadilly": [
+   51.50904,
+   -0.13138999999999998
+  ],
+  "brn-bellevue-palace": [
+   46.94662,
+   7.44672
+  ],
+  "brn-schweizerhof": [
+   46.94869,
+   7.4409
+  ],
+  "brn-savoy": [
+   46.94911,
+   7.4422
+  ],
+  "brn-bristol": [
+   46.947540000000004,
+   7.442609999999999
+  ],
+  "brn-kreuz": [
+   46.94884,
+   7.44482
+  ],
+  "brn-city-am-bahnhof": [
+   46.94729,
+   7.43983
+  ],
+  "brn-ibis-styles-city": [
+   46.94241,
+   7.43025
+  ],
+  "brn-national": [
+   46.94605,
+   7.437189999999999
+  ],
+  "osl-grand": [
+   59.91372,
+   10.739450000000001
+  ],
+  "osl-the-thief": [
+   59.90764,
+   10.72108
+  ],
+  "osl-sommerro": [
+   59.91529,
+   10.719629999999999
+  ],
+  "osl-the-hub": [
+   59.91254,
+   10.750020000000001
+  ],
+  "osl-rosenkrantz": [
+   59.915620000000004,
+   10.74048
+  ],
+  "osl-citybox": [
+   59.91035,
+   10.747290000000001
+  ],
+  "osl-smarthotel": [
+   59.917739999999995,
+   10.73665
+  ],
+  "rey-borg": [
+   64.14695999999999,
+   -21.938830000000003
+  ],
+  "rey-edition": [
+   64.14992,
+   -21.935299999999998
+  ],
+  "rey-konsulat": [
+   64.148,
+   -21.93752
+  ],
+  "rey-canopy": [
+   64.14635,
+   -21.93067
+  ],
+  "rey-sand": [
+   64.14492,
+   -21.92668
+  ],
+  "rey-leifur": [
+   64.14269999999999,
+   -21.927799999999998
+  ],
+  "rey-lind": [
+   64.1418,
+   -21.914810000000003
+  ],
+  "kiv-nobil": [
+   47.0225,
+   28.83697
+  ],
+  "kiv-leogrand": [
+   47.02397,
+   28.8365
+  ],
+  "kiv-bristol": [
+   47.024800000000006,
+   28.83691
+  ],
+  "kiv-jolly-alon": [
+   47.02629,
+   28.825689999999998
+  ],
+  "kiv-city-park": [
+   47.027269999999994,
+   28.83655
+  ],
+  "kiv-chisinau": [
+   47.01328,
+   28.84906
+  ],
+  "tgd-hilton": [
+   42.43888,
+   19.263080000000002
+  ],
+  "tgd-podgorica": [
+   42.43899,
+   19.2568
+  ],
+  "tgd-aurel": [
+   42.43144,
+   19.27328
+  ],
+  "tgd-ziya": [
+   42.4432,
+   19.267919999999997
+  ],
+  "tgd-philia": [
+   42.43246,
+   19.22309
+  ],
+  "tgd-kerber": [
+   42.44051,
+   19.2637
+  ],
+  "tgd-evropa": [
+   42.4333,
+   19.26946
+  ],
+  "skp-stone-bridge": [
+   41.99739,
+   21.43452
+  ],
+  "skp-marriott": [
+   41.99591,
+   21.43032
+  ],
+  "skp-solun": [
+   41.99526,
+   21.42953
+  ],
+  "skp-senigallia": [
+   41.99593,
+   21.43449
+  ],
+  "skp-arka": [
+   42.00155,
+   21.438599999999997
+  ],
+  "skp-alexandar-square": [
+   41.99514,
+   21.42982
+  ],
+  "skp-premium": [
+   42.00168,
+   21.438299999999998
+  ],
+  "skp-de-koka": [
+   41.999480000000005,
+   21.43816
+  ],
+  "tia-rogner": [
+   41.320989999999995,
+   19.82104
+  ],
+  "tia-opera": [
+   41.3306,
+   19.81871
+  ],
+  "tia-lot-boutique": [
+   41.328720000000004,
+   19.82275
+  ],
+  "tia-colosseo": [
+   41.33159,
+   19.807560000000002
+  ],
+  "tia-centrum": [
+   41.33134,
+   19.81849
+  ],
+  "tia-la-voglia": [
+   41.32434,
+   19.81672
+  ],
+  "prn-swiss-diamond": [
+   42.66255,
+   21.164009999999998
+  ],
+  "prn-sirius": [
+   42.66178,
+   21.16537
+  ],
+  "prn-garden": [
+   42.642669999999995,
+   21.144419999999997
+  ],
+  "prn-pejton": [
+   42.65839,
+   21.15558
+  ],
+  "prn-afa": [
+   42.6571,
+   21.16962
+  ],
+  "prn-prima": [
+   42.668099999999995,
+   21.16233
+  ],
+  "prn-begolli": [
+   42.6698,
+   21.16478
+  ],
+  "mil-park-hyatt": [
+   45.46529,
+   9.188870000000001
+  ],
+  "mil-grand-hotel-et-de-milan": [
+   45.469919999999995,
+   9.1925
+  ],
+  "mil-principe-di-savoia": [
+   45.47981,
+   9.19666
+  ],
+  "mil-room-mate-giulia": [
+   45.465180000000004,
+   9.189459999999999
+  ],
+  "mil-spadari-al-duomo": [
+   45.463589999999996,
+   9.18693
+  ],
+  "mil-starhotels-rosa-grand": [
+   45.46382,
+   9.194030000000001
+  ],
+  "mil-ibis-centro": [
+   45.47839,
+   9.201690000000001
+  ],
+  "mil-hotel-berna": [
+   45.482730000000004,
+   9.20343
+  ],
+  "bcn-hotel-arts": [
+   41.38635,
+   2.19606
+  ],
+  "bcn-majestic": [
+   41.393440000000005,
+   2.1639899999999996
+  ],
+  "bcn-mandarin-oriental": [
+   41.391169999999995,
+   2.1665799999999997
+  ],
+  "bcn-h10-madison": [
+   41.38608,
+   2.1754499999999997
+  ],
+  "bcn-hotel-jazz": [
+   41.386019999999995,
+   2.16589
+  ],
+  "bcn-catalonia-placa-catalunya": [
+   41.386379999999996,
+   2.1684200000000002
+  ],
+  "bcn-lloret-ramblas": [
+   41.38485,
+   2.1702
+  ],
+  "bcn-travelodge-poblenou": [
+   41.4,
+   2.2011100000000003
+  ],
+  "muc-bayerischer-hof": [
+   48.140339999999995,
+   11.57373
+  ],
+  "muc-mandarin-oriental": [
+   48.1373,
+   11.58094
+  ],
+  "muc-vier-jahreszeiten": [
+   48.13897,
+   11.58183
+  ],
+  "muc-platzl": [
+   48.13796,
+   11.57889
+  ],
+  "muc-torbrau": [
+   48.13543,
+   11.58154
+  ],
+  "muc-cortiina": [
+   48.1368,
+   11.57948
+  ],
+  "muc-motel-one-sendlinger-tor": [
+   48.134730000000005,
+   11.56683
   ]
  },
  "harcama": {
-  "donem": "2026-10-28",
-  "usd": 53.48
+  "donem": "2026-11-28",
+  "usd": 3.79
  },
  "sonCalisma": {
-  "tarih": "2026-11-26T12:40:32.524Z",
+  "tarih": "2026-11-30T13:46:50.334Z",
   "mod": "takvim",
   "hafta_sonu": 4,
-  "kontrol": 898,
-  "fiyatli": 687,
-  "dogrulanamadi": 31,
-  "supheli": 15,
+  "kontrol": 1304,
+  "fiyatli": 1009,
+  "dogrulanamadi": 48,
+  "supheli": 33,
   "vergi": {
-   "dahil": 27,
-   "eklendi": 649,
-   "bilinmiyor": 57
+   "dahil": 55,
+   "eklendi": 955,
+   "bilinmiyor": 79
   },
-  "tahminiMaliyetUsd": 2.68,
+  "tahminiMaliyetUsd": 3.79,
   "butceAtlanan": 0
  },
  "apifyKullanim": {
-  "usd": 96.44,
+  "usd": 4.16,
   "sinir": 100,
-  "donemBasi": "2026-10-28",
-  "donemSonu": "2026-11-27",
-  "kontrol": "2026-11-26T12:40:32.524Z"
+  "donemBasi": "2026-11-28",
+  "donemSonu": "2026-12-27",
+  "kontrol": "2026-11-30T13:46:50.334Z"
  },
  "olcumler": [
   {
@@ -1258,6 +1693,13 @@
    "sorgu": 894,
    "usd": 2.38,
    "sorguBasi": 0.00266
+  },
+  {
+   "robot": "otel",
+   "t": "2026-11-30T13:46:50.334Z",
+   "sorgu": 1264,
+   "usd": 3.49,
+   "sorguBasi": 0.00276
   }
  ],
  "sehirler": {
