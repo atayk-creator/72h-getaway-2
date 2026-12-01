@@ -7,7 +7,7 @@
   "a": "#FFFFFF",
   "b": "#111111"
  },
- "guncellendi": "2026-11-30",
+ "guncellendi": "2026-12-02",
  "bilet": {
   "fiyat": 50,
   "yazi": "Deplasman tribünü biletleri kulüp üzerinden satılır. UEFA'nın deplasman bileti tavanı 2025-26'da 50 €'du; bu sezonun tavanını kulübün duyurusundan teyit et. İkinci el sitelerde fiyatlar çok daha yüksek ve deplasman tribününe giriş garanti değil.",
@@ -16,9 +16,9 @@
  "robot": {
   "aciklama": "scripts/deplasman-fiyat.mjs: yaklaşan maçların uçak + otel (+ tren) fiyatını 2 günde bir günceller.",
   "her_kac_gun": 2,
-  "son_arama": "2026-11-30",
+  "son_arama": "2026-12-02",
   "butce_payi_usd": 5,
-  "son_maliyet_usd": 0.08
+  "son_maliyet_usd": 0
  },
  "bagimsiz": "Bağımsız bir seyahat planlayıcısıyız; Beşiktaş Jimnastik Kulübü ile resmî bir bağımız yoktur. Kulüp adı yalnızca maç bilgisini belirtmek için kullanılır.",
  "maclar": [
@@ -45,48 +45,54 @@
    ],
    "ucus": {
     "oneri": {
-     "fiyat": 128,
-     "havayolu": "Pegasus",
+     "fiyat": 153,
+     "havayolu": "AJet",
      "aktarma": 0,
-     "havalimani": "Düsseldorf (DUS)",
-     "gidis": "Çarşamba SAW 07:45 → DUS 09:00 (PC1007)",
-     "donus": "Cuma CGN 11:25 → SAW 16:30"
+     "havalimani": "Köln/Bonn (CGN)",
+     "gidis": "Çarşamba SAW 21:40 → CGN 23:15 (VF91)",
+     "donus": "Cuma CGN 15:55 → SAW 21:10"
     },
     "secenekler": [
      {
-      "fiyat": 128,
-      "havayolu": "Pegasus",
-      "havalimani": "Düsseldorf",
-      "not": "Çarşamba SAW 07:45 → DUS 09:00"
+      "fiyat": 148,
+      "havayolu": "AJet gidiş + Pegasus dönüş",
+      "havalimani": "Köln/Bonn",
+      "not": "Çarşamba SAW 21:40 → CGN 23:15, Cuma 15:15 dönüş"
      },
      {
-      "fiyat": 132,
+      "fiyat": 153,
       "havayolu": "AJet",
-      "havalimani": "Düsseldorf",
-      "not": "Çarşamba SAW 11:00 → DUS 12:30"
+      "havalimani": "Köln/Bonn",
+      "not": "Çarşamba SAW 21:40 → CGN 23:15, Cuma 15:55 dönüş"
      },
      {
-      "fiyat": 283,
-      "havayolu": "THY",
-      "havalimani": "Düsseldorf",
-      "not": "Çarşamba IST 21:10 → DUS 22:30"
+      "fiyat": 166,
+      "havayolu": "Pegasus",
+      "havalimani": "Köln/Bonn",
+      "not": "Çarşamba SAW 08:50 → CGN 10:15, Cuma 15:15 dönüş"
+     },
+     {
+      "fiyat": 167,
+      "havayolu": "Pegasus gidiş + AJet dönüş",
+      "havalimani": "Köln/Bonn",
+      "not": "Çarşamba SAW 08:50 → CGN 10:15, Cuma 15:55 dönüş"
      }
     ],
     "seviye": "normal",
-    "normal_aralik": "105–225 €"
+    "normal_aralik": "105–235 €"
    },
    "oteller": [
     {
      "ad": "Excelsior Hotel Ernst",
      "kategori": "ikonik",
      "arama": "Excelsior Hotel Ernst Köln",
-     "toplam": 1301
+     "toplam": 2342
     },
     {
      "ad": "Hyatt Regency Köln",
      "kategori": "pahali",
      "arama": "Hyatt Regency Köln",
-     "toplam": 562
+     "toplam": 640
     },
     {
      "ad": "Dorint Hotel am Heumarkt",
@@ -113,20 +119,20 @@
      "ad": "NH Collection Köln Mediapark",
      "kategori": "konforlu",
      "arama": "NH Collection Köln Mediapark",
-     "toplam": 508
+     "toplam": 568
     },
     {
      "ad": "Motel One Köln-Altstadt",
      "kategori": "ucuz",
      "arama": "Motel One Köln-Altstadt",
-     "toplam": 589
+     "toplam": 589,
+     "eski": true
     },
     {
      "ad": "ibis Köln Centrum",
      "kategori": "ucuz",
      "arama": "ibis Köln Centrum",
-     "toplam": 342,
-     "eski": true
+     "toplam": 404
     }
    ],
    "trenler": [
@@ -335,18 +341,18 @@
    ],
    "butce": {
     "konforlu": {
-     "ucus": 128,
+     "ucus": 153,
      "transfer": 18,
-     "otel": 254,
+     "otel": 284,
      "bilet": 50,
      "ulasim": 8,
      "yemek": 120,
      "gezi": 20
     },
     "ucuz": {
-     "ucus": 128,
+     "ucus": 148,
      "transfer": 18,
-     "otel": 171,
+     "otel": 202,
      "bilet": 50,
      "ulasim": 8,
      "yemek": 85,
@@ -364,15 +370,13 @@
    "hikaye_not": "Ana sayfa hikâye görseli yapay zekâ ile üretildi (Higgsfield); bayraklar takım renklerinde, logosuz.",
    "uygun_plan": true,
    "uyarilar": [
-    "Dorint Hotel am Heumarkt (Lüks, 1402 €) üst sınıftaki Excelsior Hotel Ernst (İkonik, 1301 €) otelinden pahalı",
-    "Motel One Köln-Altstadt (Uygun, 589 €) üst sınıftaki Hyatt Regency Köln (Lüks, 562 €) otelinden pahalı",
     "Motel One Köln-Altstadt (Uygun, 589 €) üst sınıftaki 25hours Hotel The Circle (Konforlu, 480 €) otelinden pahalı",
-    "Motel One Köln-Altstadt (Uygun, 589 €) üst sınıftaki NH Collection Köln Mediapark (Konforlu, 508 €) otelinden pahalı"
+    "Motel One Köln-Altstadt (Uygun, 589 €) üst sınıftaki NH Collection Köln Mediapark (Konforlu, 568 €) otelinden pahalı"
    ],
    "foto_kaynak": "Unsplash · Florian Schmetz",
    "foto_alt": "Köln Katedrali ve Hohenzollern Köprüsü, Ren kıyısı",
    "foto_url": "https://unsplash.com/photos/BB2S2ZwOVpM",
-   "robot_son_arama": "2026-11-30"
+   "robot_son_arama": "2026-12-02"
   },
   {
    "id": "lefkosa",
