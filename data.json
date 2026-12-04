@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-02",
-  "eurTry": 55.22,
-  "eurHuf": 368.83,
+  "updated": "2026-12-04",
+  "eurTry": 55.08,
+  "eurHuf": 369.65,
   "source": "ECB referans kuru (Frankfurter API)",
   "kurlar": {
     "RSD": 117.7332,
     "ALL": 89.837,
     "MKD": 61.5815,
     "MDL": 20.0868,
-    "GBP": 0.8339,
-    "NOK": 10.684,
+    "GBP": 0.8341,
+    "NOK": 10.7485,
     "CHF": 0.9223,
     "ISK": 137,
-    "CZK": 24.337,
-    "PLN": 4.4228,
-    "SEK": 11.228,
-    "DKK": 7.4734,
-    "RON": 5.3379,
+    "CZK": 24.398,
+    "PLN": 4.449,
+    "SEK": 11.236,
+    "DKK": 7.4731,
+    "RON": 5.3496,
     "BAM": 1.95583
   }
 }
