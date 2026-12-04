@@ -11,13 +11,13 @@
   "ink": "#F6C453",
   "mk": "#FFFFFF"
  },
- "guncellendi": "2026-12-02",
+ "guncellendi": "2026-12-04",
  "robot": {
   "aciklama": "scripts/deplasman-fiyat.mjs: yaklaşan hafta sonlarının uçak + otel fiyatını 2 günde bir günceller.",
   "her_kac_gun": 2,
-  "son_arama": "2026-12-02",
+  "son_arama": "2026-12-04",
   "butce_payi_usd": 5,
-  "son_maliyet_usd": 0.17
+  "son_maliyet_usd": 0.12
  },
  "kaynaklar": [
   {
@@ -83,8 +83,7 @@
      "ad": "Le Méridien Grand Hotel Nürnberg",
      "kategori": "ikonik",
      "arama": "Le Meridien Grand Hotel Nuremberg",
-     "toplam": 796,
-     "eski": true
+     "toplam": 1058
     },
     {
      "ad": "Sorat Hotel Saxx",
@@ -118,8 +117,7 @@
      "ad": "Motel One Nürnberg-Plärrer",
      "kategori": "ucuz",
      "arama": "Motel One Nürnberg-Plärrer",
-     "toplam": 475,
-     "eski": true
+     "toplam": 428
     },
     {
      "ad": "ibis Nürnberg Altstadt",
@@ -132,7 +130,7 @@
      "ad": "B&B Hotel Nürnberg-City",
      "kategori": "ucuz",
      "arama": "B&B Hotel Nürnberg-City",
-     "toplam": 506
+     "toplam": 523
     }
    ],
    "havalimani_ulasim": {
@@ -273,7 +271,7 @@
     "ucuz": {
      "ucus": 275,
      "transfer": 8,
-     "otel": 253,
+     "otel": 262,
      "ulasim": 8,
      "yemek": 75,
      "gezi": 10
@@ -317,7 +315,7 @@
    "hikaye_poster": "/img/hikaye/noel-nurnberg.jpg",
    "hikaye_video": "/img/hikaye/noel-nurnberg.mp4",
    "hikaye_not": "Yapay zekâ ile üretilmiş Noel pazarı görüntüsü; temsilîdir.",
-   "robot_son_arama": "2026-12-02"
+   "robot_son_arama": "2026-12-04"
   },
   {
    "id": "dresden",
@@ -345,32 +343,31 @@
      "ad": "Hotel Taschenbergpalais Kempinski",
      "kategori": "ikonik",
      "arama": "Hotel Taschenbergpalais Kempinski Dresden",
-     "toplam": 1849
+     "toplam": 1137
     },
     {
      "ad": "Hotel Gewandhaus Dresden",
      "kategori": "pahali",
      "arama": "Hotel Gewandhaus Dresden Autograph Collection",
-     "toplam": 898
+     "toplam": 761
     },
     {
      "ad": "Hyperion Hotel Dresden am Schloss",
      "kategori": "konforlu",
      "arama": "Hyperion Hotel Dresden am Schloss",
-     "toplam": 742,
-     "eski": true
+     "toplam": 664
     },
     {
      "ad": "NH Collection Dresden Altmarkt",
      "kategori": "konforlu",
      "arama": "NH Collection Dresden Altmarkt",
-     "toplam": 683
+     "toplam": 792
     },
     {
      "ad": "Innside by Meliá Dresden",
      "kategori": "konforlu",
      "arama": "Innside by Melia Dresden",
-     "toplam": 653
+     "toplam": 568
     },
     {
      "ad": "Motel One Dresden am Zwinger",
@@ -383,7 +380,7 @@
      "ad": "ibis Dresden Zentrum",
      "kategori": "ucuz",
      "arama": "ibis Dresden Zentrum",
-     "toplam": 444
+     "toplam": 513
     }
    ],
    "sehir_ulasim": {
@@ -510,17 +507,17 @@
    ],
    "butce": {
     "konforlu": {
-     "ucus": 222,
-     "transfer": 123,
-     "otel": 371,
+     "ucus": 249,
+     "transfer": 128,
+     "otel": 332,
      "ulasim": 8,
      "yemek": 100,
      "gezi": 20
     },
     "ucuz": {
-     "ucus": 200,
-     "transfer": 123,
-     "otel": 222,
+     "ucus": 249,
+     "transfer": 128,
+     "otel": 257,
      "ulasim": 8,
      "yemek": 70,
      "gezi": 10
@@ -532,7 +529,7 @@
    },
    "ucus": {
     "oneri": {
-     "fiyat": 222,
+     "fiyat": 249,
      "havayolu": "AJet",
      "aktarma": 0,
      "havalimani": "Berlin (BER)",
@@ -541,16 +538,22 @@
     },
     "secenekler": [
      {
-      "fiyat": 200,
+      "fiyat": 249,
+      "havayolu": "AJet",
+      "havalimani": "Berlin",
+      "not": "Cuma SAW 11:35 → BER 12:40, Pazar 17:05 dönüş"
+     },
+     {
+      "fiyat": 258,
       "havayolu": "AJet gidiş + Pegasus dönüş",
       "havalimani": "Berlin",
       "not": "Cuma SAW 11:35 → BER 12:40, Pazar 19:10 dönüş"
      },
      {
-      "fiyat": 222,
-      "havayolu": "AJet",
+      "fiyat": 408,
+      "havayolu": "THY",
       "havalimani": "Berlin",
-      "not": "Cuma SAW 11:35 → BER 12:40, Pazar 17:05 dönüş"
+      "not": "Cuma IST 11:10 → BER 12:05, Pazar 19:20 dönüş"
      }
     ],
     "seviye": "normal",
@@ -567,7 +570,7 @@
      "nereye": "Dresden Hbf",
      "tarih": "2026-12-04",
      "saat": "09:30",
-     "fiyat": 86.99,
+     "fiyat": 109.2,
      "not": "Fiyat ilk aramaya kadar tahmini (~30 €).",
      "secenekler": [
       {
@@ -576,7 +579,7 @@
        "sure_dk": 199,
        "aktarma": 2,
        "tren": "RE20 + ICE 91 + IC 2615",
-       "fiyat": 86.99
+       "fiyat": 109.2
       },
       {
        "kalkis": "10:46",
@@ -584,7 +587,7 @@
        "sure_dk": 141,
        "aktarma": 1,
        "tren": "FEX + RJ 175",
-       "fiyat": 78.7
+       "fiyat": 146.9
       },
       {
        "kalkis": "11:01",
@@ -592,7 +595,7 @@
        "sure_dk": 213,
        "aktarma": 2,
        "tren": "FEX + ICE 599 + RE50",
-       "fiyat": 86.99
+       "fiyat": 109.2
       },
       {
        "kalkis": "11:16",
@@ -600,7 +603,7 @@
        "sure_dk": 214,
        "aktarma": 2,
        "tren": "FEX + ICE 1507 + IC 2613",
-       "fiyat": 93.99
+       "fiyat": 109.2
       },
       {
        "kalkis": "12:46",
@@ -608,7 +611,7 @@
        "sure_dk": 141,
        "aktarma": 1,
        "tren": "FEX + RJ 383",
-       "fiyat": 78.7
+       "fiyat": 129.99
       },
       {
        "kalkis": "13:01",
@@ -616,7 +619,7 @@
        "sure_dk": 213,
        "aktarma": 2,
        "tren": "FEX + ICE 691 + RE50",
-       "fiyat": 86.99
+       "fiyat": 93.99
       }
      ],
      "secili": {
@@ -625,7 +628,7 @@
       "sure_dk": 199,
       "aktarma": 2,
       "tren": "RE20 + ICE 91 + IC 2615",
-      "fiyat": 86.99
+      "fiyat": 109.2
      }
     },
     {
@@ -635,7 +638,7 @@
      "nereye": "Flughafen BER",
      "tarih": "2026-12-06",
      "saat": "14:00",
-     "fiyat": 35.99,
+     "fiyat": 18.99,
      "not": "Fiyat ilk aramaya kadar tahmini (~30 €).",
      "secenekler": [
       {
@@ -644,7 +647,7 @@
        "sure_dk": 110,
        "aktarma": 1,
        "tren": "RJ 176 + FEX",
-       "fiyat": 72.99
+       "fiyat": 111.99
       },
       {
        "kalkis": "15:35",
@@ -652,7 +655,7 @@
        "sure_dk": 89,
        "aktarma": 0,
        "tren": "IC 2174",
-       "fiyat": 35.99
+       "fiyat": 18.99
       },
       {
        "kalkis": "16:53",
@@ -660,7 +663,7 @@
        "sure_dk": 110,
        "aktarma": 1,
        "tren": "RJ 174 + FEX",
-       "fiyat": 73.9
+       "fiyat": 101.99
       },
       {
        "kalkis": "17:35",
@@ -668,7 +671,7 @@
        "sure_dk": 90,
        "aktarma": 0,
        "tren": "IC 2172",
-       "fiyat": 39.99
+       "fiyat": 25.99
       },
       {
        "kalkis": "18:53",
@@ -676,7 +679,7 @@
        "sure_dk": 110,
        "aktarma": 1,
        "tren": "RJ 172 + FEX",
-       "fiyat": 72.99
+       "fiyat": 105.99
       },
       {
        "kalkis": "19:00",
@@ -684,7 +687,7 @@
        "sure_dk": 209,
        "aktarma": 2,
        "tren": "IC 2448 + ICE 702 + FEX",
-       "fiyat": 84.99
+       "fiyat": 39.99
       }
      ],
      "secili": {
@@ -693,18 +696,20 @@
       "sure_dk": 89,
       "aktarma": 0,
       "tren": "IC 2174",
-      "fiyat": 35.99
+      "fiyat": 18.99
      }
     }
    ],
    "foto_alt": "Dresden eski şehir, Frauenkirche'ye uzanan sokak",
    "foto_kaynak": "Unsplash · Ruben Hanssen",
    "uygun_plan": true,
-   "uyarilar": [],
+   "uyarilar": [
+    "NH Collection Dresden Altmarkt (Konforlu, 792 €) üst sınıftaki Hotel Gewandhaus Dresden (Lüks, 761 €) otelinden pahalı"
+   ],
    "hikaye_poster": "/img/hikaye/noel-dresden.jpg",
    "hikaye_video": "/img/hikaye/noel-dresden.mp4",
    "hikaye_not": "Yapay zekâ ile üretilmiş Noel pazarı görüntüsü; temsilîdir.",
-   "robot_son_arama": "2026-12-02"
+   "robot_son_arama": "2026-12-04"
   },
   {
    "id": "salzburg",
@@ -732,14 +737,13 @@
      "ad": "Hotel Sacher Salzburg",
      "kategori": "ikonik",
      "arama": "Hotel Sacher Salzburg",
-     "toplam": 2081
+     "toplam": 2458
     },
     {
      "ad": "Hotel Goldener Hirsch",
      "kategori": "pahali",
      "arama": "Hotel Goldener Hirsch Salzburg",
-     "toplam": 2224,
-     "eski": true
+     "toplam": 2563
     },
     {
      "ad": "Hotel Elefant",
@@ -902,7 +906,7 @@
    "butce": {
     "konforlu": {
      "ucus": 236,
-     "transfer": 110,
+     "transfer": 133,
      "otel": 672,
      "ulasim": 6,
      "yemek": 110,
@@ -910,7 +914,7 @@
     },
     "ucuz": {
      "ucus": 228,
-     "transfer": 110,
+     "transfer": 133,
      "otel": 251,
      "ulasim": 6,
      "yemek": 80,
@@ -960,7 +964,7 @@
      "nereye": "Salzburg Hbf",
      "tarih": "2026-12-04",
      "saat": "10:30",
-     "fiyat": 47.99,
+     "fiyat": 71,
      "not": "Fiyat ilk aramaya kadar tahmini (~40 €).",
      "secenekler": [
       {
@@ -969,7 +973,7 @@
        "sure_dk": 164,
        "aktarma": 1,
        "tren": "S1 + ICE 1215",
-       "fiyat": 47.99
+       "fiyat": 71
       },
       {
        "kalkis": "11:24",
@@ -977,7 +981,7 @@
        "sure_dk": 155,
        "aktarma": 1,
        "tren": "S8 + ICE 117",
-       "fiyat": 62.99
+       "fiyat": 71
       },
       {
        "kalkis": "12:04",
@@ -993,7 +997,7 @@
        "sure_dk": 154,
        "aktarma": 1,
        "tren": "S8 + RJX 67",
-       "fiyat": 62.99
+       "fiyat": 71
       },
       {
        "kalkis": "13:04",
@@ -1009,7 +1013,7 @@
        "sure_dk": 144,
        "aktarma": 1,
        "tren": "S8 + EC 1217",
-       "fiyat": 49.99
+       "fiyat": 59.99
       }
      ],
      "secili": {
@@ -1018,7 +1022,7 @@
       "sure_dk": 164,
       "aktarma": 1,
       "tren": "S1 + ICE 1215",
-      "fiyat": 47.99
+      "fiyat": 71
      }
     },
     {
@@ -1092,12 +1096,12 @@
    ],
    "uygun_plan": true,
    "uyarilar": [
-    "Hotel Goldener Hirsch (Lüks, 2224 €) üst sınıftaki Hotel Sacher Salzburg (İkonik, 2081 €) otelinden pahalı"
+    "Hotel Goldener Hirsch (Lüks, 2563 €) üst sınıftaki Hotel Sacher Salzburg (İkonik, 2458 €) otelinden pahalı"
    ],
    "hikaye_poster": "/img/hikaye/noel-salzburg.jpg",
    "hikaye_video": "/img/hikaye/noel-salzburg.mp4",
    "hikaye_not": "Yapay zekâ ile üretilmiş Noel pazarı görüntüsü; temsilîdir.",
-   "robot_son_arama": "2026-12-02"
+   "robot_son_arama": "2026-12-04"
   },
   {
    "id": "gdansk",
@@ -1138,7 +1142,7 @@
      "ad": "Hilton Gdańsk",
      "kategori": "pahali",
      "arama": "Hilton Gdansk",
-     "toplam": 747
+     "toplam": 584
     },
     {
      "ad": "Puro Gdańsk Stare Miasto",
@@ -1151,7 +1155,8 @@
      "ad": "Mercure Gdańsk Stare Miasto",
      "kategori": "konforlu",
      "arama": "Mercure Gdansk Stare Miasto",
-     "toplam": 396
+     "toplam": 396,
+     "eski": true
     },
     {
      "ad": "Hotel Hanza",
@@ -1178,7 +1183,7 @@
      "ad": "Hampton by Hilton Gdańsk Old Town",
      "kategori": "ucuz",
      "arama": "Hampton by Hilton Gdansk Old Town",
-     "toplam": 326
+     "toplam": 558
     }
    ],
    "havalimani_ulasim": {
@@ -1314,7 +1319,7 @@
    ],
    "butce": {
     "konforlu": {
-     "ucus": 330,
+     "ucus": 380,
      "transfer": 4,
      "otel": 198,
      "ulasim": 4,
@@ -1322,7 +1327,7 @@
      "gezi": 20
     },
     "ucuz": {
-     "ucus": 330,
+     "ucus": 380,
      "transfer": 4,
      "otel": 149,
      "ulasim": 4,
@@ -1336,7 +1341,7 @@
    },
    "ucus": {
     "oneri": {
-     "fiyat": 330,
+     "fiyat": 380,
      "havayolu": "LOT",
      "aktarma": 0,
      "havalimani": "Gdańsk (GDN)",
@@ -1345,28 +1350,31 @@
     },
     "secenekler": [
      {
-      "fiyat": 330,
+      "fiyat": 380,
       "havayolu": "LOT",
       "havalimani": "Gdańsk",
       "not": "Cuma IST 12:50 → GDN 13:40"
      }
     ],
     "seviye": "yuksek",
-    "normal_aralik": "185–300 €"
+    "normal_aralik": "185–315 €"
    },
    "foto": "/img/sehir/gdansk-noel.jpg",
    "foto_alt": "Gdańsk eski şehir ve St. Mary Kilisesi, kuşbakışı",
    "foto_kaynak": "Unsplash · Sebastian Huber",
    "uygun_plan": true,
    "uyarilar": [
-    "Hilton Gdańsk (Lüks, 747 €) üst sınıftaki Hotel Gdańsk Boutique (İkonik, 402 €) otelinden pahalı",
-    "Puro Gdańsk Stare Miasto (Konforlu, 645 €) üst sınıftaki Hotel Gdańsk Boutique (İkonik, 402 €) otelinden pahalı"
+    "Hilton Gdańsk (Lüks, 584 €) üst sınıftaki Hotel Gdańsk Boutique (İkonik, 402 €) otelinden pahalı",
+    "Puro Gdańsk Stare Miasto (Konforlu, 645 €) üst sınıftaki Hotel Gdańsk Boutique (İkonik, 402 €) otelinden pahalı",
+    "Puro Gdańsk Stare Miasto (Konforlu, 645 €) üst sınıftaki Hilton Gdańsk (Lüks, 584 €) otelinden pahalı",
+    "Hampton by Hilton Gdańsk Old Town (Uygun, 558 €) üst sınıftaki Hotel Gdańsk Boutique (İkonik, 402 €) otelinden pahalı",
+    "Hampton by Hilton Gdańsk Old Town (Uygun, 558 €) üst sınıftaki Mercure Gdańsk Stare Miasto (Konforlu, 396 €) otelinden pahalı"
    ],
    "dikkat": "6 Aralık Pazar günü Gdańsk'tan İstanbul'a direkt sefer yok (LOT direkt seferi haftada 4 gün). Pazar dönüşü aktarmalı: LOT 14:45 kalkış, Varşova'da gece aktarma, Pazartesi 14:00 İstanbul; ya da Lufthansa 06:10 kalkış, aynı gün 22:45 İstanbul. Pazartesi için izin gerekebilir.",
    "hikaye_poster": "/img/hikaye/noel-gdansk.jpg",
    "hikaye_video": "/img/hikaye/noel-gdansk.mp4",
    "hikaye_not": "Yapay zekâ ile üretilmiş Noel pazarı görüntüsü; temsilîdir.",
-   "robot_son_arama": "2026-12-02"
+   "robot_son_arama": "2026-12-04"
   },
   {
    "id": "munih",

@@ -7,7 +7,7 @@
   "a": "#FFFFFF",
   "b": "#111111"
  },
- "guncellendi": "2026-12-02",
+ "guncellendi": "2026-12-04",
  "bilet": {
   "fiyat": 50,
   "yazi": "Deplasman tribünü biletleri kulüp üzerinden satılır. UEFA'nın deplasman bileti tavanı 2025-26'da 50 €'du; bu sezonun tavanını kulübün duyurusundan teyit et. İkinci el sitelerde fiyatlar çok daha yüksek ve deplasman tribününe giriş garanti değil.",
@@ -16,9 +16,9 @@
  "robot": {
   "aciklama": "scripts/deplasman-fiyat.mjs: yaklaşan maçların uçak + otel (+ tren) fiyatını 2 günde bir günceller.",
   "her_kac_gun": 2,
-  "son_arama": "2026-12-02",
+  "son_arama": "2026-12-04",
   "butce_payi_usd": 5,
-  "son_maliyet_usd": 0
+  "son_maliyet_usd": 0.08
  },
  "bagimsiz": "Bağımsız bir seyahat planlayıcısıyız; Beşiktaş Jimnastik Kulübü ile resmî bir bağımız yoktur. Kulüp adı yalnızca maç bilgisini belirtmek için kullanılır.",
  "maclar": [
@@ -45,54 +45,42 @@
    ],
    "ucus": {
     "oneri": {
-     "fiyat": 153,
-     "havayolu": "AJet",
+     "fiyat": 178,
+     "havayolu": "Pegasus",
      "aktarma": 0,
      "havalimani": "Köln/Bonn (CGN)",
-     "gidis": "Çarşamba SAW 21:40 → CGN 23:15 (VF91)",
-     "donus": "Cuma CGN 15:55 → SAW 21:10"
+     "gidis": "Çarşamba SAW 08:50 → CGN 10:15 (PC1011)",
+     "donus": "Cuma CGN 15:15 → SAW 20:20"
     },
     "secenekler": [
      {
-      "fiyat": 148,
-      "havayolu": "AJet gidiş + Pegasus dönüş",
-      "havalimani": "Köln/Bonn",
-      "not": "Çarşamba SAW 21:40 → CGN 23:15, Cuma 15:15 dönüş"
-     },
-     {
-      "fiyat": 153,
-      "havayolu": "AJet",
-      "havalimani": "Köln/Bonn",
-      "not": "Çarşamba SAW 21:40 → CGN 23:15, Cuma 15:55 dönüş"
-     },
-     {
-      "fiyat": 166,
+      "fiyat": 178,
       "havayolu": "Pegasus",
       "havalimani": "Köln/Bonn",
       "not": "Çarşamba SAW 08:50 → CGN 10:15, Cuma 15:15 dönüş"
      },
      {
-      "fiyat": 167,
-      "havayolu": "Pegasus gidiş + AJet dönüş",
+      "fiyat": 180,
+      "havayolu": "AJet",
       "havalimani": "Köln/Bonn",
-      "not": "Çarşamba SAW 08:50 → CGN 10:15, Cuma 15:55 dönüş"
+      "not": "Çarşamba SAW 21:40 → CGN 23:15, Cuma 15:55 dönüş"
      }
     ],
     "seviye": "normal",
-    "normal_aralik": "105–235 €"
+    "normal_aralik": "110–235 €"
    },
    "oteller": [
     {
      "ad": "Excelsior Hotel Ernst",
      "kategori": "ikonik",
      "arama": "Excelsior Hotel Ernst Köln",
-     "toplam": 2342
+     "toplam": 1569
     },
     {
      "ad": "Hyatt Regency Köln",
      "kategori": "pahali",
      "arama": "Hyatt Regency Köln",
-     "toplam": 640
+     "toplam": 634
     },
     {
      "ad": "Dorint Hotel am Heumarkt",
@@ -119,7 +107,8 @@
      "ad": "NH Collection Köln Mediapark",
      "kategori": "konforlu",
      "arama": "NH Collection Köln Mediapark",
-     "toplam": 568
+     "toplam": 568,
+     "eski": true
     },
     {
      "ad": "Motel One Köln-Altstadt",
@@ -132,7 +121,8 @@
      "ad": "ibis Köln Centrum",
      "kategori": "ucuz",
      "arama": "ibis Köln Centrum",
-     "toplam": 404
+     "toplam": 404,
+     "eski": true
     }
    ],
    "trenler": [
@@ -341,7 +331,7 @@
    ],
    "butce": {
     "konforlu": {
-     "ucus": 153,
+     "ucus": 178,
      "transfer": 18,
      "otel": 284,
      "bilet": 50,
@@ -350,7 +340,7 @@
      "gezi": 20
     },
     "ucuz": {
-     "ucus": 148,
+     "ucus": 178,
      "transfer": 18,
      "otel": 202,
      "bilet": 50,
@@ -376,7 +366,7 @@
    "foto_kaynak": "Unsplash · Florian Schmetz",
    "foto_alt": "Köln Katedrali ve Hohenzollern Köprüsü, Ren kıyısı",
    "foto_url": "https://unsplash.com/photos/BB2S2ZwOVpM",
-   "robot_son_arama": "2026-12-02"
+   "robot_son_arama": "2026-12-04"
   },
   {
    "id": "lefkosa",
