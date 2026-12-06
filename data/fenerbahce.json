@@ -3,7 +3,7 @@
  "takim": "Fenerbahçe",
  "slug": "fenerbahce",
  "turnuva": "UEFA Şampiyonlar Ligi 2026-27 · lig aşaması",
- "guncellendi": "2026-12-04",
+ "guncellendi": "2026-12-06",
  "bilet": {
   "fiyat": 50,
   "yazi": "Deplasman tribünü biletleri Fenerbahçe üzerinden satılır. UEFA'nın deplasman bileti tavanı 2025-26'da 50 €'du; bu sezonun tavanını kulübün duyurusundan teyit et. İkinci el sitelerde (Viagogo vb.) fiyatlar 170 €'dan başlıyor ve deplasman tribününe giriş garanti değil.",
@@ -352,31 +352,31 @@
    "vize": "Schengen vizesi yeterli.",
    "ucus": {
     "oneri": {
-     "fiyat": 206,
-     "havayolu": "AJet",
+     "fiyat": 219,
+     "havayolu": "Pegasus",
      "aktarma": 0,
      "havalimani": "Viyana (VIE)",
-     "gidis": "Salı SAW 15:15 → VIE 15:45 (VF19)",
-     "donus": "Perşembe VIE 16:45 → SAW 21:10"
+     "gidis": "Salı SAW 08:45 → VIE 09:05 (PC901)",
+     "donus": "Perşembe VIE 18:15 → SAW 22:30"
     },
     "secenekler": [
      {
-      "fiyat": 206,
-      "havayolu": "AJet",
-      "havalimani": "Viyana",
-      "not": "Salı SAW 15:15 → VIE 15:45, Perşembe 14:00 dönüş"
-     },
-     {
-      "fiyat": 212,
+      "fiyat": 219,
       "havayolu": "Pegasus",
       "havalimani": "Viyana",
-      "not": "Salı SAW 08:45 → VIE 09:05"
+      "not": "Salı SAW 08:45 → VIE 09:05, Perşembe 18:15 dönüş"
      },
      {
-      "fiyat": 326,
+      "fiyat": 225,
+      "havayolu": "AJet",
+      "havalimani": "Viyana",
+      "not": "Salı SAW 12:30 → VIE 13:00"
+     },
+     {
+      "fiyat": 328,
       "havayolu": "THY",
       "havalimani": "Viyana",
-      "not": "Salı IST 17:40 → VIE 18:00"
+      "not": "Salı IST 15:10 → VIE 15:30"
      }
     ],
     "yok": "Linz'e doğrudan uçuş yok (Lufthansa aktarmalı 393 €'dan başlıyor).",
@@ -399,16 +399,16 @@
    ],
    "butce": {
     "konforlu": {
-     "ucus": 206,
+     "ucus": 219,
      "transfer": 30,
-     "otel": 315,
+     "otel": 299,
      "bilet": 50,
      "ulasim": 10,
      "yemek": 140,
      "gezi": 15
     },
     "ucuz": {
-     "ucus": 206,
+     "ucus": 219,
      "transfer": 30,
      "otel": 142,
      "bilet": 50,
@@ -803,37 +803,37 @@
       {
        "ad": "Hotel Sacher Wien",
        "kategori": "ikonik",
-       "toplam": 1285,
+       "toplam": 1228,
        "arama": "Hotel Sacher Vienna"
       },
       {
        "ad": "Park Hyatt Vienna",
        "kategori": "pahali",
-       "toplam": 1147,
+       "toplam": 1300,
        "arama": "Park Hyatt Vienna"
       },
       {
        "ad": "The Ritz-Carlton Vienna",
        "kategori": "pahali",
-       "toplam": 974,
+       "toplam": 975,
        "arama": "The Ritz-Carlton Vienna"
       },
       {
        "ad": "Hotel Kaiserhof Wien",
        "kategori": "konforlu",
-       "toplam": 213,
+       "toplam": 207,
        "arama": "Hotel Kaiserhof Wien"
       },
       {
        "ad": "Hotel MOTTO",
        "kategori": "konforlu",
-       "toplam": 425,
+       "toplam": 394,
        "arama": "Hotel MOTTO Vienna Mariahilfer Strasse"
       },
       {
        "ad": "Altstadt Vienna",
        "kategori": "konforlu",
-       "toplam": 477,
+       "toplam": 386,
        "arama": "Altstadt Vienna Hotel Neubau"
       },
       {
@@ -845,7 +845,7 @@
       {
        "ad": "Hotel Zipser",
        "kategori": "ucuz",
-       "toplam": 211,
+       "toplam": 212,
        "arama": "Hotel Zipser Vienna Josefstadt"
       }
      ]
@@ -863,25 +863,25 @@
        "ad": "Hotel am Domplatz",
        "kategori": "konforlu",
        "toplam": 204,
-       "arama": "Hotel am Domplatz Linz"
+       "arama": "Hotel am Domplatz Linz",
+       "eski": true
       },
       {
        "ad": "Park Inn by Radisson Linz",
        "kategori": "konforlu",
-       "toplam": 302,
+       "toplam": 301,
        "arama": "Park Inn by Radisson Linz"
       },
       {
        "ad": "Hotel Schillerpark (Radisson)",
        "kategori": "konforlu",
-       "toplam": 231,
-       "arama": "Austria Trend Hotel Schillerpark Linz",
-       "eski": true
+       "toplam": 294,
+       "arama": "Austria Trend Hotel Schillerpark Linz"
       },
       {
        "ad": "Austria Classic Hotel Wolfinger",
        "kategori": "konforlu",
-       "toplam": 349,
+       "toplam": 324,
        "arama": "Hotel Wolfinger Linz"
       },
       {
@@ -894,7 +894,7 @@
       {
        "ad": "ARCOTEL Nike",
        "kategori": "ucuz",
-       "toplam": 168,
+       "toplam": 160,
        "arama": "Arcotel Nike Linz"
       },
       {
@@ -917,8 +917,11 @@
    "hikaye_video": "/img/hikaye/fenerbahce-linz.mp4",
    "hikaye_not": "Ana sayfa hikâye görseli yapay zekâ ile üretildi (Higgsfield); bayraklar takım renklerinde, logosuz.",
    "uygun_plan": true,
-   "uyarilar": [],
-   "robot_son_arama": "2026-12-04"
+   "uyarilar": [
+    "Park Hyatt Vienna (Lüks, 1300 €) üst sınıftaki Hotel Sacher Wien (İkonik, 1228 €) otelinden pahalı",
+    "Hotel Zipser (Uygun, 212 €) üst sınıftaki Hotel Kaiserhof Wien (Konforlu, 207 €) otelinden pahalı"
+   ],
+   "robot_son_arama": "2026-12-06"
   },
   {
    "id": "madrid",
@@ -1202,9 +1205,9 @@
  "robot": {
   "aciklama": "scripts/deplasman-fiyat.mjs: yaklaşan maçların uçak + otel fiyatını günceller (2 günde bir). Kişi başı bütçenin uçak ve otel kalemleri buradan hesaplanır; diğer kalemler elle.",
   "her_kac_gun": 2,
-  "son_arama": "2026-12-04",
+  "son_arama": "2026-12-06",
   "butce_payi_usd": 5,
-  "son_maliyet_usd": 0.03
+  "son_maliyet_usd": 0.1
  },
  "bagimsiz": "Bağımsız bir seyahat planlayıcısıyız; Fenerbahçe Spor Kulübü ile resmî bir bağımız yoktur. Kulüp adı yalnızca maç bilgisini belirtmek için kullanılır.",
  "renk": {

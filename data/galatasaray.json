@@ -7,7 +7,7 @@
   "a": "#FDB912",
   "b": "#A90432"
  },
- "guncellendi": "2026-12-04",
+ "guncellendi": "2026-12-06",
  "bilet": {
   "fiyat": 50,
   "yazi": "Deplasman tribünü biletleri kulüp üzerinden satılır. UEFA'nın deplasman bileti tavanı 2025-26'da 50 €'du; bu sezonun tavanını kulübün duyurusundan teyit et. İkinci el sitelerde fiyatlar çok daha yüksek ve deplasman tribününe giriş garanti değil.",
@@ -16,9 +16,9 @@
  "robot": {
   "aciklama": "scripts/deplasman-fiyat.mjs: yaklaşan maçların uçak + otel (+ tren) fiyatını 2 günde bir günceller.",
   "her_kac_gun": 2,
-  "son_arama": "2026-12-04",
+  "son_arama": "2026-12-06",
   "butce_payi_usd": 5,
-  "son_maliyet_usd": 0.06
+  "son_maliyet_usd": 0.03
  },
  "bagimsiz": "Bağımsız bir seyahat planlayıcısıyız; Galatasaray Spor Kulübü ile resmî bir bağımız yoktur. Kulüp adı yalnızca maç bilgisini belirtmek için kullanılır.",
  "maclar": [
@@ -45,37 +45,31 @@
    ],
    "ucus": {
     "oneri": {
-     "fiyat": 255,
-     "havayolu": "SKY express",
+     "fiyat": 319,
+     "havayolu": "Aegean",
      "aktarma": 0,
      "havalimani": "Atina (ATH)",
-     "gidis": "Pazartesi IST 10:30 → ATH 10:55 (GQ671)",
+     "gidis": "Pazartesi IST 11:30 → ATH 12:00 (A3991)",
      "donus": "Çarşamba ATH 07:00 → IST 09:30"
     },
     "secenekler": [
      {
-      "fiyat": 255,
-      "havayolu": "SKY express",
-      "havalimani": "Atina",
-      "not": "Pazartesi IST 10:30 → ATH 10:55, Çarşamba 07:00 dönüş"
-     },
-     {
-      "fiyat": 271,
+      "fiyat": 319,
       "havayolu": "Aegean",
       "havalimani": "Atina",
-      "not": "Pazartesi IST 16:45 → ATH 17:15, Çarşamba 08:00 dönüş"
+      "not": "Pazartesi IST 11:30 → ATH 12:00"
      },
      {
-      "fiyat": 340,
+      "fiyat": 336,
+      "havayolu": "SKY express",
+      "havalimani": "Atina",
+      "not": "Pazartesi IST 10:30 → ATH 10:55"
+     },
+     {
+      "fiyat": 368,
       "havayolu": "Pegasus",
       "havalimani": "Atina",
       "not": "Pazartesi SAW 07:40 → ATH 08:05"
-     },
-     {
-      "fiyat": 413,
-      "havayolu": "Aegean gidiş + THY dönüş",
-      "havalimani": "Atina",
-      "not": "Pazartesi IST 16:45 → ATH 17:15, Çarşamba 10:10 dönüş"
      },
      {
       "fiyat": 429,
@@ -92,39 +86,37 @@
      "ad": "Hotel Grande Bretagne",
      "kategori": "ikonik",
      "arama": "Hotel Grande Bretagne Athens",
-     "toplam": 1423
+     "toplam": 1412
     },
     {
      "ad": "Electra Metropolis",
      "kategori": "pahali",
      "arama": "Electra Metropolis Athens",
-     "toplam": 651,
-     "eski": true
+     "toplam": 579
     },
     {
      "ad": "AthensWas Hotel",
      "kategori": "pahali",
      "arama": "AthensWas Hotel Athens",
-     "toplam": 831
+     "toplam": 943
     },
     {
      "ad": "AVA Hotel & Suites",
      "kategori": "konforlu",
      "arama": "AVA Hotel and Suites Athens Plaka",
-     "toplam": 540
+     "toplam": 547
     },
     {
      "ad": "The Modernist Athens",
      "kategori": "konforlu",
      "arama": "The Modernist Athens Kolonaki",
-     "toplam": 343
+     "toplam": 307
     },
     {
      "ad": "Herodion Hotel",
      "kategori": "konforlu",
      "arama": "Herodion Hotel Athens",
-     "toplam": 205,
-     "eski": true
+     "toplam": 187
     },
     {
      "ad": "Phaedra Hotel",
@@ -268,16 +260,16 @@
    ],
    "butce": {
     "konforlu": {
-     "ucus": 255,
+     "ucus": 319,
      "transfer": 11,
-     "otel": 103,
+     "otel": 94,
      "bilet": 50,
      "ulasim": 8,
      "yemek": 110,
      "gezi": 35
     },
     "ucuz": {
-     "ucus": 255,
+     "ucus": 319,
      "transfer": 11,
      "otel": 50,
      "bilet": 50,
@@ -295,7 +287,7 @@
    "hikaye_not": "Ana sayfa hikâye görseli yapay zekâ ile üretildi (Higgsfield); bayraklar takım renklerinde, logosuz.",
    "uygun_plan": true,
    "uyarilar": [],
-   "robot_son_arama": "2026-12-04"
+   "robot_son_arama": "2026-12-06"
   },
   {
    "id": "paris",
