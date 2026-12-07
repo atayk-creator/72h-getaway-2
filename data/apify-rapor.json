@@ -1,64 +1,77 @@
 {
- "olusturuldu": "2026-11-30T16:04:17.009Z",
+ "olusturuldu": "2026-12-07T16:07:50.525Z",
  "donem": {
   "baslangic": "2026-11-28T00:00:00.000Z",
   "bitis": "2026-12-27T23:59:59.999Z"
  },
- "harcanan_usd": 4.16,
+ "harcanan_usd": 11.64,
  "sinir_usd": 100,
- "kalan_usd": 95.84,
- "calismalar_usd": 4.15,
- "depolama_ve_diger_usd": 0.01,
- "calisma_sayisi": 75,
+ "kalan_usd": 88.36,
+ "calismalar_usd": 11.61,
+ "depolama_ve_diger_usd": 0.03,
+ "calisma_sayisi": 213,
  "robotlar": [
   {
    "ad": "Otel fiyat robotu (Cuma-Pazar fiyatları)",
-   "usd": 3.49,
-   "calisma": 4,
+   "usd": 8.35,
+   "calisma": 12,
    "aktorler": {
-    "eiv~google-hotels-scraper": 3.48
-   }
-  },
-  {
-   "ad": "Uçak fiyat robotu (İstanbul çıkışlı, Cuma sabah - Pazar akşam)",
-   "usd": 0.36,
-   "calisma": 13,
-   "aktorler": {
-    "eiv~google-flights-scraper": 0.35
+    "eiv~google-hotels-scraper": 8.35
    }
   },
   {
    "ad": "Deplasman fiyat robotu (takımlar ve Noel)",
-   "usd": 0.31,
-   "calisma": 58,
+   "usd": 1.43,
+   "calisma": 149,
    "aktorler": {
+    "eiv~google-hotels-scraper": 0.67,
+    "eiv~google-flights-scraper": 0.69,
     "jindrich.bar~oebb-ticket-scraper": 0,
-    "eiv~google-hotels-scraper": 0.21,
-    "eiv~google-flights-scraper": 0.06,
     "jindrich.bar~deutsche-bahn-ticket-scraper": 0
+   }
+  },
+  {
+   "ad": "Uçak fiyat robotu (İstanbul çıkışlı, Cuma sabah - Pazar akşam)",
+   "usd": 0.92,
+   "calisma": 24,
+   "aktorler": {
+    "eiv~google-flights-scraper": 0.92
+   }
+  },
+  {
+   "ad": "Restoran robotu (Google Maps)",
+   "usd": 0.91,
+   "calisma": 28,
+   "aktorler": {
+    "compass~crawler-google-places": 0.91
    }
   }
  ],
  "aktorler": [
   {
    "ad": "eiv~google-hotels-scraper",
-   "usd": 3.72,
-   "calisma": 16
+   "usd": 9.03,
+   "calisma": 50
   },
   {
    "ad": "eiv~google-flights-scraper",
-   "usd": 0.42,
-   "calisma": 52
+   "usd": 1.63,
+   "calisma": 111
+  },
+  {
+   "ad": "compass~crawler-google-places",
+   "usd": 0.91,
+   "calisma": 28
   },
   {
    "ad": "jindrich.bar~deutsche-bahn-ticket-scraper",
-   "usd": 0.01,
-   "calisma": 4
+   "usd": 0.04,
+   "calisma": 12
   },
   {
    "ad": "jindrich.bar~oebb-ticket-scraper",
    "usd": 0,
-   "calisma": 3
+   "calisma": 12
   }
  ]
 }
