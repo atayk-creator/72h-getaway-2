@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-11-30T13:46:50.334Z",
+ "guncellendi": "2026-12-07T13:33:37.762Z",
  "kaynak": "Google Hotels (Apify: eiv/google-hotels-scraper)",
  "paraBirimi": "EUR",
  "konaklama": "Cuma giriş, Pazar çıkış, 2 gece, 2 yetişkin",
@@ -365,16 +365,16 @@
    2.34507
   ],
   "par-fabric": [
-   48.86307,
-   2.37286
+   48.86305,
+   2.37281
   ],
   "par-chopin": [
    48.87263,
    2.34238
   ],
   "bru-amigo": [
-   50.84614,
-   4.3514
+   50.84637,
+   4.35117
   ],
   "bru-corinthia": [
    50.85116,
@@ -709,8 +709,8 @@
    24.94716
   ],
   "hel-fabian": [
-   60.16418,
-   24.950020000000002
+   60.164190000000005,
+   24.950029999999998
   ],
   "hel-f6": [
    60.166230000000006,
@@ -849,8 +849,8 @@
    14.431049999999999
   ],
   "bts-carlton": [
-   48.14108,
-   17.10911
+   48.14132,
+   17.1086
   ],
   "bts-river-park": [
    48.14174,
@@ -901,8 +901,8 @@
    19.05912
   ],
   "bud-d8": [
-   47.497730000000004,
-   19.048830000000002
+   47.49774,
+   19.0489
   ],
   "bud-roombach": [
    47.497800000000005,
@@ -985,8 +985,8 @@
    26.09489
   ],
   "buh-ibis-styles": [
-   44.44015,
-   26.082060000000002
+   44.44014,
+   26.081919999999997
   ],
   "buh-rembrandt": [
    44.43236,
@@ -1066,7 +1066,7 @@
   ],
   "vno-astorija": [
    54.67741,
-   25.28745
+   25.28736
   ],
   "vno-stikliai": [
    54.68047,
@@ -1173,8 +1173,8 @@
    20.457
   ],
   "beg-prag": [
-   44.81084,
-   20.45978
+   44.81083,
+   20.45979
   ],
   "sjj-europe": [
    43.85833,
@@ -1373,8 +1373,8 @@
    19.267919999999997
   ],
   "tgd-philia": [
-   42.43246,
-   19.22309
+   42.4324,
+   19.223029999999998
   ],
   "tgd-kerber": [
    42.44051,
@@ -1563,30 +1563,30 @@
  },
  "harcama": {
   "donem": "2026-11-28",
-  "usd": 3.79
+  "usd": 8.88
  },
  "sonCalisma": {
-  "tarih": "2026-11-30T13:46:50.334Z",
+  "tarih": "2026-12-07T13:33:37.762Z",
   "mod": "takvim",
-  "hafta_sonu": 4,
-  "kontrol": 1304,
-  "fiyatli": 1009,
-  "dogrulanamadi": 48,
-  "supheli": 33,
+  "hafta_sonu": 8,
+  "kontrol": 2582,
+  "fiyatli": 1485,
+  "dogrulanamadi": 38,
+  "supheli": 40,
   "vergi": {
-   "dahil": 55,
-   "eklendi": 955,
-   "bilinmiyor": 79
+   "dahil": 54,
+   "eklendi": 1445,
+   "bilinmiyor": 62
   },
-  "tahminiMaliyetUsd": 3.79,
+  "tahminiMaliyetUsd": 5.09,
   "butceAtlanan": 0
  },
  "apifyKullanim": {
-  "usd": 4.16,
+  "usd": 11.64,
   "sinir": 100,
   "donemBasi": "2026-11-28",
   "donemSonu": "2026-12-27",
-  "kontrol": "2026-11-30T13:46:50.334Z"
+  "kontrol": "2026-12-07T13:33:37.762Z"
  },
  "olcumler": [
   {
@@ -1700,6 +1700,13 @@
    "sorgu": 1264,
    "usd": 3.49,
    "sorguBasi": 0.00276
+  },
+  {
+   "robot": "otel",
+   "t": "2026-12-07T13:33:37.762Z",
+   "sorgu": 1697,
+   "usd": 4.86,
+   "sorguBasi": 0.00286
   }
  ],
  "sehirler": {
