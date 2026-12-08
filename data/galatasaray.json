@@ -7,7 +7,7 @@
   "a": "#FDB912",
   "b": "#A90432"
  },
- "guncellendi": "2026-12-06",
+ "guncellendi": "2026-12-08",
  "bilet": {
   "fiyat": 50,
   "yazi": "Deplasman tribünü biletleri kulüp üzerinden satılır. UEFA'nın deplasman bileti tavanı 2025-26'da 50 €'du; bu sezonun tavanını kulübün duyurusundan teyit et. İkinci el sitelerde fiyatlar çok daha yüksek ve deplasman tribününe giriş garanti değil.",
@@ -16,9 +16,9 @@
  "robot": {
   "aciklama": "scripts/deplasman-fiyat.mjs: yaklaşan maçların uçak + otel (+ tren) fiyatını 2 günde bir günceller.",
   "her_kac_gun": 2,
-  "son_arama": "2026-12-06",
+  "son_arama": "2026-12-08",
   "butce_payi_usd": 5,
-  "son_maliyet_usd": 0.03
+  "son_maliyet_usd": 0
  },
  "bagimsiz": "Bağımsız bir seyahat planlayıcısıyız; Galatasaray Spor Kulübü ile resmî bir bağımız yoktur. Kulüp adı yalnızca maç bilgisini belirtmek için kullanılır.",
  "maclar": [
@@ -86,43 +86,43 @@
      "ad": "Hotel Grande Bretagne",
      "kategori": "ikonik",
      "arama": "Hotel Grande Bretagne Athens",
-     "toplam": 1412
+     "toplam": 751
     },
     {
      "ad": "Electra Metropolis",
      "kategori": "pahali",
      "arama": "Electra Metropolis Athens",
-     "toplam": 579
+     "toplam": 296
     },
     {
      "ad": "AthensWas Hotel",
      "kategori": "pahali",
      "arama": "AthensWas Hotel Athens",
-     "toplam": 943
+     "toplam": 222
     },
     {
      "ad": "AVA Hotel & Suites",
      "kategori": "konforlu",
      "arama": "AVA Hotel and Suites Athens Plaka",
-     "toplam": 547
+     "toplam": 226
     },
     {
      "ad": "The Modernist Athens",
      "kategori": "konforlu",
      "arama": "The Modernist Athens Kolonaki",
-     "toplam": 307
+     "toplam": 384
     },
     {
      "ad": "Herodion Hotel",
      "kategori": "konforlu",
      "arama": "Herodion Hotel Athens",
-     "toplam": 187
+     "toplam": 82
     },
     {
      "ad": "Phaedra Hotel",
      "kategori": "ucuz",
      "arama": "Phaedra Hotel Plaka Athens",
-     "toplam": 100
+     "toplam": 61
     },
     {
      "ad": "Attalos Hotel",
@@ -262,7 +262,7 @@
     "konforlu": {
      "ucus": 319,
      "transfer": 11,
-     "otel": 94,
+     "otel": 41,
      "bilet": 50,
      "ulasim": 8,
      "yemek": 110,
@@ -271,7 +271,7 @@
     "ucuz": {
      "ucus": 319,
      "transfer": 11,
-     "otel": 50,
+     "otel": 31,
      "bilet": 50,
      "ulasim": 8,
      "yemek": 80,
@@ -286,8 +286,13 @@
    "hikaye_video": "/img/hikaye/galatasaray-atina.mp4",
    "hikaye_not": "Ana sayfa hikâye görseli yapay zekâ ile üretildi (Higgsfield); bayraklar takım renklerinde, logosuz.",
    "uygun_plan": true,
-   "uyarilar": [],
-   "robot_son_arama": "2026-12-06"
+   "uyarilar": [
+    "AVA Hotel & Suites (Konforlu, 226 €) üst sınıftaki AthensWas Hotel (Lüks, 222 €) otelinden pahalı",
+    "The Modernist Athens (Konforlu, 384 €) üst sınıftaki Electra Metropolis (Lüks, 296 €) otelinden pahalı",
+    "The Modernist Athens (Konforlu, 384 €) üst sınıftaki AthensWas Hotel (Lüks, 222 €) otelinden pahalı",
+    "Attalos Hotel (Uygun, 134 €) üst sınıftaki Herodion Hotel (Konforlu, 82 €) otelinden pahalı"
+   ],
+   "robot_son_arama": "2026-12-08"
   },
   {
    "id": "paris",
