@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-07T13:33:37.762Z",
+ "guncellendi": "2026-12-10T18:19:33.157Z",
  "kaynak": "Google Hotels (Apify: eiv/google-hotels-scraper)",
  "paraBirimi": "EUR",
  "konaklama": "Cuma giriş, Pazar çıkış, 2 gece, 2 yetişkin",
@@ -313,7 +313,8 @@
   "muc-platzl": "ChgIjZvwq_up5bGcARoLL2cvMXRmOHMyZ2gQAQ",
   "muc-torbrau": "ChgI1_-Hp-fZjYH2ARoLL2cvMXRkaDJ2eHoQAQ",
   "muc-cortiina": "ChgInYvQtfHw9Pi1ARoLL2cvMXRmbnJfODIQAQ",
-  "muc-motel-one-sendlinger-tor": "ChgI8pbpuojlg7j4ARoLL2cvMXRoNmN0eTUQAQ"
+  "muc-motel-one-sendlinger-tor": "ChgI8pbpuojlg7j4ARoLL2cvMXRoNmN0eTUQAQ",
+  "prn-parlament": "ChoI3s2ZheKko5jzARoNL2cvMTFjMms5ODZrYxAB"
  },
  "konum": {
   "dub-shelbourne": [
@@ -365,8 +366,8 @@
    2.34507
   ],
   "par-fabric": [
-   48.86305,
-   2.37281
+   48.86307,
+   2.37286
   ],
   "par-chopin": [
    48.87263,
@@ -421,8 +422,8 @@
    6.13752
   ],
   "lux-cravat": [
-   49.609660000000005,
-   6.12986
+   49.60967,
+   6.12983
   ],
   "lux-parc-beaux-arts": [
    49.6115,
@@ -849,8 +850,8 @@
    14.431049999999999
   ],
   "bts-carlton": [
-   48.14132,
-   17.1086
+   48.14108,
+   17.10911
   ],
   "bts-river-park": [
    48.14174,
@@ -1066,7 +1067,7 @@
   ],
   "vno-astorija": [
    54.67741,
-   25.28736
+   25.28745
   ],
   "vno-stikliai": [
    54.68047,
@@ -1559,34 +1560,38 @@
   "muc-motel-one-sendlinger-tor": [
    48.134730000000005,
    11.56683
+  ],
+  "prn-parlament": [
+   42.66547,
+   21.16677
   ]
  },
  "harcama": {
   "donem": "2026-11-28",
-  "usd": 8.88
+  "usd": 12.65
  },
  "sonCalisma": {
-  "tarih": "2026-12-07T13:33:37.762Z",
+  "tarih": "2026-12-10T18:19:33.157Z",
   "mod": "takvim",
-  "hafta_sonu": 8,
-  "kontrol": 2582,
-  "fiyatli": 1485,
-  "dogrulanamadi": 38,
-  "supheli": 40,
+  "hafta_sonu": 4,
+  "kontrol": 1306,
+  "fiyatli": 1017,
+  "dogrulanamadi": 45,
+  "supheli": 36,
   "vergi": {
-   "dahil": 54,
-   "eklendi": 1445,
-   "bilinmiyor": 62
+   "dahil": 52,
+   "eklendi": 965,
+   "bilinmiyor": 81
   },
-  "tahminiMaliyetUsd": 5.09,
+  "tahminiMaliyetUsd": 3.77,
   "butceAtlanan": 0
  },
  "apifyKullanim": {
-  "usd": 11.64,
+  "usd": 16.18,
   "sinir": 100,
   "donemBasi": "2026-11-28",
   "donemSonu": "2026-12-27",
-  "kontrol": "2026-12-07T13:33:37.762Z"
+  "kontrol": "2026-12-10T18:19:33.157Z"
  },
  "olcumler": [
   {
@@ -1707,6 +1712,13 @@
    "sorgu": 1697,
    "usd": 4.86,
    "sorguBasi": 0.00286
+  },
+  {
+   "robot": "otel",
+   "t": "2026-12-10T18:19:33.157Z",
+   "sorgu": 1256,
+   "usd": 3.5,
+   "sorguBasi": 0.00279
   }
  ],
  "sehirler": {
