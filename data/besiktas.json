@@ -7,7 +7,7 @@
   "a": "#FFFFFF",
   "b": "#111111"
  },
- "guncellendi": "2026-12-08",
+ "guncellendi": "2026-12-10",
  "bilet": {
   "fiyat": 50,
   "yazi": "Deplasman tribünü biletleri kulüp üzerinden satılır. UEFA'nın deplasman bileti tavanı 2025-26'da 50 €'du; bu sezonun tavanını kulübün duyurusundan teyit et. İkinci el sitelerde fiyatlar çok daha yüksek ve deplasman tribününe giriş garanti değil.",
@@ -16,9 +16,9 @@
  "robot": {
   "aciklama": "scripts/deplasman-fiyat.mjs: yaklaşan maçların uçak + otel (+ tren) fiyatını 2 günde bir günceller.",
   "her_kac_gun": 2,
-  "son_arama": "2026-12-08",
+  "son_arama": "2026-12-10",
   "butce_payi_usd": 5,
-  "son_maliyet_usd": 0.08
+  "son_maliyet_usd": 0
  },
  "bagimsiz": "Bağımsız bir seyahat planlayıcısıyız; Beşiktaş Jimnastik Kulübü ile resmî bir bağımız yoktur. Kulüp adı yalnızca maç bilgisini belirtmek için kullanılır.",
  "maclar": [
@@ -86,19 +86,19 @@
      "ad": "Excelsior Hotel Ernst",
      "kategori": "ikonik",
      "arama": "Excelsior Hotel Ernst Köln",
-     "toplam": 2091
+     "toplam": 618
     },
     {
      "ad": "Hyatt Regency Köln",
      "kategori": "pahali",
      "arama": "Hyatt Regency Köln",
-     "toplam": 1622
+     "toplam": 472
     },
     {
      "ad": "Dorint Hotel am Heumarkt",
      "kategori": "pahali",
      "arama": "Dorint Hotel am Heumarkt Köln",
-     "toplam": 585
+     "toplam": 243
     },
     {
      "ad": "Hotel Mondial am Dom",
@@ -111,26 +111,25 @@
      "ad": "25hours Hotel The Circle",
      "kategori": "konforlu",
      "arama": "25hours Hotel The Circle Köln",
-     "toplam": 480,
-     "eski": true
+     "toplam": 345
     },
     {
      "ad": "NH Collection Köln Mediapark",
      "kategori": "konforlu",
      "arama": "NH Collection Köln Mediapark",
-     "toplam": 658
+     "toplam": 264
     },
     {
      "ad": "Motel One Köln-Altstadt",
      "kategori": "ucuz",
      "arama": "Motel One Köln-Altstadt",
-     "toplam": 411
+     "toplam": 223
     },
     {
      "ad": "ibis Köln Centrum",
      "kategori": "ucuz",
      "arama": "ibis Köln Centrum",
-     "toplam": 379
+     "toplam": 216
     }
    ],
    "trenler": [
@@ -341,7 +340,7 @@
     "konforlu": {
      "ucus": 249,
      "transfer": 18,
-     "otel": 329,
+     "otel": 132,
      "bilet": 50,
      "ulasim": 8,
      "yemek": 120,
@@ -350,7 +349,7 @@
     "ucuz": {
      "ucus": 249,
      "transfer": 18,
-     "otel": 190,
+     "otel": 108,
      "bilet": 50,
      "ulasim": 8,
      "yemek": 85,
@@ -368,12 +367,13 @@
    "hikaye_not": "Ana sayfa hikâye görseli yapay zekâ ile üretildi (Higgsfield); bayraklar takım renklerinde, logosuz.",
    "uygun_plan": true,
    "uyarilar": [
-    "NH Collection Köln Mediapark (Konforlu, 658 €) üst sınıftaki Dorint Hotel am Heumarkt (Lüks, 585 €) otelinden pahalı"
+    "25hours Hotel The Circle (Konforlu, 345 €) üst sınıftaki Dorint Hotel am Heumarkt (Lüks, 243 €) otelinden pahalı",
+    "NH Collection Köln Mediapark (Konforlu, 264 €) üst sınıftaki Dorint Hotel am Heumarkt (Lüks, 243 €) otelinden pahalı"
    ],
    "foto_kaynak": "Unsplash · Florian Schmetz",
    "foto_alt": "Köln Katedrali ve Hohenzollern Köprüsü, Ren kıyısı",
    "foto_url": "https://unsplash.com/photos/BB2S2ZwOVpM",
-   "robot_son_arama": "2026-12-08"
+   "robot_son_arama": "2026-12-10"
   },
   {
    "id": "lefkosa",
