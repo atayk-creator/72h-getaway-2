@@ -11,13 +11,13 @@
   "ink": "#F6C453",
   "mk": "#FFFFFF"
  },
- "guncellendi": "2026-12-09",
+ "guncellendi": "2026-12-12",
  "robot": {
   "aciklama": "scripts/deplasman-fiyat.mjs: yaklaşan hafta sonlarının uçak + otel fiyatını 2 günde bir günceller.",
   "her_kac_gun": 2,
-  "son_arama": "2026-12-09",
+  "son_arama": "2026-12-12",
   "butce_payi_usd": 5,
-  "son_maliyet_usd": 0
+  "son_maliyet_usd": 0.14
  },
  "kaynaklar": [
   {
@@ -1402,15 +1402,13 @@
      "ad": "Hotel Bayerischer Hof",
      "kategori": "ikonik",
      "arama": "Hotel Bayerischer Hof Munich",
-     "toplam": 1741
+     "toplam": 2004
     },
     {
      "ad": "Platzl Hotel",
      "kategori": "pahali",
      "arama": "Platzl Hotel Munich",
-     "toplam": null,
-     "eski": true,
-     "kontrol": "2722 € bulundu, diğer otellerin ortancasının 5.2 katı: süit/özel oda olabilir, gösterilmiyor"
+     "toplam": 2481
     },
     {
      "ad": "Louis Hotel",
@@ -1423,7 +1421,7 @@
      "ad": "Hotel Torbräu",
      "kategori": "konforlu",
      "arama": "Hotel Torbräu Munich",
-     "toplam": 897
+     "toplam": 848
     },
     {
      "ad": "Mercure Hotel München Altstadt",
@@ -1443,19 +1441,20 @@
      "ad": "Motel One München-Sendlinger Tor",
      "kategori": "ucuz",
      "arama": "Motel One München-Sendlinger Tor",
-     "toplam": 522
+     "toplam": 498
     },
     {
      "ad": "Motel One München-Deutsches Museum",
      "kategori": "ucuz",
      "arama": "Motel One München-Deutsches Museum",
-     "toplam": 329
+     "toplam": 325
     },
     {
      "ad": "ibis München City",
      "kategori": "ucuz",
      "arama": "ibis München City",
-     "toplam": 346
+     "toplam": 346,
+     "eski": true
     }
    ],
    "havalimani_ulasim": {
@@ -1581,15 +1580,15 @@
    ],
    "butce": {
     "konforlu": {
-     "ucus": 321,
+     "ucus": 259,
      "transfer": 29,
-     "otel": 449,
+     "otel": 424,
      "ulasim": 12,
      "yemek": 120,
      "gezi": 15
     },
     "ucuz": {
-     "ucus": 318,
+     "ucus": 259,
      "transfer": 29,
      "otel": 173,
      "ulasim": 12,
@@ -1603,57 +1602,47 @@
    },
    "ucus": {
     "oneri": {
-     "fiyat": 321,
-     "havayolu": "Pegasus",
+     "fiyat": 259,
+     "havayolu": "AJet",
      "aktarma": 0,
      "havalimani": "Münih (MUC)",
-     "gidis": "Cuma SAW 08:40 → MUC 09:25 (PC1019)",
+     "gidis": "Cuma SAW 11:45 → MUC 12:40 (VF41)",
      "donus": "Pazar MUC 18:00 → SAW 22:40"
     },
     "secenekler": [
      {
-      "fiyat": 318,
-      "havayolu": "AJet gidiş + Pegasus dönüş",
-      "havalimani": "Münih",
-      "not": "Cuma SAW 11:45 → MUC 12:40, Pazar 10:45 dönüş"
-     },
-     {
-      "fiyat": 321,
-      "havayolu": "Pegasus",
-      "havalimani": "Münih",
-      "not": "Cuma SAW 08:40 → MUC 09:25, Pazar 10:45 dönüş"
-     },
-     {
-      "fiyat": 384,
+      "fiyat": 259,
       "havayolu": "AJet",
       "havalimani": "Münih",
-      "not": "Cuma SAW 11:45 → MUC 12:40, Pazar 13:40 dönüş"
+      "not": "Cuma SAW 11:45 → MUC 12:40"
      },
      {
-      "fiyat": 388,
-      "havayolu": "Pegasus gidiş + AJet dönüş",
+      "fiyat": 262,
+      "havayolu": "Pegasus",
       "havalimani": "Münih",
-      "not": "Cuma SAW 08:40 → MUC 09:25, Pazar 13:40 dönüş"
+      "not": "Cuma SAW 08:40 → MUC 09:25"
      },
      {
-      "fiyat": 434,
+      "fiyat": 437,
       "havayolu": "THY",
       "havalimani": "Münih",
-      "not": "Cuma IST 10:30 → MUC 11:15"
+      "not": "Cuma IST 12:45 → MUC 13:30"
      }
     ],
-    "seviye": "yuksek",
+    "seviye": "normal",
     "normal_aralik": "145–260 €"
    },
    "foto": "/img/sehir/munih-noel.jpg",
    "foto_alt": "Münih, Marienplatz'taki Noel pazarı, gece",
    "foto_kaynak": "Unsplash · Daniel Seßler",
    "uygun_plan": true,
-   "uyarilar": [],
+   "uyarilar": [
+    "Platzl Hotel (Lüks, 2481 €) üst sınıftaki Hotel Bayerischer Hof (İkonik, 2004 €) otelinden pahalı"
+   ],
    "hikaye_poster": "/img/hikaye/noel-munih.jpg",
    "hikaye_video": "/img/hikaye/noel-munih.mp4",
    "hikaye_not": "Yapay zekâ ile üretilmiş Noel pazarı görüntüsü; temsilîdir.",
-   "robot_son_arama": "2026-12-09"
+   "robot_son_arama": "2026-12-12"
   },
   {
    "id": "strazburg",
@@ -1683,13 +1672,13 @@
      "ad": "Maison Rouge Strasbourg Hotel & Spa",
      "kategori": "ikonik",
      "arama": "Maison Rouge Strasbourg Hotel & Spa Autograph Collection",
-     "toplam": 1392
+     "toplam": 1453
     },
     {
      "ad": "Hôtel Cour du Corbeau",
      "kategori": "pahali",
      "arama": "Hotel Cour du Corbeau Strasbourg",
-     "toplam": 1355
+     "toplam": 1278
     },
     {
      "ad": "Hôtel Régent Petite France",
@@ -1702,19 +1691,19 @@
      "ad": "Hôtel Gutenberg",
      "kategori": "konforlu",
      "arama": "Hotel Gutenberg Strasbourg",
-     "toplam": 904
+     "toplam": 865
     },
     {
      "ad": "Hôtel Cathédrale",
      "kategori": "konforlu",
      "arama": "Hotel Cathedrale Strasbourg",
-     "toplam": 968
+     "toplam": 976
     },
     {
      "ad": "Mercure Strasbourg Centre Petite France",
      "kategori": "konforlu",
      "arama": "Mercure Strasbourg Centre Petite France",
-     "toplam": 793
+     "toplam": 709
     },
     {
      "ad": "ibis Strasbourg Centre Petite France",
@@ -1734,19 +1723,19 @@
      "ad": "ibis Styles Strasbourg Centre Gare",
      "kategori": "ucuz",
      "arama": "ibis Styles Strasbourg Centre Gare",
-     "toplam": 653
+     "toplam": 644
     },
     {
      "ad": "B&B Hotel Strasbourg Centre Gare",
      "kategori": "ucuz",
      "arama": "B&B Hotel Strasbourg Centre Gare",
-     "toplam": 245
+     "toplam": 259
     },
     {
      "ad": "Hôtel du Dragon",
      "kategori": "ucuz",
      "arama": "Hotel du Dragon Strasbourg",
-     "toplam": 1389
+     "toplam": 1342
     }
    ],
    "havalimani_ulasim": {
@@ -1887,17 +1876,17 @@
    ],
    "butce": {
     "konforlu": {
-     "ucus": 384,
+     "ucus": 315,
      "transfer": 58,
-     "otel": 484,
+     "otel": 488,
      "ulasim": 30,
      "yemek": 115,
      "gezi": 15
     },
     "ucuz": {
-     "ucus": 384,
+     "ucus": 315,
      "transfer": 58,
-     "otel": 123,
+     "otel": 130,
      "ulasim": 30,
      "yemek": 80,
      "gezi": 8
@@ -1909,7 +1898,7 @@
    },
    "ucus": {
     "oneri": {
-     "fiyat": 384,
+     "fiyat": 315,
      "havayolu": "Pegasus",
      "aktarma": 0,
      "havalimani": "Basel-Mulhouse (BSL)",
@@ -1918,30 +1907,30 @@
     },
     "secenekler": [
      {
-      "fiyat": 384,
+      "fiyat": 315,
       "havayolu": "Pegasus",
       "havalimani": "Basel-Mulhouse",
       "not": "Cuma SAW 14:25 → BSL 15:30, Pazar 16:45 dönüş"
      }
     ],
-    "seviye": "yuksek",
-    "normal_aralik": "160–275 €"
+    "seviye": "normal",
+    "normal_aralik": "165–275 €"
    },
    "foto": "/img/sehir/strazburg-noel.jpg",
    "foto_alt": "Strazburg Katedrali ve eski şehir, gün batımı",
    "foto_kaynak": "Unsplash · Thomas Dorgler",
    "uygun_plan": true,
    "uyarilar": [
-    "Hôtel Régent Petite France (Lüks, 1544 €) üst sınıftaki Maison Rouge Strasbourg Hotel & Spa (İkonik, 1392 €) otelinden pahalı",
-    "Hôtel du Dragon (Uygun, 1389 €) üst sınıftaki Hôtel Cour du Corbeau (Lüks, 1355 €) otelinden pahalı",
-    "Hôtel du Dragon (Uygun, 1389 €) üst sınıftaki Hôtel Gutenberg (Konforlu, 904 €) otelinden pahalı",
-    "Hôtel du Dragon (Uygun, 1389 €) üst sınıftaki Hôtel Cathédrale (Konforlu, 968 €) otelinden pahalı",
-    "Hôtel du Dragon (Uygun, 1389 €) üst sınıftaki Mercure Strasbourg Centre Petite France (Konforlu, 793 €) otelinden pahalı"
+    "Hôtel Régent Petite France (Lüks, 1544 €) üst sınıftaki Maison Rouge Strasbourg Hotel & Spa (İkonik, 1453 €) otelinden pahalı",
+    "Hôtel du Dragon (Uygun, 1342 €) üst sınıftaki Hôtel Cour du Corbeau (Lüks, 1278 €) otelinden pahalı",
+    "Hôtel du Dragon (Uygun, 1342 €) üst sınıftaki Hôtel Gutenberg (Konforlu, 865 €) otelinden pahalı",
+    "Hôtel du Dragon (Uygun, 1342 €) üst sınıftaki Hôtel Cathédrale (Konforlu, 976 €) otelinden pahalı",
+    "Hôtel du Dragon (Uygun, 1342 €) üst sınıftaki Mercure Strasbourg Centre Petite France (Konforlu, 709 €) otelinden pahalı"
    ],
    "hikaye_poster": "/img/hikaye/noel-strazburg.jpg",
    "hikaye_video": "/img/hikaye/noel-strazburg.mp4",
    "hikaye_not": "Yapay zekâ ile üretilmiş Noel pazarı görüntüsü; temsilîdir.",
-   "robot_son_arama": "2026-12-09"
+   "robot_son_arama": "2026-12-12"
   },
   {
    "id": "krakov",
@@ -1970,37 +1959,37 @@
      "ad": "Hotel Copernicus",
      "kategori": "ikonik",
      "arama": "Hotel Copernicus Krakow",
-     "toplam": 401
+     "toplam": 354
     },
     {
      "ad": "Hotel Stary",
      "kategori": "pahali",
      "arama": "Hotel Stary Krakow",
-     "toplam": 300
+     "toplam": 299
     },
     {
      "ad": "Hotel Wentzl",
      "kategori": "pahali",
      "arama": "Hotel Wentzl Krakow",
-     "toplam": 405
+     "toplam": 376
     },
     {
      "ad": "Hotel Saski",
      "kategori": "konforlu",
      "arama": "Hotel Saski Krakow",
-     "toplam": 475
+     "toplam": 537
     },
     {
      "ad": "Mercure Kraków Stare Miasto",
      "kategori": "konforlu",
      "arama": "Mercure Krakow Stare Miasto",
-     "toplam": 244
+     "toplam": 234
     },
     {
      "ad": "Hotel Pod Wawelem",
      "kategori": "konforlu",
      "arama": "Hotel Pod Wawelem Krakow",
-     "toplam": 146
+     "toplam": 152
     },
     {
      "ad": "Puro Kraków Stare Miasto",
@@ -2013,7 +2002,7 @@
      "ad": "ibis Kraków Stare Miasto",
      "kategori": "ucuz",
      "arama": "ibis Krakow Stare Miasto",
-     "toplam": 140
+     "toplam": 136
     }
    ],
    "havalimani_ulasim": {
@@ -2144,9 +2133,9 @@
    ],
    "butce": {
     "konforlu": {
-     "ucus": 559,
+     "ucus": 217,
      "transfer": 9,
-     "otel": 73,
+     "otel": 76,
      "ulasim": 6,
      "yemek": 70,
      "gezi": 15
@@ -2154,7 +2143,7 @@
     "ucuz": {
      "ucus": 217,
      "transfer": 9,
-     "otel": 70,
+     "otel": 68,
      "ulasim": 6,
      "yemek": 50,
      "gezi": 8
@@ -2166,7 +2155,7 @@
    },
    "ucus": {
     "oneri": {
-     "fiyat": 559,
+     "fiyat": 217,
      "havayolu": "THY",
      "aktarma": 0,
      "havalimani": "Krakov (KRK)",
@@ -2176,34 +2165,28 @@
     "secenekler": [
      {
       "fiyat": 217,
-      "havayolu": "THY gidiş + LOT dönüş",
-      "havalimani": "Krakov",
-      "not": "Cuma IST 08:00 → KRK 08:20, Pazar 06:40 dönüş"
-     },
-     {
-      "fiyat": 559,
       "havayolu": "THY",
       "havalimani": "Krakov",
-      "not": "Cuma IST 08:00 → KRK 08:20, Pazar 09:15 dönüş"
+      "not": "Cuma IST 08:00 → KRK 08:20"
      }
     ],
     "seviye": "normal",
-    "normal_aralik": "170–250 €"
+    "normal_aralik": "180–295 €"
    },
    "foto": "/img/sehir/krakov-noel.jpg",
    "foto_alt": "Krakov Ana Meydan ve Kumaş Hali, gün batımı",
    "foto_kaynak": "Unsplash · Lucas Albuquerque",
    "uygun_plan": true,
    "uyarilar": [
-    "Hotel Wentzl (Lüks, 405 €) üst sınıftaki Hotel Copernicus (İkonik, 401 €) otelinden pahalı",
-    "Hotel Saski (Konforlu, 475 €) üst sınıftaki Hotel Copernicus (İkonik, 401 €) otelinden pahalı",
-    "Hotel Saski (Konforlu, 475 €) üst sınıftaki Hotel Stary (Lüks, 300 €) otelinden pahalı",
-    "Hotel Saski (Konforlu, 475 €) üst sınıftaki Hotel Wentzl (Lüks, 405 €) otelinden pahalı"
+    "Hotel Wentzl (Lüks, 376 €) üst sınıftaki Hotel Copernicus (İkonik, 354 €) otelinden pahalı",
+    "Hotel Saski (Konforlu, 537 €) üst sınıftaki Hotel Copernicus (İkonik, 354 €) otelinden pahalı",
+    "Hotel Saski (Konforlu, 537 €) üst sınıftaki Hotel Stary (Lüks, 299 €) otelinden pahalı",
+    "Hotel Saski (Konforlu, 537 €) üst sınıftaki Hotel Wentzl (Lüks, 376 €) otelinden pahalı"
    ],
    "hikaye_poster": "/img/hikaye/noel-krakov.jpg",
    "hikaye_video": "/img/hikaye/noel-krakov.mp4",
    "hikaye_not": "Yapay zekâ ile üretilmiş Noel pazarı görüntüsü; temsilîdir.",
-   "robot_son_arama": "2026-12-05"
+   "robot_son_arama": "2026-12-12"
   },
   {
    "id": "brugge",
@@ -2233,31 +2216,32 @@
      "ad": "Hotel Dukes' Palace",
      "kategori": "ikonik",
      "arama": "Hotel Dukes Palace Brugge",
-     "toplam": 727
+     "toplam": 816
     },
     {
      "ad": "Hotel Heritage",
      "kategori": "pahali",
      "arama": "Hotel Heritage Bruges",
-     "toplam": 1080
+     "toplam": 936
     },
     {
      "ad": "Hotel Navarra",
      "kategori": "konforlu",
      "arama": "Hotel Navarra Brugge",
-     "toplam": 610
+     "toplam": 487
     },
     {
      "ad": "NH Brugge",
      "kategori": "konforlu",
      "arama": "NH Brugge",
-     "toplam": 575
+     "toplam": 586
     },
     {
      "ad": "Martin's Brugge",
      "kategori": "konforlu",
      "arama": "Martin's Brugge",
-     "toplam": 456
+     "toplam": 456,
+     "eski": true
     },
     {
      "ad": "ibis Brugge Centrum",
@@ -2269,7 +2253,7 @@
      "ad": "Hotel Montanus",
      "kategori": "pahali",
      "arama": "Hotel Montanus Brugge",
-     "toplam": 687
+     "toplam": 521
     }
    ],
    "havalimani_ulasim": {
@@ -2405,7 +2389,7 @@
    ],
    "butce": {
     "konforlu": {
-     "ucus": 206,
+     "ucus": 239,
      "transfer": 42,
      "otel": 228,
      "ulasim": 5,
@@ -2413,7 +2397,7 @@
      "gezi": 30
     },
     "ucuz": {
-     "ucus": 206,
+     "ucus": 239,
      "transfer": 42,
      "otel": 167,
      "ulasim": 5,
@@ -2427,35 +2411,42 @@
    },
    "ucus": {
     "oneri": {
-     "fiyat": 206,
-     "havayolu": "Pegasus",
+     "fiyat": 239,
+     "havayolu": "AJet",
      "aktarma": 0,
-     "havalimani": "Charleroi (CRL)",
-     "gidis": "Cuma SAW 15:30 → CRL 17:00 (PC925)",
+     "havalimani": "Brüksel (BRU)",
+     "gidis": "Cuma SAW 11:10 → BRU 12:50 (VF65)",
      "donus": "Pazar BRU 16:50 → SAW 22:20"
     },
     "secenekler": [
      {
-      "fiyat": 206,
-      "havayolu": "Pegasus",
-      "havalimani": "Charleroi",
-      "not": "Cuma SAW 15:30 → CRL 17:00"
+      "fiyat": 239,
+      "havayolu": "AJet",
+      "havalimani": "Brüksel",
+      "not": "Cuma SAW 11:10 → BRU 12:50, Pazar 16:50 dönüş"
+     },
+     {
+      "fiyat": 301,
+      "havayolu": "THY",
+      "havalimani": "Brüksel",
+      "not": "Cuma IST 12:45 → BRU 14:15, Pazar 18:35 dönüş"
      }
     ],
     "seviye": "normal",
-    "normal_aralik": "135–285 €"
+    "normal_aralik": "140–295 €"
    },
    "foto": "/img/sehir/brugge-noel.jpg",
    "foto_alt": "Brugge'de kanal ve tuğla evler",
    "foto_kaynak": "Unsplash · Suhail Kazi",
    "uygun_plan": true,
    "uyarilar": [
-    "Hotel Heritage (Lüks, 1080 €) üst sınıftaki Hotel Dukes' Palace (İkonik, 727 €) otelinden pahalı"
+    "Hotel Heritage (Lüks, 936 €) üst sınıftaki Hotel Dukes' Palace (İkonik, 816 €) otelinden pahalı",
+    "NH Brugge (Konforlu, 586 €) üst sınıftaki Hotel Montanus (Lüks, 521 €) otelinden pahalı"
    ],
    "hikaye_poster": "/img/hikaye/noel-brugge.jpg",
    "hikaye_video": "/img/hikaye/noel-brugge.mp4",
    "hikaye_not": "Yapay zekâ ile üretilmiş Noel pazarı görüntüsü; temsilîdir.",
-   "robot_son_arama": "2026-12-05"
+   "robot_son_arama": "2026-12-12"
   }
  ]
 }
