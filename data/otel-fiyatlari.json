@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-10T18:19:33.157Z",
+ "guncellendi": "2026-12-14T19:24:27.561Z",
  "kaynak": "Google Hotels (Apify: eiv/google-hotels-scraper)",
  "paraBirimi": "EUR",
  "konaklama": "Cuma giriş, Pazar çıkış, 2 gece, 2 yetişkin",
@@ -422,7 +422,7 @@
    6.13752
   ],
   "lux-cravat": [
-   49.60967,
+   49.6097,
    6.12983
   ],
   "lux-parc-beaux-arts": [
@@ -754,7 +754,7 @@
    24.10296
   ],
   "rix-kempinski": [
-   56.949220000000004,
+   56.94921,
    24.11324
   ],
   "rix-hotel-bergs": [
@@ -1067,7 +1067,7 @@
   ],
   "vno-astorija": [
    54.67741,
-   25.28745
+   25.28736
   ],
   "vno-stikliai": [
    54.68047,
@@ -1568,30 +1568,30 @@
  },
  "harcama": {
   "donem": "2026-11-28",
-  "usd": 12.65
+  "usd": 15.51
  },
  "sonCalisma": {
-  "tarih": "2026-12-10T18:19:33.157Z",
+  "tarih": "2026-12-14T19:24:27.561Z",
   "mod": "takvim",
-  "hafta_sonu": 4,
-  "kontrol": 1306,
-  "fiyatli": 1017,
-  "dogrulanamadi": 45,
-  "supheli": 36,
+  "hafta_sonu": 3,
+  "kontrol": 980,
+  "fiyatli": 800,
+  "dogrulanamadi": 36,
+  "supheli": 32,
   "vergi": {
-   "dahil": 52,
-   "eklendi": 965,
-   "bilinmiyor": 81
+   "dahil": 43,
+   "eklendi": 764,
+   "bilinmiyor": 60
   },
-  "tahminiMaliyetUsd": 3.77,
+  "tahminiMaliyetUsd": 2.86,
   "butceAtlanan": 0
  },
  "apifyKullanim": {
-  "usd": 16.18,
+  "usd": 19.67,
   "sinir": 100,
   "donemBasi": "2026-11-28",
   "donemSonu": "2026-12-27",
-  "kontrol": "2026-12-10T18:19:33.157Z"
+  "kontrol": "2026-12-14T19:24:27.561Z"
  },
  "olcumler": [
   {
@@ -1719,6 +1719,13 @@
    "sorgu": 1256,
    "usd": 3.5,
    "sorguBasi": 0.00279
+  },
+  {
+   "robot": "otel",
+   "t": "2026-12-14T19:24:27.561Z",
+   "sorgu": 952,
+   "usd": 2.73,
+   "sorguBasi": 0.00287
   }
  ],
  "sehirler": {
