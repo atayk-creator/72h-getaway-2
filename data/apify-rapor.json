@@ -1,41 +1,41 @@
 {
- "olusturuldu": "2026-12-07T16:07:50.525Z",
+ "olusturuldu": "2026-12-14T21:29:50.578Z",
  "donem": {
   "baslangic": "2026-11-28T00:00:00.000Z",
   "bitis": "2026-12-27T23:59:59.999Z"
  },
- "harcanan_usd": 11.64,
+ "harcanan_usd": 19.67,
  "sinir_usd": 100,
- "kalan_usd": 88.36,
- "calismalar_usd": 11.61,
- "depolama_ve_diger_usd": 0.03,
- "calisma_sayisi": 213,
+ "kalan_usd": 80.33,
+ "calismalar_usd": 19.62,
+ "depolama_ve_diger_usd": 0.05,
+ "calisma_sayisi": 291,
  "robotlar": [
   {
    "ad": "Otel fiyat robotu (Cuma-Pazar fiyatları)",
-   "usd": 8.35,
-   "calisma": 12,
+   "usd": 14.58,
+   "calisma": 19,
    "aktorler": {
-    "eiv~google-hotels-scraper": 8.35
-   }
-  },
-  {
-   "ad": "Deplasman fiyat robotu (takımlar ve Noel)",
-   "usd": 1.43,
-   "calisma": 149,
-   "aktorler": {
-    "eiv~google-hotels-scraper": 0.67,
-    "eiv~google-flights-scraper": 0.69,
-    "jindrich.bar~oebb-ticket-scraper": 0,
-    "jindrich.bar~deutsche-bahn-ticket-scraper": 0
+    "eiv~google-hotels-scraper": 14.59
    }
   },
   {
    "ad": "Uçak fiyat robotu (İstanbul çıkışlı, Cuma sabah - Pazar akşam)",
-   "usd": 0.92,
-   "calisma": 24,
+   "usd": 2.07,
+   "calisma": 58,
    "aktorler": {
-    "eiv~google-flights-scraper": 0.92
+    "eiv~google-flights-scraper": 2.07
+   }
+  },
+  {
+   "ad": "Deplasman fiyat robotu (takımlar ve Noel)",
+   "usd": 2.05,
+   "calisma": 185,
+   "aktorler": {
+    "eiv~google-hotels-scraper": 0.96,
+    "eiv~google-flights-scraper": 1.02,
+    "jindrich.bar~oebb-ticket-scraper": 0,
+    "jindrich.bar~deutsche-bahn-ticket-scraper": 0
    }
   },
   {
@@ -45,18 +45,26 @@
    "aktorler": {
     "compass~crawler-google-places": 0.91
    }
+  },
+  {
+   "ad": "Plan PDF rehberleri",
+   "usd": 0.01,
+   "calisma": 1,
+   "aktorler": {
+    "eiv~google-flights-scraper": 0.01
+   }
   }
  ],
  "aktorler": [
   {
    "ad": "eiv~google-hotels-scraper",
-   "usd": 9.03,
-   "calisma": 50
+   "usd": 15.55,
+   "calisma": 70
   },
   {
    "ad": "eiv~google-flights-scraper",
-   "usd": 1.63,
-   "calisma": 111
+   "usd": 3.12,
+   "calisma": 166
   },
   {
    "ad": "compass~crawler-google-places",
@@ -71,7 +79,7 @@
   {
    "ad": "jindrich.bar~oebb-ticket-scraper",
    "usd": 0,
-   "calisma": 12
+   "calisma": 15
   }
  ]
 }
