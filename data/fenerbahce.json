@@ -3,7 +3,7 @@
  "takim": "Fenerbahçe",
  "slug": "fenerbahce",
  "turnuva": "UEFA Şampiyonlar Ligi 2026-27 · lig aşaması",
- "guncellendi": "2026-12-08",
+ "guncellendi": "2026-12-16",
  "bilet": {
   "fiyat": 50,
   "yazi": "Deplasman tribünü biletleri Fenerbahçe üzerinden satılır. UEFA'nın deplasman bileti tavanı 2025-26'da 50 €'du; bu sezonun tavanını kulübün duyurusundan teyit et. İkinci el sitelerde (Viagogo vb.) fiyatlar 170 €'dan başlıyor ve deplasman tribününe giriş garanti değil.",
@@ -991,13 +991,13 @@
     {
      "ad": "The Palace",
      "kategori": "ikonik",
-     "toplam": 1001,
+     "toplam": 793,
      "arama": "The Palace a Luxury Collection Hotel Madrid"
     },
     {
      "ad": "Gran Hotel Inglés",
      "kategori": "pahali",
-     "toplam": 734,
+     "toplam": 635,
      "arama": "Gran Hotel Ingles Madrid"
     },
     {
@@ -1006,36 +1006,37 @@
      "toplam": null,
      "arama": "Rosewood Villa Magna Madrid",
      "eski": true,
-     "kontrol": "2160 € bulundu, diğer otellerin ortancasının 5.6 katı: süit/özel oda olabilir, gösterilmiyor"
+     "kontrol": "2460 € bulundu, diğer otellerin ortancasının 6.2 katı: süit/özel oda olabilir, gösterilmiyor"
     },
     {
      "ad": "Catalonia Las Cortes",
      "kategori": "konforlu",
-     "toplam": 389,
+     "toplam": 396,
      "arama": "Catalonia Las Cortes Madrid"
     },
     {
      "ad": "Hotel Preciados",
      "kategori": "konforlu",
-     "toplam": 305,
+     "toplam": 418,
      "arama": "Hotel Preciados Madrid"
     },
     {
      "ad": "Only YOU Boutique Hotel",
      "kategori": "konforlu",
      "toplam": 486,
-     "arama": "Only YOU Boutique Hotel Madrid Chueca"
+     "arama": "Only YOU Boutique Hotel Madrid Chueca",
+     "eski": true
     },
     {
      "ad": "ibis Styles Madrid Prado",
      "kategori": "ucuz",
-     "toplam": 266,
+     "toplam": 324,
      "arama": "ibis Styles Madrid Prado"
     },
     {
      "ad": "Hotel Europa",
      "kategori": "ucuz",
-     "toplam": 194,
+     "toplam": 219,
      "arama": "Hotel Europa Calle del Carmen Madrid"
     }
    ],
@@ -1050,7 +1051,7 @@
     "konforlu": {
      "ucus": 332,
      "transfer": 0,
-     "otel": 195,
+     "otel": 198,
      "bilet": 50,
      "ulasim": 23,
      "yemek": 150,
@@ -1059,7 +1060,7 @@
     "ucuz": {
      "ucus": 332,
      "transfer": 0,
-     "otel": 97,
+     "otel": 110,
      "bilet": 50,
      "ulasim": 23,
      "yemek": 110,
@@ -1190,7 +1191,7 @@
    "hikaye_not": "Ana sayfa hikâye görseli yapay zekâ ile üretildi (Higgsfield); bayraklar takım renklerinde, logosuz.",
    "uygun_plan": true,
    "uyarilar": [],
-   "robot_son_arama": "2026-11-14"
+   "robot_son_arama": "2026-12-16"
   }
  ],
  "kaynaklar": [
@@ -1218,9 +1219,9 @@
  "robot": {
   "aciklama": "scripts/deplasman-fiyat.mjs: yaklaşan maçların uçak + otel fiyatını günceller (2 günde bir). Kişi başı bütçenin uçak ve otel kalemleri buradan hesaplanır; diğer kalemler elle.",
   "her_kac_gun": 2,
-  "son_arama": "2026-12-08",
+  "son_arama": "2026-12-16",
   "butce_payi_usd": 5,
-  "son_maliyet_usd": 0.03
+  "son_maliyet_usd": 0
  },
  "bagimsiz": "Bağımsız bir seyahat planlayıcısıyız; Fenerbahçe Spor Kulübü ile resmî bir bağımız yoktur. Kulüp adı yalnızca maç bilgisini belirtmek için kullanılır.",
  "renk": {
