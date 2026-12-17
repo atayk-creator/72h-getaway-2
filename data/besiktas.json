@@ -7,7 +7,7 @@
   "a": "#FFFFFF",
   "b": "#111111"
  },
- "guncellendi": "2026-12-10",
+ "guncellendi": "2026-12-17",
  "bilet": {
   "fiyat": 50,
   "yazi": "Deplasman tribünü biletleri kulüp üzerinden satılır. UEFA'nın deplasman bileti tavanı 2025-26'da 50 €'du; bu sezonun tavanını kulübün duyurusundan teyit et. İkinci el sitelerde fiyatlar çok daha yüksek ve deplasman tribününe giriş garanti değil.",
@@ -16,9 +16,9 @@
  "robot": {
   "aciklama": "scripts/deplasman-fiyat.mjs: yaklaşan maçların uçak + otel (+ tren) fiyatını 2 günde bir günceller.",
   "her_kac_gun": 2,
-  "son_arama": "2026-12-10",
+  "son_arama": "2026-12-17",
   "butce_payi_usd": 5,
-  "son_maliyet_usd": 0
+  "son_maliyet_usd": 0.02
  },
  "bagimsiz": "Bağımsız bir seyahat planlayıcısıyız; Beşiktaş Jimnastik Kulübü ile resmî bir bağımız yoktur. Kulüp adı yalnızca maç bilgisini belirtmek için kullanılır.",
  "maclar": [
@@ -397,7 +397,7 @@
    ],
    "ucus": {
     "oneri": {
-     "fiyat": 228,
+     "fiyat": 256,
      "havayolu": "Air Serbia",
      "aktarma": 1,
      "havalimani": "Larnaka (LCA)",
@@ -406,75 +406,89 @@
     },
     "secenekler": [
      {
-      "fiyat": 228,
+      "fiyat": 256,
       "havayolu": "Air Serbia",
       "havalimani": "Larnaka",
-      "not": "Çarşamba IST 16:40 → LCA 16:50, Cuma 03:30 dönüş · 1 aktarma"
+      "not": "Çarşamba IST 16:40 → LCA 16:50 · 1 aktarma"
      },
      {
-      "fiyat": 353,
+      "fiyat": 366,
       "havayolu": "SKY express",
       "havalimani": "Larnaka",
-      "not": "Çarşamba IST 10:30 → LCA 19:10, Cuma 21:15 dönüş · 1 aktarma"
+      "not": "Çarşamba IST 10:30 → LCA 19:10 · 1 aktarma"
      },
      {
-      "fiyat": 357,
+      "fiyat": 392,
       "havayolu": "THY",
       "havalimani": "Larnaka",
-      "not": "Çarşamba IST 14:55 → LCA 16:50 · 1 aktarma"
+      "not": "Çarşamba IST 08:10 → LCA 13:50 · 1 aktarma"
      },
      {
-      "fiyat": 413,
+      "fiyat": 431,
+      "havayolu": "Lufthansa",
+      "havalimani": "Larnaka",
+      "not": "Çarşamba IST 19:05 → LCA 15:35 · 1 aktarma"
+     },
+     {
+      "fiyat": 462,
       "havayolu": "Aegean",
       "havalimani": "Larnaka",
       "not": "Çarşamba IST 11:30 → LCA 14:50 · 1 aktarma"
      },
      {
-      "fiyat": 478,
+      "fiyat": 497,
       "havayolu": "Royal Jordanian",
       "havalimani": "Larnaka",
       "not": "Çarşamba IST 22:10 → LCA 20:35 · 1 aktarma"
+     },
+     {
+      "fiyat": 524,
+      "havayolu": "EgyptAir",
+      "havalimani": "Larnaka",
+      "not": "Çarşamba IST 14:00 → LCA 18:10 · 1 aktarma"
      }
     ],
     "seviye": "dusuk",
-    "normal_aralik": "245–360 €"
+    "normal_aralik": "270–520 €"
    },
    "oteller": [
     {
      "ad": "Hilton Nicosia",
      "kategori": "pahali",
      "arama": "Hilton Nicosia",
-     "toplam": 360
+     "toplam": 360,
+     "eski": true
     },
     {
      "ad": "Cleopatra Hotel",
      "kategori": "konforlu",
      "arama": "Cleopatra Hotel Nicosia",
-     "toplam": 334
+     "toplam": 266
     },
     {
      "ad": "Classic Hotel",
      "kategori": "konforlu",
      "arama": "Classic Hotel Nicosia",
-     "toplam": 305
+     "toplam": 316
     },
     {
      "ad": "Centrum Hotel",
      "kategori": "konforlu",
      "arama": "Centrum Hotel Nicosia",
-     "toplam": 227
+     "toplam": 202
     },
     {
      "ad": "Asty Hotel",
      "kategori": "ucuz",
      "arama": "Asty Hotel Nicosia",
-     "toplam": 139
+     "toplam": 151
     },
     {
      "ad": "Castelli Hotel",
      "kategori": "ucuz",
      "arama": "Castelli Hotel Nicosia",
-     "toplam": 183
+     "toplam": 183,
+     "eski": true
     }
    ],
    "havalimani_ulasim": {
@@ -589,18 +603,18 @@
    ],
    "butce": {
     "konforlu": {
-     "ucus": 228,
+     "ucus": 256,
      "transfer": 16,
-     "otel": 114,
+     "otel": 101,
      "bilet": 50,
      "ulasim": 20,
      "yemek": 100,
      "gezi": 10
     },
     "ucuz": {
-     "ucus": 228,
+     "ucus": 256,
      "transfer": 16,
-     "otel": 70,
+     "otel": 76,
      "bilet": 50,
      "ulasim": 20,
      "yemek": 75,
@@ -619,7 +633,7 @@
    "foto_kaynak": "Unsplash · Maria Krasnova",
    "foto_alt": "Lefkoşa eski şehirde bir sokak",
    "foto_url": "https://unsplash.com/photos/VABDpI77JI0",
-   "robot_son_arama": "2026-11-14"
+   "robot_son_arama": "2026-12-17"
   }
  ],
  "kaynaklar": [
