@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-14T19:24:27.561Z",
+ "guncellendi": "2026-12-17T09:55:48.370Z",
  "kaynak": "Google Hotels (Apify: eiv/google-hotels-scraper)",
  "paraBirimi": "EUR",
  "konaklama": "Cuma giriş, Pazar çıkış, 2 gece, 2 yetişkin",
@@ -1067,7 +1067,7 @@
   ],
   "vno-astorija": [
    54.67741,
-   25.28736
+   25.28745
   ],
   "vno-stikliai": [
    54.68047,
@@ -1503,7 +1503,7 @@
   ],
   "bcn-hotel-arts": [
    41.38635,
-   2.19606
+   2.19605
   ],
   "bcn-majestic": [
    41.393440000000005,
@@ -1568,30 +1568,30 @@
  },
  "harcama": {
   "donem": "2026-11-28",
-  "usd": 15.51
+  "usd": 18.37
  },
  "sonCalisma": {
-  "tarih": "2026-12-14T19:24:27.561Z",
+  "tarih": "2026-12-17T09:55:48.370Z",
   "mod": "takvim",
   "hafta_sonu": 3,
-  "kontrol": 980,
-  "fiyatli": 800,
-  "dogrulanamadi": 36,
-  "supheli": 32,
+  "kontrol": 981,
+  "fiyatli": 797,
+  "dogrulanamadi": 24,
+  "supheli": 33,
   "vergi": {
-   "dahil": 43,
-   "eklendi": 764,
-   "bilinmiyor": 60
+   "dahil": 30,
+   "eklendi": 785,
+   "bilinmiyor": 39
   },
   "tahminiMaliyetUsd": 2.86,
   "butceAtlanan": 0
  },
  "apifyKullanim": {
-  "usd": 19.67,
+  "usd": 22.68,
   "sinir": 100,
   "donemBasi": "2026-11-28",
   "donemSonu": "2026-12-27",
-  "kontrol": "2026-12-14T19:24:27.561Z"
+  "kontrol": "2026-12-17T09:55:48.370Z"
  },
  "olcumler": [
   {
@@ -1726,6 +1726,13 @@
    "sorgu": 952,
    "usd": 2.73,
    "sorguBasi": 0.00287
+  },
+  {
+   "robot": "otel",
+   "t": "2026-12-17T09:55:48.370Z",
+   "sorgu": 954,
+   "usd": 2.71,
+   "sorguBasi": 0.00284
   }
  ],
  "sehirler": {
