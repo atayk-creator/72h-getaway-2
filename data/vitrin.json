@@ -110,7 +110,7 @@
      "kaynak": "Pexels"
     }
    ],
-   "normal": 912,
+   "normal": 972,
    "enUcuz": {
     "g": "2027-02-12",
     "toplam": 697
@@ -121,7 +121,7 @@
      "cikis": "2026-12-27",
      "toplam": 1336,
      "etiket": "pahali",
-     "fark": 46,
+     "fark": 37,
      "otelDolu": false
     },
     {
@@ -129,15 +129,15 @@
      "cikis": "2027-01-03",
      "toplam": 1582,
      "etiket": "pahali",
-     "fark": 73,
+     "fark": 63,
      "otelDolu": false
     },
     {
      "g": "2027-01-08",
      "cikis": "2027-01-10",
-     "toplam": 860,
+     "toplam": 1016,
      "etiket": "normal",
-     "fark": -6,
+     "fark": 4,
      "otelDolu": false
     },
     {
@@ -145,7 +145,7 @@
      "cikis": "2027-01-17",
      "toplam": 980,
      "etiket": "normal",
-     "fark": 7,
+     "fark": 1,
      "otelDolu": false
     },
     {
@@ -153,23 +153,23 @@
      "cikis": "2027-01-24",
      "toplam": 964,
      "etiket": "normal",
-     "fark": 6,
+     "fark": -1,
      "otelDolu": false
     },
     {
      "g": "2027-01-29",
      "cikis": "2027-01-31",
      "toplam": 844,
-     "etiket": "normal",
-     "fark": -7,
+     "etiket": "ucuz",
+     "fark": -13,
      "otelDolu": false
     },
     {
      "g": "2027-02-05",
      "cikis": "2027-02-07",
      "toplam": 852,
-     "etiket": "normal",
-     "fark": -7,
+     "etiket": "ucuz",
+     "fark": -12,
      "otelDolu": false
     },
     {
@@ -177,7 +177,7 @@
      "cikis": "2027-02-14",
      "toplam": 697,
      "etiket": "ucuz",
-     "fark": -24,
+     "fark": -28,
      "otelDolu": false
     }
    ]
@@ -199,10 +199,10 @@
      "kaynak": "Pexels"
     }
    ],
-   "normal": 672,
+   "normal": 559,
    "enUcuz": {
-    "g": "2027-02-12",
-    "toplam": 499
+    "g": "2027-01-15",
+    "toplam": 498
    },
    "haftalar": [
     {
@@ -210,7 +210,7 @@
      "cikis": "2026-12-27",
      "toplam": 784,
      "etiket": "pahali",
-     "fark": 17,
+     "fark": 40,
      "otelDolu": false
     },
     {
@@ -218,7 +218,7 @@
      "cikis": "2027-01-03",
      "toplam": 953,
      "etiket": "pahali",
-     "fark": 42,
+     "fark": 70,
      "otelDolu": false
     },
     {
@@ -233,18 +233,17 @@
     {
      "g": "2027-01-15",
      "cikis": "2027-01-17",
-     "toplam": null,
-     "etiket": null,
-     "fark": null,
-     "otelDolu": false,
-     "dogrulaniyor": true
+     "toplam": 498,
+     "etiket": "ucuz",
+     "fark": -11,
+     "otelDolu": false
     },
     {
      "g": "2027-01-22",
      "cikis": "2027-01-24",
      "toplam": 559,
-     "etiket": "ucuz",
-     "fark": -17,
+     "etiket": "normal",
+     "fark": 0,
      "otelDolu": false
     },
     {
@@ -270,7 +269,7 @@
      "cikis": "2027-02-14",
      "toplam": 499,
      "etiket": "ucuz",
-     "fark": -26,
+     "fark": -11,
      "otelDolu": false
     }
    ]
@@ -292,7 +291,7 @@
      "kaynak": "Pexels"
     }
    ],
-   "normal": 832,
+   "normal": 833,
    "enUcuz": {
     "g": "2027-02-05",
     "toplam": 764
@@ -301,9 +300,9 @@
     {
      "g": "2026-12-25",
      "cikis": "2026-12-27",
-     "toplam": 967,
+     "toplam": 943,
      "etiket": "pahali",
-     "fark": 16,
+     "fark": 13,
      "otelDolu": false
     },
     {
@@ -317,18 +316,19 @@
     {
      "g": "2027-01-08",
      "cikis": "2027-01-10",
-     "toplam": null,
-     "etiket": null,
-     "fark": null,
+     "toplam": 851,
+     "etiket": "normal",
+     "fark": 2,
      "otelDolu": false
     },
     {
      "g": "2027-01-15",
      "cikis": "2027-01-17",
-     "toplam": 849,
-     "etiket": "normal",
-     "fark": 2,
-     "otelDolu": false
+     "toplam": null,
+     "etiket": null,
+     "fark": null,
+     "otelDolu": false,
+     "dogrulaniyor": true
     },
     {
      "g": "2027-01-22",
@@ -407,7 +407,7 @@
     {
      "g": "2027-01-08",
      "cikis": "2027-01-10",
-     "toplam": 1010,
+     "toplam": 1014,
      "etiket": "normal",
      "fark": 4,
      "otelDolu": false
@@ -471,7 +471,7 @@
      "kaynak": "Pexels"
     }
    ],
-   "normal": 523,
+   "normal": 534,
    "enUcuz": {
     "g": "2027-01-22",
     "toplam": 402
@@ -482,7 +482,7 @@
      "cikis": "2026-12-27",
      "toplam": 608,
      "etiket": "pahali",
-     "fark": 16,
+     "fark": 14,
      "otelDolu": false
     },
     {
@@ -490,15 +490,15 @@
      "cikis": "2027-01-03",
      "toplam": 561,
      "etiket": "normal",
-     "fark": 7,
+     "fark": 5,
      "otelDolu": false
     },
     {
      "g": "2027-01-08",
      "cikis": "2027-01-10",
-     "toplam": 497,
+     "toplam": 543,
      "etiket": "normal",
-     "fark": -5,
+     "fark": 2,
      "otelDolu": false
     },
     {
@@ -506,7 +506,7 @@
      "cikis": "2027-01-17",
      "toplam": 525,
      "etiket": "normal",
-     "fark": 0,
+     "fark": -2,
      "otelDolu": false
     },
     {
@@ -514,7 +514,7 @@
      "cikis": "2027-01-24",
      "toplam": 402,
      "etiket": "ucuz",
-     "fark": -23,
+     "fark": -25,
      "otelDolu": false
     },
     {
@@ -522,7 +522,7 @@
      "cikis": "2027-01-31",
      "toplam": 522,
      "etiket": "normal",
-     "fark": 0,
+     "fark": -2,
      "otelDolu": false
     },
     {
@@ -530,7 +530,7 @@
      "cikis": "2027-02-07",
      "toplam": 589,
      "etiket": "pahali",
-     "fark": 13,
+     "fark": 10,
      "otelDolu": false
     },
     {
@@ -538,7 +538,7 @@
      "cikis": "2027-02-14",
      "toplam": 450,
      "etiket": "ucuz",
-     "fark": -14,
+     "fark": -16,
      "otelDolu": false
     }
    ]
@@ -653,18 +653,18 @@
      "kaynak": "Pexels"
     }
    ],
-   "normal": 962,
+   "normal": 1014,
    "enUcuz": {
-    "g": "2027-01-15",
-    "toplam": 762
+    "g": "2027-02-12",
+    "toplam": 814
    },
    "haftalar": [
     {
      "g": "2026-12-25",
      "cikis": "2026-12-27",
-     "toplam": null,
-     "etiket": null,
-     "fark": null,
+     "toplam": 891,
+     "etiket": "ucuz",
+     "fark": -12,
      "otelDolu": false
     },
     {
@@ -672,7 +672,7 @@
      "cikis": "2027-01-03",
      "toplam": 1339,
      "etiket": "pahali",
-     "fark": 39,
+     "fark": 32,
      "otelDolu": false
     },
     {
@@ -680,23 +680,23 @@
      "cikis": "2027-01-10",
      "toplam": 1225,
      "etiket": "pahali",
-     "fark": 27,
+     "fark": 21,
      "otelDolu": false
     },
     {
      "g": "2027-01-15",
      "cikis": "2027-01-17",
-     "toplam": 762,
-     "etiket": "ucuz",
-     "fark": -21,
+     "toplam": 1102,
+     "etiket": "normal",
+     "fark": 9,
      "otelDolu": false
     },
     {
      "g": "2027-01-22",
      "cikis": "2027-01-24",
      "toplam": 1066,
-     "etiket": "pahali",
-     "fark": 11,
+     "etiket": "normal",
+     "fark": 5,
      "otelDolu": false
     },
     {
@@ -704,7 +704,7 @@
      "cikis": "2027-01-31",
      "toplam": 962,
      "etiket": "normal",
-     "fark": 0,
+     "fark": -5,
      "otelDolu": false
     },
     {
@@ -712,7 +712,7 @@
      "cikis": "2027-02-07",
      "toplam": 927,
      "etiket": "normal",
-     "fark": -4,
+     "fark": -9,
      "otelDolu": false
     },
     {
@@ -720,7 +720,7 @@
      "cikis": "2027-02-14",
      "toplam": 814,
      "etiket": "ucuz",
-     "fark": -15,
+     "fark": -20,
      "otelDolu": false
     }
    ]
@@ -840,9 +840,9 @@
     {
      "g": "2026-12-25",
      "cikis": "2026-12-27",
-     "toplam": 1074,
+     "toplam": 1332,
      "etiket": "pahali",
-     "fark": 15,
+     "fark": 43,
      "otelDolu": false
     },
     {
@@ -920,7 +920,7 @@
      "kaynak": "Pexels"
     }
    ],
-   "normal": 958,
+   "normal": 1034,
    "enUcuz": {
     "g": "2027-01-29",
     "toplam": 902
@@ -929,9 +929,9 @@
     {
      "g": "2026-12-25",
      "cikis": "2026-12-27",
-     "toplam": 1350,
+     "toplam": 1360,
      "etiket": "pahali",
-     "fark": 41,
+     "fark": 32,
      "otelDolu": false
     },
     {
@@ -939,23 +939,23 @@
      "cikis": "2027-01-03",
      "toplam": 1565,
      "etiket": "pahali",
-     "fark": 63,
+     "fark": 51,
      "otelDolu": false
     },
     {
      "g": "2027-01-08",
      "cikis": "2027-01-10",
      "toplam": 1127,
-     "etiket": "pahali",
-     "fark": 18,
+     "etiket": "normal",
+     "fark": 9,
      "otelDolu": false
     },
     {
      "g": "2027-01-15",
      "cikis": "2027-01-17",
-     "toplam": 976,
-     "etiket": "normal",
-     "fark": 2,
+     "toplam": 1208,
+     "etiket": "pahali",
+     "fark": 17,
      "otelDolu": false
     },
     {
@@ -963,31 +963,31 @@
      "cikis": "2027-01-24",
      "toplam": 941,
      "etiket": "normal",
-     "fark": -2,
+     "fark": -9,
      "otelDolu": false
     },
     {
      "g": "2027-01-29",
      "cikis": "2027-01-31",
      "toplam": 902,
-     "etiket": "normal",
-     "fark": -6,
+     "etiket": "ucuz",
+     "fark": -13,
      "otelDolu": false
     },
     {
      "g": "2027-02-05",
      "cikis": "2027-02-07",
      "toplam": 930,
-     "etiket": "normal",
-     "fark": -3,
+     "etiket": "ucuz",
+     "fark": -10,
      "otelDolu": false
     },
     {
      "g": "2027-02-12",
      "cikis": "2027-02-14",
      "toplam": 930,
-     "etiket": "normal",
-     "fark": -3,
+     "etiket": "ucuz",
+     "fark": -10,
      "otelDolu": false
     }
    ]
@@ -1018,9 +1018,9 @@
     {
      "g": "2026-12-25",
      "cikis": "2026-12-27",
-     "toplam": 633,
+     "toplam": 737,
      "etiket": "pahali",
-     "fark": 22,
+     "fark": 42,
      "otelDolu": false
     },
     {
@@ -1042,9 +1042,9 @@
     {
      "g": "2027-01-15",
      "cikis": "2027-01-17",
-     "toplam": 493,
-     "etiket": "normal",
-     "fark": -5,
+     "toplam": 461,
+     "etiket": "ucuz",
+     "fark": -11,
      "otelDolu": false
     },
     {
@@ -1110,8 +1110,7 @@
      "toplam": null,
      "etiket": null,
      "fark": null,
-     "otelDolu": false,
-     "dogrulaniyor": true
+     "otelDolu": false
     },
     {
      "g": "2027-01-01",
@@ -1189,7 +1188,7 @@
      "kaynak": "Pexels"
     }
    ],
-   "normal": 643,
+   "normal": 651,
    "enUcuz": {
     "g": "2027-02-12",
     "toplam": 595
@@ -1198,10 +1197,11 @@
     {
      "g": "2026-12-25",
      "cikis": "2026-12-27",
-     "toplam": 636,
-     "etiket": "normal",
-     "fark": -1,
-     "otelDolu": false
+     "toplam": null,
+     "etiket": null,
+     "fark": null,
+     "otelDolu": false,
+     "dogrulaniyor": true
     },
     {
      "g": "2027-01-01",
@@ -1216,15 +1216,15 @@
      "cikis": "2027-01-10",
      "toplam": 1009,
      "etiket": "pahali",
-     "fark": 57,
+     "fark": 55,
      "otelDolu": false
     },
     {
      "g": "2027-01-15",
      "cikis": "2027-01-17",
-     "toplam": 654,
+     "toplam": 688,
      "etiket": "normal",
-     "fark": 2,
+     "fark": 6,
      "otelDolu": false
     },
     {
@@ -1232,7 +1232,7 @@
      "cikis": "2027-01-24",
      "toplam": 628,
      "etiket": "normal",
-     "fark": -2,
+     "fark": -4,
      "otelDolu": false
     },
     {
@@ -1240,7 +1240,7 @@
      "cikis": "2027-01-31",
      "toplam": 660,
      "etiket": "normal",
-     "fark": 3,
+     "fark": 1,
      "otelDolu": false
     },
     {
@@ -1248,7 +1248,7 @@
      "cikis": "2027-02-07",
      "toplam": 643,
      "etiket": "normal",
-     "fark": 0,
+     "fark": -1,
      "otelDolu": false
     },
     {
@@ -1256,7 +1256,7 @@
      "cikis": "2027-02-14",
      "toplam": 595,
      "etiket": "normal",
-     "fark": -7,
+     "fark": -9,
      "otelDolu": false
     }
    ]
@@ -1278,7 +1278,7 @@
      "kaynak": "Pexels"
     }
    ],
-   "normal": 1081,
+   "normal": 979,
    "enUcuz": {
     "g": "2027-01-15",
     "toplam": 848
@@ -1287,17 +1287,18 @@
     {
      "g": "2026-12-25",
      "cikis": "2026-12-27",
-     "toplam": 1328,
-     "etiket": "pahali",
-     "fark": 23,
-     "otelDolu": false
+     "toplam": null,
+     "etiket": null,
+     "fark": null,
+     "otelDolu": false,
+     "dogrulaniyor": true
     },
     {
      "g": "2027-01-01",
      "cikis": "2027-01-03",
      "toplam": 1777,
      "etiket": "pahali",
-     "fark": 64,
+     "fark": 82,
      "otelDolu": false
     },
     {
@@ -1305,7 +1306,7 @@
      "cikis": "2027-01-10",
      "toplam": 1660,
      "etiket": "pahali",
-     "fark": 53,
+     "fark": 70,
      "otelDolu": false
     },
     {
@@ -1313,23 +1314,23 @@
      "cikis": "2027-01-17",
      "toplam": 848,
      "etiket": "ucuz",
-     "fark": -22,
+     "fark": -13,
      "otelDolu": false
     },
     {
      "g": "2027-01-22",
      "cikis": "2027-01-24",
      "toplam": 891,
-     "etiket": "ucuz",
-     "fark": -18,
+     "etiket": "normal",
+     "fark": -9,
      "otelDolu": false
     },
     {
      "g": "2027-01-29",
      "cikis": "2027-01-31",
      "toplam": 922,
-     "etiket": "ucuz",
-     "fark": -15,
+     "etiket": "normal",
+     "fark": -6,
      "otelDolu": false
     },
     {
@@ -1337,15 +1338,15 @@
      "cikis": "2027-02-07",
      "toplam": 979,
      "etiket": "normal",
-     "fark": -10,
+     "fark": 0,
      "otelDolu": false
     },
     {
      "g": "2027-02-12",
      "cikis": "2027-02-14",
      "toplam": 1184,
-     "etiket": "normal",
-     "fark": 10,
+     "etiket": "pahali",
+     "fark": 21,
      "otelDolu": false
     }
    ]
@@ -1367,7 +1368,7 @@
      "kaynak": "Pexels"
     }
    ],
-   "normal": 1091,
+   "normal": 1262,
    "enUcuz": {
     "g": "2027-02-05",
     "toplam": 502
@@ -1376,18 +1377,17 @@
     {
      "g": "2026-12-25",
      "cikis": "2026-12-27",
-     "toplam": null,
-     "etiket": null,
-     "fark": null,
-     "otelDolu": false,
-     "dogrulaniyor": true
+     "toplam": 1271,
+     "etiket": "normal",
+     "fark": 1,
+     "otelDolu": false
     },
     {
      "g": "2027-01-01",
      "cikis": "2027-01-03",
-     "toplam": 1597,
+     "toplam": 1639,
      "etiket": "pahali",
-     "fark": 46,
+     "fark": 30,
      "otelDolu": false
     },
     {
@@ -1395,7 +1395,7 @@
      "cikis": "2027-01-10",
      "toplam": 1455,
      "etiket": "pahali",
-     "fark": 33,
+     "fark": 15,
      "otelDolu": false
     },
     {
@@ -1412,15 +1412,15 @@
      "cikis": "2027-01-24",
      "toplam": 920,
      "etiket": "ucuz",
-     "fark": -16,
+     "fark": -27,
      "otelDolu": false
     },
     {
      "g": "2027-01-29",
      "cikis": "2027-01-31",
      "toplam": 1262,
-     "etiket": "pahali",
-     "fark": 16,
+     "etiket": "normal",
+     "fark": 0,
      "otelDolu": false
     },
     {
@@ -1428,7 +1428,7 @@
      "cikis": "2027-02-07",
      "toplam": 502,
      "etiket": "ucuz",
-     "fark": -54,
+     "fark": -60,
      "otelDolu": false
     },
     {
@@ -1436,7 +1436,7 @@
      "cikis": "2027-02-14",
      "toplam": 502,
      "etiket": "ucuz",
-     "fark": -54,
+     "fark": -60,
      "otelDolu": false
     }
    ]
@@ -1467,9 +1467,9 @@
     {
      "g": "2026-12-25",
      "cikis": "2026-12-27",
-     "toplam": 871,
+     "toplam": 935,
      "etiket": "pahali",
-     "fark": 30,
+     "fark": 40,
      "otelDolu": false
     },
     {
@@ -1494,7 +1494,8 @@
      "toplam": null,
      "etiket": null,
      "fark": null,
-     "otelDolu": false
+     "otelDolu": false,
+     "dogrulaniyor": true
     },
     {
      "g": "2027-01-22",
@@ -1547,11 +1548,8 @@
      "kaynak": "Pexels"
     }
    ],
-   "normal": 941,
-   "enUcuz": {
-    "g": "2027-02-12",
-    "toplam": 635
-   },
+   "normal": null,
+   "enUcuz": null,
    "haftalar": [
     {
      "g": "2026-12-25",
@@ -1566,25 +1564,26 @@
      "g": "2027-01-01",
      "cikis": "2027-01-03",
      "toplam": 1248,
-     "etiket": "pahali",
-     "fark": 33,
+     "etiket": null,
+     "fark": null,
      "otelDolu": false
     },
     {
      "g": "2027-01-08",
      "cikis": "2027-01-10",
      "toplam": 1171,
-     "etiket": "pahali",
-     "fark": 24,
+     "etiket": null,
+     "fark": null,
      "otelDolu": false
     },
     {
      "g": "2027-01-15",
      "cikis": "2027-01-17",
-     "toplam": 711,
-     "etiket": "ucuz",
-     "fark": -24,
-     "otelDolu": false
+     "toplam": null,
+     "etiket": null,
+     "fark": null,
+     "otelDolu": false,
+     "dogrulaniyor": true
     },
     {
      "g": "2027-01-22",
@@ -1617,8 +1616,8 @@
      "g": "2027-02-12",
      "cikis": "2027-02-14",
      "toplam": 635,
-     "etiket": "ucuz",
-     "fark": -33,
+     "etiket": null,
+     "fark": null,
      "otelDolu": false
     }
    ]
@@ -1731,7 +1730,7 @@
      "kaynak": "Pexels"
     }
    ],
-   "normal": 568,
+   "normal": 570,
    "enUcuz": {
     "g": "2027-02-12",
     "toplam": 487
@@ -1740,9 +1739,9 @@
     {
      "g": "2026-12-25",
      "cikis": "2026-12-27",
-     "toplam": 1863,
+     "toplam": 1905,
      "etiket": "pahali",
-     "fark": 228,
+     "fark": 234,
      "otelDolu": false
     },
     {
@@ -1758,15 +1757,15 @@
      "cikis": "2027-01-10",
      "toplam": 675,
      "etiket": "pahali",
-     "fark": 19,
+     "fark": 18,
      "otelDolu": false
     },
     {
      "g": "2027-01-15",
      "cikis": "2027-01-17",
-     "toplam": 566,
-     "etiket": "normal",
-     "fark": 0,
+     "toplam": null,
+     "etiket": null,
+     "fark": null,
      "otelDolu": false
     },
     {
@@ -1798,7 +1797,7 @@
      "cikis": "2027-02-14",
      "toplam": 487,
      "etiket": "ucuz",
-     "fark": -14,
+     "fark": -15,
      "otelDolu": false
     }
    ]
@@ -1820,7 +1819,7 @@
      "kaynak": "Pexels"
     }
    ],
-   "normal": 590,
+   "normal": 627,
    "enUcuz": {
     "g": "2027-01-22",
     "toplam": 493
@@ -1829,17 +1828,17 @@
     {
      "g": "2026-12-25",
      "cikis": "2026-12-27",
-     "toplam": null,
-     "etiket": null,
-     "fark": null,
+     "toplam": 815,
+     "etiket": "pahali",
+     "fark": 30,
      "otelDolu": false
     },
     {
      "g": "2027-01-01",
      "cikis": "2027-01-03",
-     "toplam": 760,
+     "toplam": 748,
      "etiket": "pahali",
-     "fark": 29,
+     "fark": 19,
      "otelDolu": false
     },
     {
@@ -1847,7 +1846,7 @@
      "cikis": "2027-01-10",
      "toplam": 627,
      "etiket": "normal",
-     "fark": 6,
+     "fark": 0,
      "otelDolu": false
     },
     {
@@ -1863,15 +1862,15 @@
      "cikis": "2027-01-24",
      "toplam": 493,
      "etiket": "ucuz",
-     "fark": -17,
+     "fark": -21,
      "otelDolu": false
     },
     {
      "g": "2027-01-29",
      "cikis": "2027-01-31",
      "toplam": 553,
-     "etiket": "normal",
-     "fark": -6,
+     "etiket": "ucuz",
+     "fark": -12,
      "otelDolu": false
     },
     {
@@ -1909,26 +1908,26 @@
      "kaynak": "Pexels"
     }
    ],
-   "normal": 560,
+   "normal": 592,
    "enUcuz": {
-    "g": "2027-01-15",
-    "toplam": 487
+    "g": "2027-01-29",
+    "toplam": 507
    },
    "haftalar": [
     {
      "g": "2026-12-25",
      "cikis": "2026-12-27",
-     "toplam": 727,
+     "toplam": 1115,
      "etiket": "pahali",
-     "fark": 30,
+     "fark": 88,
      "otelDolu": false
     },
     {
      "g": "2027-01-01",
      "cikis": "2027-01-03",
-     "toplam": 1295,
+     "toplam": 1751,
      "etiket": "pahali",
-     "fark": 131,
+     "fark": 196,
      "otelDolu": false
     },
     {
@@ -1936,39 +1935,39 @@
      "cikis": "2027-01-10",
      "toplam": 736,
      "etiket": "pahali",
-     "fark": 31,
+     "fark": 24,
      "otelDolu": false
     },
     {
      "g": "2027-01-15",
      "cikis": "2027-01-17",
-     "toplam": 487,
-     "etiket": "ucuz",
-     "fark": -13,
+     "toplam": null,
+     "etiket": null,
+     "fark": null,
      "otelDolu": false
     },
     {
      "g": "2027-01-22",
      "cikis": "2027-01-24",
      "toplam": 511,
-     "etiket": "normal",
-     "fark": -9,
+     "etiket": "ucuz",
+     "fark": -14,
      "otelDolu": false
     },
     {
      "g": "2027-01-29",
      "cikis": "2027-01-31",
      "toplam": 507,
-     "etiket": "normal",
-     "fark": -10,
+     "etiket": "ucuz",
+     "fark": -14,
      "otelDolu": false
     },
     {
      "g": "2027-02-05",
      "cikis": "2027-02-07",
      "toplam": 528,
-     "etiket": "normal",
-     "fark": -6,
+     "etiket": "ucuz",
+     "fark": -11,
      "otelDolu": false
     },
     {
@@ -1976,7 +1975,7 @@
      "cikis": "2027-02-14",
      "toplam": 592,
      "etiket": "normal",
-     "fark": 6,
+     "fark": 0,
      "otelDolu": false
     }
    ]
@@ -2001,21 +2000,21 @@
    "normal": 622,
    "enUcuz": {
     "g": "2027-01-15",
-    "toplam": 513
+    "toplam": 547
    },
    "haftalar": [
     {
      "g": "2026-12-25",
      "cikis": "2026-12-27",
-     "toplam": 656,
-     "etiket": "normal",
-     "fark": 5,
+     "toplam": 700,
+     "etiket": "pahali",
+     "fark": 13,
      "otelDolu": false
     },
     {
      "g": "2027-01-01",
      "cikis": "2027-01-03",
-     "toplam": 841,
+     "toplam": 843,
      "etiket": "pahali",
      "fark": 35,
      "otelDolu": false
@@ -2031,9 +2030,9 @@
     {
      "g": "2027-01-15",
      "cikis": "2027-01-17",
-     "toplam": 513,
+     "toplam": 547,
      "etiket": "ucuz",
-     "fark": -18,
+     "fark": -12,
      "otelDolu": false
     },
     {
@@ -2087,7 +2086,7 @@
      "kaynak": "Pexels"
     }
    ],
-   "normal": 573,
+   "normal": 577,
    "enUcuz": {
     "g": "2027-02-12",
     "toplam": 548
@@ -2096,17 +2095,17 @@
     {
      "g": "2026-12-25",
      "cikis": "2026-12-27",
-     "toplam": 993,
+     "toplam": 971,
      "etiket": "pahali",
-     "fark": 73,
+     "fark": 68,
      "otelDolu": false
     },
     {
      "g": "2027-01-01",
      "cikis": "2027-01-03",
-     "toplam": 800,
+     "toplam": 836,
      "etiket": "pahali",
-     "fark": 40,
+     "fark": 45,
      "otelDolu": false
     },
     {
@@ -2114,15 +2113,15 @@
      "cikis": "2027-01-10",
      "toplam": 741,
      "etiket": "pahali",
-     "fark": 29,
+     "fark": 28,
      "otelDolu": false
     },
     {
      "g": "2027-01-15",
      "cikis": "2027-01-17",
-     "toplam": 570,
+     "toplam": 578,
      "etiket": "normal",
-     "fark": -1,
+     "fark": 0,
      "otelDolu": false
     },
     {
@@ -2130,7 +2129,7 @@
      "cikis": "2027-01-24",
      "toplam": 576,
      "etiket": "normal",
-     "fark": 1,
+     "fark": 0,
      "otelDolu": false
     },
     {
@@ -2138,7 +2137,7 @@
      "cikis": "2027-01-31",
      "toplam": 555,
      "etiket": "normal",
-     "fark": -3,
+     "fark": -4,
      "otelDolu": false
     },
     {
@@ -2146,7 +2145,7 @@
      "cikis": "2027-02-07",
      "toplam": 555,
      "etiket": "normal",
-     "fark": -3,
+     "fark": -4,
      "otelDolu": false
     },
     {
@@ -2154,7 +2153,7 @@
      "cikis": "2027-02-14",
      "toplam": 548,
      "etiket": "normal",
-     "fark": -4,
+     "fark": -5,
      "otelDolu": false
     }
    ]
@@ -2176,7 +2175,7 @@
      "kaynak": "Pexels"
     }
    ],
-   "normal": 548,
+   "normal": 504,
    "enUcuz": {
     "g": "2027-01-22",
     "toplam": 386
@@ -2185,9 +2184,9 @@
     {
      "g": "2026-12-25",
      "cikis": "2026-12-27",
-     "toplam": 943,
+     "toplam": 681,
      "etiket": "pahali",
-     "fark": 72,
+     "fark": 35,
      "otelDolu": false
     },
     {
@@ -2195,23 +2194,23 @@
      "cikis": "2027-01-03",
      "toplam": 743,
      "etiket": "pahali",
-     "fark": 36,
+     "fark": 47,
      "otelDolu": false
     },
     {
      "g": "2027-01-08",
      "cikis": "2027-01-10",
      "toplam": 466,
-     "etiket": "ucuz",
-     "fark": -15,
+     "etiket": "normal",
+     "fark": -8,
      "otelDolu": false
     },
     {
      "g": "2027-01-15",
      "cikis": "2027-01-17",
-     "toplam": 553,
+     "toplam": 455,
      "etiket": "normal",
-     "fark": 1,
+     "fark": -10,
      "otelDolu": false
     },
     {
@@ -2219,7 +2218,7 @@
      "cikis": "2027-01-24",
      "toplam": 386,
      "etiket": "ucuz",
-     "fark": -30,
+     "fark": -24,
      "otelDolu": false
     },
     {
@@ -2227,7 +2226,7 @@
      "cikis": "2027-01-31",
      "toplam": 407,
      "etiket": "ucuz",
-     "fark": -26,
+     "fark": -19,
      "otelDolu": false
     },
     {
@@ -2235,15 +2234,15 @@
      "cikis": "2027-02-07",
      "toplam": 543,
      "etiket": "normal",
-     "fark": -1,
+     "fark": 8,
      "otelDolu": false
     },
     {
      "g": "2027-02-12",
      "cikis": "2027-02-14",
      "toplam": 573,
-     "etiket": "normal",
-     "fark": 5,
+     "etiket": "pahali",
+     "fark": 14,
      "otelDolu": false
     }
    ]
@@ -2265,7 +2264,7 @@
      "kaynak": "Pexels"
     }
    ],
-   "normal": 486,
+   "normal": 496,
    "enUcuz": {
     "g": "2027-01-15",
     "toplam": 464
@@ -2274,18 +2273,17 @@
     {
      "g": "2026-12-25",
      "cikis": "2026-12-27",
-     "toplam": null,
-     "etiket": null,
-     "fark": null,
-     "otelDolu": false,
-     "dogrulaniyor": true
+     "toplam": 599,
+     "etiket": "pahali",
+     "fark": 21,
+     "otelDolu": false
     },
     {
      "g": "2027-01-01",
      "cikis": "2027-01-03",
      "toplam": 506,
      "etiket": "normal",
-     "fark": 4,
+     "fark": 2,
      "otelDolu": false
     },
     {
@@ -2293,7 +2291,7 @@
      "cikis": "2027-01-10",
      "toplam": 564,
      "etiket": "pahali",
-     "fark": 16,
+     "fark": 14,
      "otelDolu": false
     },
     {
@@ -2301,7 +2299,7 @@
      "cikis": "2027-01-17",
      "toplam": 464,
      "etiket": "normal",
-     "fark": -5,
+     "fark": -7,
      "otelDolu": false
     },
     {
@@ -2309,7 +2307,7 @@
      "cikis": "2027-01-24",
      "toplam": 469,
      "etiket": "normal",
-     "fark": -3,
+     "fark": -5,
      "otelDolu": false
     },
     {
@@ -2317,7 +2315,7 @@
      "cikis": "2027-01-31",
      "toplam": 567,
      "etiket": "pahali",
-     "fark": 17,
+     "fark": 14,
      "otelDolu": false
     },
     {
@@ -2325,7 +2323,7 @@
      "cikis": "2027-02-07",
      "toplam": 486,
      "etiket": "normal",
-     "fark": 0,
+     "fark": -2,
      "otelDolu": false
     },
     {
@@ -2333,7 +2331,7 @@
      "cikis": "2027-02-14",
      "toplam": 465,
      "etiket": "normal",
-     "fark": -4,
+     "fark": -6,
      "otelDolu": false
     }
    ]
@@ -2388,10 +2386,11 @@
     {
      "g": "2027-01-15",
      "cikis": "2027-01-17",
-     "toplam": 625,
+     "toplam": null,
      "etiket": null,
      "fark": null,
-     "otelDolu": false
+     "otelDolu": false,
+     "dogrulaniyor": true
     },
     {
      "g": "2027-01-22",
@@ -2533,7 +2532,7 @@
     {
      "g": "2026-12-25",
      "cikis": "2026-12-27",
-     "toplam": 917,
+     "toplam": 911,
      "etiket": null,
      "fark": null,
      "otelDolu": false
@@ -2606,7 +2605,7 @@
     {
      "g": "2026-12-25",
      "cikis": "2026-12-27",
-     "toplam": 1002,
+     "toplam": 978,
      "etiket": null,
      "fark": null,
      "otelDolu": false
@@ -2679,11 +2678,10 @@
     {
      "g": "2026-12-25",
      "cikis": "2026-12-27",
-     "toplam": null,
+     "toplam": 1155,
      "etiket": null,
      "fark": null,
-     "otelDolu": false,
-     "dogrulaniyor": true
+     "otelDolu": false
     },
     {
      "g": "2027-01-01",
@@ -2708,7 +2706,8 @@
      "toplam": null,
      "etiket": null,
      "fark": null,
-     "otelDolu": true
+     "otelDolu": true,
+     "dogrulaniyor": true
     },
     {
      "g": "2027-01-22",
@@ -2755,7 +2754,7 @@
     {
      "g": "2026-12-25",
      "cikis": "2026-12-27",
-     "toplam": 1996,
+     "toplam": 2448,
      "etiket": null,
      "fark": null,
      "otelDolu": false
@@ -2829,7 +2828,7 @@
     {
      "g": "2026-12-25",
      "cikis": "2026-12-27",
-     "toplam": null,
+     "toplam": 592,
      "etiket": null,
      "fark": null,
      "otelDolu": false
@@ -2902,7 +2901,7 @@
     {
      "g": "2026-12-25",
      "cikis": "2026-12-27",
-     "toplam": 635,
+     "toplam": 647,
      "etiket": null,
      "fark": null,
      "otelDolu": false
@@ -2975,7 +2974,7 @@
     {
      "g": "2026-12-25",
      "cikis": "2026-12-27",
-     "toplam": 501,
+     "toplam": null,
      "etiket": null,
      "fark": null,
      "otelDolu": false
@@ -3049,7 +3048,7 @@
     {
      "g": "2026-12-25",
      "cikis": "2026-12-27",
-     "toplam": 520,
+     "toplam": 478,
      "etiket": null,
      "fark": null,
      "otelDolu": false
@@ -3122,7 +3121,7 @@
     {
      "g": "2026-12-25",
      "cikis": "2026-12-27",
-     "toplam": 1420,
+     "toplam": 9848,
      "etiket": null,
      "fark": null,
      "otelDolu": false
@@ -3214,7 +3213,7 @@
     {
      "g": "2026-12-25",
      "cikis": "2026-12-27",
-     "toplam": 1168,
+     "toplam": 1300,
      "etiket": null,
      "fark": null,
      "otelDolu": false
@@ -3287,7 +3286,7 @@
     {
      "g": "2026-12-25",
      "cikis": "2026-12-27",
-     "toplam": 812,
+     "toplam": null,
      "etiket": null,
      "fark": null,
      "otelDolu": false
@@ -3314,7 +3313,8 @@
      "toplam": null,
      "etiket": null,
      "fark": null,
-     "otelDolu": true
+     "otelDolu": true,
+     "dogrulaniyor": true
     },
     {
      "g": "2027-01-22",
@@ -3361,7 +3361,7 @@
     {
      "g": "2026-12-25",
      "cikis": "2026-12-27",
-     "toplam": 1212,
+     "toplam": 1186,
      "etiket": null,
      "fark": null,
      "otelDolu": false
