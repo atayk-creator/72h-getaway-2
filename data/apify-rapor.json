@@ -1,41 +1,41 @@
 {
- "olusturuldu": "2026-12-14T21:29:50.578Z",
+ "olusturuldu": "2026-12-21T12:16:12.302Z",
  "donem": {
   "baslangic": "2026-11-28T00:00:00.000Z",
   "bitis": "2026-12-27T23:59:59.999Z"
  },
- "harcanan_usd": 19.67,
+ "harcanan_usd": 26.85,
  "sinir_usd": 100,
- "kalan_usd": 80.33,
- "calismalar_usd": 19.62,
- "depolama_ve_diger_usd": 0.05,
- "calisma_sayisi": 291,
+ "kalan_usd": 73.15,
+ "calismalar_usd": 26.78,
+ "depolama_ve_diger_usd": 0.06,
+ "calisma_sayisi": 368,
  "robotlar": [
   {
    "ad": "Otel fiyat robotu (Cuma-Pazar fiyatları)",
-   "usd": 14.58,
-   "calisma": 19,
+   "usd": 21.06,
+   "calisma": 30,
    "aktorler": {
-    "eiv~google-hotels-scraper": 14.59
-   }
-  },
-  {
-   "ad": "Uçak fiyat robotu (İstanbul çıkışlı, Cuma sabah - Pazar akşam)",
-   "usd": 2.07,
-   "calisma": 58,
-   "aktorler": {
-    "eiv~google-flights-scraper": 2.07
+    "eiv~google-hotels-scraper": 21.07
    }
   },
   {
    "ad": "Deplasman fiyat robotu (takımlar ve Noel)",
-   "usd": 2.05,
-   "calisma": 185,
+   "usd": 2.51,
+   "calisma": 240,
    "aktorler": {
-    "eiv~google-hotels-scraper": 0.96,
-    "eiv~google-flights-scraper": 1.02,
+    "eiv~google-hotels-scraper": 1.23,
+    "eiv~google-flights-scraper": 1.22,
     "jindrich.bar~oebb-ticket-scraper": 0,
     "jindrich.bar~deutsche-bahn-ticket-scraper": 0
+   }
+  },
+  {
+   "ad": "Uçak fiyat robotu (İstanbul çıkışlı, Cuma sabah - Pazar akşam)",
+   "usd": 2.29,
+   "calisma": 69,
+   "aktorler": {
+    "eiv~google-flights-scraper": 2.28
    }
   },
   {
@@ -58,13 +58,13 @@
  "aktorler": [
   {
    "ad": "eiv~google-hotels-scraper",
-   "usd": 15.55,
-   "calisma": 70
+   "usd": 22.3,
+   "calisma": 96
   },
   {
    "ad": "eiv~google-flights-scraper",
-   "usd": 3.12,
-   "calisma": 166
+   "usd": 3.53,
+   "calisma": 217
   },
   {
    "ad": "compass~crawler-google-places",
