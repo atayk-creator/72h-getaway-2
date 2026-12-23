@@ -11,13 +11,13 @@
   "ink": "#F6C453",
   "mk": "#FFFFFF"
  },
- "guncellendi": "2026-12-21",
+ "guncellendi": "2026-12-23",
  "robot": {
   "aciklama": "scripts/deplasman-fiyat.mjs: yaklaşan hafta sonlarının uçak + otel fiyatını 2 günde bir günceller.",
   "her_kac_gun": 2,
-  "son_arama": "2026-12-21",
+  "son_arama": "2026-12-23",
   "butce_payi_usd": 5,
-  "son_maliyet_usd": 0.03
+  "son_maliyet_usd": 0
  },
  "kaynaklar": [
   {
@@ -1975,37 +1975,37 @@
      "ad": "Hotel Copernicus",
      "kategori": "ikonik",
      "arama": "Hotel Copernicus Krakow",
-     "toplam": 359
+     "toplam": 402
     },
     {
      "ad": "Hotel Stary",
      "kategori": "pahali",
      "arama": "Hotel Stary Krakow",
-     "toplam": 301
+     "toplam": 300
     },
     {
      "ad": "Hotel Wentzl",
      "kategori": "pahali",
      "arama": "Hotel Wentzl Krakow",
-     "toplam": 266
+     "toplam": 235
     },
     {
      "ad": "Hotel Saski",
      "kategori": "konforlu",
      "arama": "Hotel Saski Krakow",
-     "toplam": 710
+     "toplam": 746
     },
     {
      "ad": "Mercure Kraków Stare Miasto",
      "kategori": "konforlu",
      "arama": "Mercure Krakow Stare Miasto",
-     "toplam": 236
+     "toplam": 272
     },
     {
      "ad": "Hotel Pod Wawelem",
      "kategori": "konforlu",
      "arama": "Hotel Pod Wawelem Krakow",
-     "toplam": 164
+     "toplam": 135
     },
     {
      "ad": "Puro Kraków Stare Miasto",
@@ -2018,7 +2018,7 @@
      "ad": "ibis Kraków Stare Miasto",
      "kategori": "ucuz",
      "arama": "ibis Krakow Stare Miasto",
-     "toplam": 134
+     "toplam": 148
     }
    ],
    "havalimani_ulasim": {
@@ -2151,7 +2151,7 @@
     "konforlu": {
      "ucus": 239,
      "transfer": 9,
-     "otel": 82,
+     "otel": 68,
      "ulasim": 6,
      "yemek": 70,
      "gezi": 15
@@ -2159,15 +2159,14 @@
     "ucuz": {
      "ucus": 239,
      "transfer": 9,
-     "otel": 67,
+     "otel": 74,
      "ulasim": 6,
      "yemek": 50,
      "gezi": 8
     }
    },
    "secim": {
-    "konforlu": "Hotel Pod Wawelem",
-    "ucuz": "ibis Kraków Stare Miasto"
+    "konforlu": "Hotel Pod Wawelem"
    },
    "ucus": {
     "oneri": {
@@ -2192,16 +2191,18 @@
    "foto": "/img/sehir/krakov-noel.jpg",
    "foto_alt": "Krakov Ana Meydan ve Kumaş Hali, gün batımı",
    "foto_kaynak": "Unsplash · Lucas Albuquerque",
-   "uygun_plan": true,
+   "uygun_plan": false,
    "uyarilar": [
-    "Hotel Saski (Konforlu, 710 €) üst sınıftaki Hotel Copernicus (İkonik, 359 €) otelinden pahalı",
-    "Hotel Saski (Konforlu, 710 €) üst sınıftaki Hotel Stary (Lüks, 301 €) otelinden pahalı",
-    "Hotel Saski (Konforlu, 710 €) üst sınıftaki Hotel Wentzl (Lüks, 266 €) otelinden pahalı"
+    "Hotel Saski (Konforlu, 746 €) üst sınıftaki Hotel Copernicus (İkonik, 402 €) otelinden pahalı",
+    "Hotel Saski (Konforlu, 746 €) üst sınıftaki Hotel Stary (Lüks, 300 €) otelinden pahalı",
+    "Hotel Saski (Konforlu, 746 €) üst sınıftaki Hotel Wentzl (Lüks, 235 €) otelinden pahalı",
+    "Mercure Kraków Stare Miasto (Konforlu, 272 €) üst sınıftaki Hotel Wentzl (Lüks, 235 €) otelinden pahalı",
+    "ibis Kraków Stare Miasto (Uygun, 148 €) üst sınıftaki Hotel Pod Wawelem (Konforlu, 135 €) otelinden pahalı"
    ],
    "hikaye_poster": "/img/hikaye/noel-krakov.jpg",
    "hikaye_video": "/img/hikaye/noel-krakov.mp4",
    "hikaye_not": "Yapay zekâ ile üretilmiş Noel pazarı görüntüsü; temsilîdir.",
-   "robot_son_arama": "2026-12-21"
+   "robot_son_arama": "2026-12-23"
   },
   {
    "id": "brugge",
@@ -2231,44 +2232,44 @@
      "ad": "Hotel Dukes' Palace",
      "kategori": "ikonik",
      "arama": "Hotel Dukes Palace Brugge",
-     "toplam": 798
+     "toplam": 814
     },
     {
      "ad": "Hotel Heritage",
      "kategori": "pahali",
      "arama": "Hotel Heritage Bruges",
-     "toplam": 915,
-     "eski": true
+     "toplam": 763
     },
     {
      "ad": "Hotel Navarra",
      "kategori": "konforlu",
      "arama": "Hotel Navarra Brugge",
-     "toplam": 426
+     "toplam": 465
     },
     {
      "ad": "NH Brugge",
      "kategori": "konforlu",
      "arama": "NH Brugge",
-     "toplam": 509
+     "toplam": 606
     },
     {
      "ad": "Martin's Brugge",
      "kategori": "konforlu",
      "arama": "Martin's Brugge",
-     "toplam": 296
+     "toplam": 296,
+     "eski": true
     },
     {
      "ad": "ibis Brugge Centrum",
      "kategori": "ucuz",
      "arama": "ibis Brugge Centrum",
-     "toplam": 325
+     "toplam": 321
     },
     {
      "ad": "Hotel Montanus",
      "kategori": "pahali",
      "arama": "Hotel Montanus Brugge",
-     "toplam": 539
+     "toplam": 436
     }
    ],
    "havalimani_ulasim": {
@@ -2414,7 +2415,7 @@
     "ucuz": {
      "ucus": 128,
      "transfer": 42,
-     "otel": 163,
+     "otel": 161,
      "ulasim": 5,
      "yemek": 85,
      "gezi": 15
@@ -2460,13 +2461,14 @@
    "foto_kaynak": "Unsplash · Suhail Kazi",
    "uygun_plan": false,
    "uyarilar": [
-    "Hotel Heritage (Lüks, 915 €) üst sınıftaki Hotel Dukes' Palace (İkonik, 798 €) otelinden pahalı",
-    "ibis Brugge Centrum (Uygun, 325 €) üst sınıftaki Martin's Brugge (Konforlu, 296 €) otelinden pahalı"
+    "Hotel Navarra (Konforlu, 465 €) üst sınıftaki Hotel Montanus (Lüks, 436 €) otelinden pahalı",
+    "NH Brugge (Konforlu, 606 €) üst sınıftaki Hotel Montanus (Lüks, 436 €) otelinden pahalı",
+    "ibis Brugge Centrum (Uygun, 321 €) üst sınıftaki Martin's Brugge (Konforlu, 296 €) otelinden pahalı"
    ],
    "hikaye_poster": "/img/hikaye/noel-brugge.jpg",
    "hikaye_video": "/img/hikaye/noel-brugge.mp4",
    "hikaye_not": "Yapay zekâ ile üretilmiş Noel pazarı görüntüsü; temsilîdir.",
-   "robot_son_arama": "2026-12-21"
+   "robot_son_arama": "2026-12-23"
   }
  ]
 }

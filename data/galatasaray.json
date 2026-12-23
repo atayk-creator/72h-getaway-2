@@ -7,7 +7,7 @@
   "a": "#FDB912",
   "b": "#A90432"
  },
- "guncellendi": "2026-12-16",
+ "guncellendi": "2026-12-23",
  "bilet": {
   "fiyat": 50,
   "yazi": "Deplasman tribünü biletleri kulüp üzerinden satılır. UEFA'nın deplasman bileti tavanı 2025-26'da 50 €'du; bu sezonun tavanını kulübün duyurusundan teyit et. İkinci el sitelerde fiyatlar çok daha yüksek ve deplasman tribününe giriş garanti değil.",
@@ -16,9 +16,9 @@
  "robot": {
   "aciklama": "scripts/deplasman-fiyat.mjs: yaklaşan maçların uçak + otel (+ tren) fiyatını 2 günde bir günceller.",
   "her_kac_gun": 2,
-  "son_arama": "2026-12-16",
+  "son_arama": "2026-12-23",
   "butce_payi_usd": 5,
-  "son_maliyet_usd": 0.04
+  "son_maliyet_usd": 0.02
  },
  "bagimsiz": "Bağımsız bir seyahat planlayıcısıyız; Galatasaray Spor Kulübü ile resmî bir bağımız yoktur. Kulüp adı yalnızca maç bilgisini belirtmek için kullanılır.",
  "maclar": [
@@ -371,54 +371,49 @@
      "ad": "Mandarin Oriental Lutetia",
      "kategori": "ikonik",
      "arama": "Mandarin Oriental Lutetia Paris",
-     "toplam": null,
-     "eski": true,
-     "kontrol": "2940 € bulundu, diğer otellerin ortancasının 5.0 katı: süit/özel oda olabilir, gösterilmiyor"
+     "toplam": 3648
     },
     {
      "ad": "Le Meurice",
      "kategori": "pahali",
      "arama": "Hotel Le Meurice Paris",
-     "toplam": null,
-     "eski": true,
-     "kontrol": "3000 € bulundu, diğer otellerin ortancasının 5.1 katı: süit/özel oda olabilir, gösterilmiyor"
+     "toplam": 3042
     },
     {
      "ad": "Hôtel Regina Louvre",
      "kategori": "pahali",
      "arama": "Hotel Regina Louvre Paris",
-     "toplam": 1045
+     "toplam": 1119
     },
     {
      "ad": "Hôtel Le Walt",
      "kategori": "konforlu",
      "arama": "Hotel Le Walt Paris",
-     "toplam": 471
+     "toplam": 838
     },
     {
      "ad": "Hôtel Bachaumont",
      "kategori": "konforlu",
      "arama": "Hotel Bachaumont Paris",
-     "toplam": 1164
+     "toplam": 758
     },
     {
      "ad": "Hôtel Fabric",
      "kategori": "konforlu",
      "arama": "Hotel Fabric Paris",
-     "toplam": 584
+     "toplam": 600
     },
     {
      "ad": "Hôtel du Cygne",
      "kategori": "ucuz",
      "arama": "Hôtel du Cygne Paris",
-     "toplam": 293,
-     "eski": true
+     "toplam": 293
     },
     {
      "ad": "Hôtel Chopin",
      "kategori": "ucuz",
      "arama": "Hotel Chopin Paris Passage Jouffroy",
-     "toplam": 325
+     "toplam": 314
     }
    ],
    "havalimani_ulasim": {
@@ -551,7 +546,7 @@
     "konforlu": {
      "ucus": 218,
      "transfer": 28,
-     "otel": 236,
+     "otel": 419,
      "bilet": 50,
      "ulasim": 15,
      "yemek": 140,
@@ -575,10 +570,8 @@
    "hikaye_video": "/img/hikaye/galatasaray-paris.mp4",
    "hikaye_not": "Ana sayfa hikâye görseli yapay zekâ ile üretildi (Higgsfield); bayraklar takım renklerinde, logosuz.",
    "uygun_plan": true,
-   "uyarilar": [
-    "Hôtel Bachaumont (Konforlu, 1164 €) üst sınıftaki Hôtel Regina Louvre (Lüks, 1045 €) otelinden pahalı"
-   ],
-   "robot_son_arama": "2026-12-16"
+   "uyarilar": [],
+   "robot_son_arama": "2026-12-23"
   }
  ],
  "kaynaklar": [

@@ -3,7 +3,7 @@
  "takim": "Fenerbahçe",
  "slug": "fenerbahce",
  "turnuva": "UEFA Şampiyonlar Ligi 2026-27 · lig aşaması",
- "guncellendi": "2026-12-16",
+ "guncellendi": "2026-12-23",
  "bilet": {
   "fiyat": 50,
   "yazi": "Deplasman tribünü biletleri Fenerbahçe üzerinden satılır. UEFA'nın deplasman bileti tavanı 2025-26'da 50 €'du; bu sezonun tavanını kulübün duyurusundan teyit et. İkinci el sitelerde (Viagogo vb.) fiyatlar 170 €'dan başlıyor ve deplasman tribününe giriş garanti değil.",
@@ -991,7 +991,7 @@
     {
      "ad": "The Palace",
      "kategori": "ikonik",
-     "toplam": 793,
+     "toplam": 833,
      "arama": "The Palace a Luxury Collection Hotel Madrid"
     },
     {
@@ -1006,7 +1006,7 @@
      "toplam": null,
      "arama": "Rosewood Villa Magna Madrid",
      "eski": true,
-     "kontrol": "2460 € bulundu, diğer otellerin ortancasının 6.2 katı: süit/özel oda olabilir, gösterilmiyor"
+     "kontrol": "2376 € bulundu, diğer otellerin ortancasının 6.0 katı: süit/özel oda olabilir, gösterilmiyor"
     },
     {
      "ad": "Catalonia Las Cortes",
@@ -1017,7 +1017,7 @@
     {
      "ad": "Hotel Preciados",
      "kategori": "konforlu",
-     "toplam": 418,
+     "toplam": 443,
      "arama": "Hotel Preciados Madrid"
     },
     {
@@ -1030,13 +1030,13 @@
     {
      "ad": "ibis Styles Madrid Prado",
      "kategori": "ucuz",
-     "toplam": 324,
+     "toplam": 311,
      "arama": "ibis Styles Madrid Prado"
     },
     {
      "ad": "Hotel Europa",
      "kategori": "ucuz",
-     "toplam": 219,
+     "toplam": 249,
      "arama": "Hotel Europa Calle del Carmen Madrid"
     }
    ],
@@ -1060,7 +1060,7 @@
     "ucuz": {
      "ucus": 332,
      "transfer": 0,
-     "otel": 110,
+     "otel": 125,
      "bilet": 50,
      "ulasim": 23,
      "yemek": 110,
@@ -1191,7 +1191,7 @@
    "hikaye_not": "Ana sayfa hikâye görseli yapay zekâ ile üretildi (Higgsfield); bayraklar takım renklerinde, logosuz.",
    "uygun_plan": true,
    "uyarilar": [],
-   "robot_son_arama": "2026-12-16"
+   "robot_son_arama": "2026-12-23"
   }
  ],
  "kaynaklar": [
@@ -1219,9 +1219,9 @@
  "robot": {
   "aciklama": "scripts/deplasman-fiyat.mjs: yaklaşan maçların uçak + otel fiyatını günceller (2 günde bir). Kişi başı bütçenin uçak ve otel kalemleri buradan hesaplanır; diğer kalemler elle.",
   "her_kac_gun": 2,
-  "son_arama": "2026-12-16",
+  "son_arama": "2026-12-23",
   "butce_payi_usd": 5,
-  "son_maliyet_usd": 0
+  "son_maliyet_usd": 0.04
  },
  "bagimsiz": "Bağımsız bir seyahat planlayıcısıyız; Fenerbahçe Spor Kulübü ile resmî bir bağımız yoktur. Kulüp adı yalnızca maç bilgisini belirtmek için kullanılır.",
  "renk": {
