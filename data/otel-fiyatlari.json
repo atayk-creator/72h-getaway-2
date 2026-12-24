@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-21T10:40:57.940Z",
+ "guncellendi": "2026-12-24T10:27:35.125Z",
  "kaynak": "Google Hotels (Apify: eiv/google-hotels-scraper)",
  "paraBirimi": "EUR",
  "konaklama": "Cuma giriş, Pazar çıkış, 2 gece, 2 yetişkin",
@@ -314,7 +314,8 @@
   "muc-torbrau": "ChgI1_-Hp-fZjYH2ARoLL2cvMXRkaDJ2eHoQAQ",
   "muc-cortiina": "ChgInYvQtfHw9Pi1ARoLL2cvMXRmbnJfODIQAQ",
   "muc-motel-one-sendlinger-tor": "ChgI8pbpuojlg7j4ARoLL2cvMXRoNmN0eTUQAQ",
-  "prn-parlament": "ChoI3s2ZheKko5jzARoNL2cvMTFjMms5ODZrYxAB"
+  "prn-parlament": "ChoI3s2ZheKko5jzARoNL2cvMTFjMms5ODZrYxAB",
+  "kiv-cosmos": "ChgI3Kvd4cf7856oARoLL2cvMXRjXzJsdzQQAQ"
  },
  "konum": {
   "dub-shelbourne": [
@@ -1067,7 +1068,7 @@
   ],
   "vno-astorija": [
    54.67741,
-   25.28745
+   25.28736
   ],
   "vno-stikliai": [
    54.68047,
@@ -1386,8 +1387,8 @@
    19.26946
   ],
   "skp-stone-bridge": [
-   41.99739,
-   21.43452
+   41.99738,
+   21.4346
   ],
   "skp-marriott": [
    41.99591,
@@ -1522,8 +1523,8 @@
    2.16589
   ],
   "bcn-catalonia-placa-catalunya": [
-   41.386379999999996,
-   2.1684200000000002
+   41.386410000000005,
+   2.1684
   ],
   "bcn-lloret-ramblas": [
    41.38485,
@@ -1564,34 +1565,38 @@
   "prn-parlament": [
    42.66547,
    21.16677
+  ],
+  "kiv-cosmos": [
+   47.01461,
+   28.853740000000002
   ]
  },
  "harcama": {
   "donem": "2026-11-28",
-  "usd": 22.23
+  "usd": 24.14
  },
  "sonCalisma": {
-  "tarih": "2026-12-21T10:40:57.940Z",
+  "tarih": "2026-12-24T10:27:35.125Z",
   "mod": "takvim",
-  "hafta_sonu": 8,
-  "kontrol": 2564,
-  "fiyatli": 1185,
-  "dogrulanamadi": 18,
-  "supheli": 41,
+  "hafta_sonu": 2,
+  "kontrol": 653,
+  "fiyatli": 529,
+  "dogrulanamadi": 12,
+  "supheli": 28,
   "vergi": {
-   "dahil": 48,
-   "eklendi": 1153,
-   "bilinmiyor": 42
+   "dahil": 25,
+   "eklendi": 518,
+   "bilinmiyor": 25
   },
-  "tahminiMaliyetUsd": 3.86,
+  "tahminiMaliyetUsd": 1.91,
   "butceAtlanan": 0
  },
  "apifyKullanim": {
-  "usd": 26.85,
+  "usd": 29.49,
   "sinir": 100,
   "donemBasi": "2026-11-28",
   "donemSonu": "2026-12-27",
-  "kontrol": "2026-12-21T10:40:57.940Z"
+  "kontrol": "2026-12-24T10:27:35.125Z"
  },
  "olcumler": [
   {
@@ -1740,6 +1745,13 @@
    "sorgu": 1288,
    "usd": 3.79,
    "sorguBasi": 0.00294
+  },
+  {
+   "robot": "otel",
+   "t": "2026-12-24T10:27:35.125Z",
+   "sorgu": 637,
+   "usd": 1.8,
+   "sorguBasi": 0.00283
   }
  ],
  "sehirler": {
