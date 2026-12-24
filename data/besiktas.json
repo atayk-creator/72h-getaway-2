@@ -7,7 +7,7 @@
   "a": "#FFFFFF",
   "b": "#111111"
  },
- "guncellendi": "2026-12-17",
+ "guncellendi": "2026-12-24",
  "bilet": {
   "fiyat": 50,
   "yazi": "Deplasman tribünü biletleri kulüp üzerinden satılır. UEFA'nın deplasman bileti tavanı 2025-26'da 50 €'du; bu sezonun tavanını kulübün duyurusundan teyit et. İkinci el sitelerde fiyatlar çok daha yüksek ve deplasman tribününe giriş garanti değil.",
@@ -16,9 +16,9 @@
  "robot": {
   "aciklama": "scripts/deplasman-fiyat.mjs: yaklaşan maçların uçak + otel (+ tren) fiyatını 2 günde bir günceller.",
   "her_kac_gun": 2,
-  "son_arama": "2026-12-17",
+  "son_arama": "2026-12-24",
   "butce_payi_usd": 5,
-  "son_maliyet_usd": 0.02
+  "son_maliyet_usd": 0
  },
  "bagimsiz": "Bağımsız bir seyahat planlayıcısıyız; Beşiktaş Jimnastik Kulübü ile resmî bir bağımız yoktur. Kulüp adı yalnızca maç bilgisini belirtmek için kullanılır.",
  "maclar": [
@@ -463,25 +463,25 @@
      "ad": "Cleopatra Hotel",
      "kategori": "konforlu",
      "arama": "Cleopatra Hotel Nicosia",
-     "toplam": 266
+     "toplam": 193
     },
     {
      "ad": "Classic Hotel",
      "kategori": "konforlu",
      "arama": "Classic Hotel Nicosia",
-     "toplam": 316
+     "toplam": 285
     },
     {
      "ad": "Centrum Hotel",
      "kategori": "konforlu",
      "arama": "Centrum Hotel Nicosia",
-     "toplam": 202
+     "toplam": 198
     },
     {
      "ad": "Asty Hotel",
      "kategori": "ucuz",
      "arama": "Asty Hotel Nicosia",
-     "toplam": 151
+     "toplam": 139
     },
     {
      "ad": "Castelli Hotel",
@@ -605,7 +605,7 @@
     "konforlu": {
      "ucus": 256,
      "transfer": 16,
-     "otel": 101,
+     "otel": 99,
      "bilet": 50,
      "ulasim": 20,
      "yemek": 100,
@@ -614,7 +614,7 @@
     "ucuz": {
      "ucus": 256,
      "transfer": 16,
-     "otel": 76,
+     "otel": 70,
      "bilet": 50,
      "ulasim": 20,
      "yemek": 75,
@@ -633,7 +633,7 @@
    "foto_kaynak": "Unsplash · Maria Krasnova",
    "foto_alt": "Lefkoşa eski şehirde bir sokak",
    "foto_url": "https://unsplash.com/photos/VABDpI77JI0",
-   "robot_son_arama": "2026-12-17"
+   "robot_son_arama": "2026-12-24"
   }
  ],
  "kaynaklar": [
