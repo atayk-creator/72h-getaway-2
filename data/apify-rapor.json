@@ -1,85 +1,30 @@
 {
- "olusturuldu": "2026-12-21T12:16:12.302Z",
+ "olusturuldu": "2026-12-28T13:38:17.870Z",
  "donem": {
-  "baslangic": "2026-11-28T00:00:00.000Z",
-  "bitis": "2026-12-27T23:59:59.999Z"
+  "baslangic": "2026-12-28T00:00:00.000Z",
+  "bitis": "2027-01-27T23:59:59.999Z"
  },
- "harcanan_usd": 26.85,
+ "harcanan_usd": 1.82,
  "sinir_usd": 100,
- "kalan_usd": 73.15,
- "calismalar_usd": 26.78,
- "depolama_ve_diger_usd": 0.06,
- "calisma_sayisi": 368,
+ "kalan_usd": 98.18,
+ "calismalar_usd": 1.82,
+ "depolama_ve_diger_usd": 0,
+ "calisma_sayisi": 2,
  "robotlar": [
   {
    "ad": "Otel fiyat robotu (Cuma-Pazar fiyatları)",
-   "usd": 21.06,
-   "calisma": 30,
+   "usd": 1.82,
+   "calisma": 2,
    "aktorler": {
-    "eiv~google-hotels-scraper": 21.07
-   }
-  },
-  {
-   "ad": "Deplasman fiyat robotu (takımlar ve Noel)",
-   "usd": 2.51,
-   "calisma": 240,
-   "aktorler": {
-    "eiv~google-hotels-scraper": 1.23,
-    "eiv~google-flights-scraper": 1.22,
-    "jindrich.bar~oebb-ticket-scraper": 0,
-    "jindrich.bar~deutsche-bahn-ticket-scraper": 0
-   }
-  },
-  {
-   "ad": "Uçak fiyat robotu (İstanbul çıkışlı, Cuma sabah - Pazar akşam)",
-   "usd": 2.29,
-   "calisma": 69,
-   "aktorler": {
-    "eiv~google-flights-scraper": 2.28
-   }
-  },
-  {
-   "ad": "Restoran robotu (Google Maps)",
-   "usd": 0.91,
-   "calisma": 28,
-   "aktorler": {
-    "compass~crawler-google-places": 0.91
-   }
-  },
-  {
-   "ad": "Plan PDF rehberleri",
-   "usd": 0.01,
-   "calisma": 1,
-   "aktorler": {
-    "eiv~google-flights-scraper": 0.01
+    "eiv~google-hotels-scraper": 1.83
    }
   }
  ],
  "aktorler": [
   {
    "ad": "eiv~google-hotels-scraper",
-   "usd": 22.3,
-   "calisma": 96
-  },
-  {
-   "ad": "eiv~google-flights-scraper",
-   "usd": 3.53,
-   "calisma": 217
-  },
-  {
-   "ad": "compass~crawler-google-places",
-   "usd": 0.91,
-   "calisma": 28
-  },
-  {
-   "ad": "jindrich.bar~deutsche-bahn-ticket-scraper",
-   "usd": 0.04,
-   "calisma": 12
-  },
-  {
-   "ad": "jindrich.bar~oebb-ticket-scraper",
-   "usd": 0,
-   "calisma": 15
+   "usd": 1.82,
+   "calisma": 2
   }
  ]
 }
