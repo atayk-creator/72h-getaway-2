@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-24T10:27:35.125Z",
+ "guncellendi": "2026-12-28T11:37:39.886Z",
  "kaynak": "Google Hotels (Apify: eiv/google-hotels-scraper)",
  "paraBirimi": "EUR",
  "konaklama": "Cuma giriş, Pazar çıkış, 2 gece, 2 yetişkin",
@@ -1572,31 +1572,31 @@
   ]
  },
  "harcama": {
-  "donem": "2026-11-28",
-  "usd": 24.14
+  "donem": "2026-12-28",
+  "usd": 1.91
  },
  "sonCalisma": {
-  "tarih": "2026-12-24T10:27:35.125Z",
+  "tarih": "2026-12-28T11:37:39.886Z",
   "mod": "takvim",
   "hafta_sonu": 2,
-  "kontrol": 653,
-  "fiyatli": 529,
-  "dogrulanamadi": 12,
-  "supheli": 28,
+  "kontrol": 651,
+  "fiyatli": 552,
+  "dogrulanamadi": 13,
+  "supheli": 18,
   "vergi": {
-   "dahil": 25,
-   "eklendi": 518,
-   "bilinmiyor": 25
+   "dahil": 26,
+   "eklendi": 525,
+   "bilinmiyor": 32
   },
   "tahminiMaliyetUsd": 1.91,
   "butceAtlanan": 0
  },
  "apifyKullanim": {
-  "usd": 29.49,
+  "usd": 1.82,
   "sinir": 100,
-  "donemBasi": "2026-11-28",
-  "donemSonu": "2026-12-27",
-  "kontrol": "2026-12-24T10:27:35.125Z"
+  "donemBasi": "2026-12-28",
+  "donemSonu": "2027-01-27",
+  "kontrol": "2026-12-28T11:37:39.886Z"
  },
  "olcumler": [
   {
@@ -1752,6 +1752,13 @@
    "sorgu": 637,
    "usd": 1.8,
    "sorguBasi": 0.00283
+  },
+  {
+   "robot": "otel",
+   "t": "2026-12-28T11:37:39.886Z",
+   "sorgu": 635,
+   "usd": 1.82,
+   "sorguBasi": 0.00287
   }
  ],
  "sehirler": {
