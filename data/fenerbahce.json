@@ -3,7 +3,7 @@
  "takim": "Fenerbahçe",
  "slug": "fenerbahce",
  "turnuva": "UEFA Şampiyonlar Ligi 2026-27 · lig aşaması",
- "guncellendi": "2026-12-23",
+ "guncellendi": "2026-12-30",
  "bilet": {
   "fiyat": 50,
   "yazi": "Deplasman tribünü biletleri Fenerbahçe üzerinden satılır. UEFA'nın deplasman bileti tavanı 2025-26'da 50 €'du; bu sezonun tavanını kulübün duyurusundan teyit et. İkinci el sitelerde (Viagogo vb.) fiyatlar 170 €'dan başlıyor ve deplasman tribününe giriş garanti değil.",
@@ -954,29 +954,35 @@
    "vize": "Schengen vizesi yeterli.",
    "ucus": {
     "oneri": {
-     "fiyat": 332,
-     "havayolu": "Air Europa",
+     "fiyat": 556,
+     "havayolu": "Pegasus",
      "aktarma": 0,
      "havalimani": "Madrid (MAD)",
-     "gidis": "Salı IST 16:45 → MAD 19:00 (UX1684)",
+     "gidis": "Salı SAW 11:30 → MAD 14:00 (PC1101)",
      "donus": "Perşembe MAD 09:10 → IST 14:55"
     },
     "secenekler": [
      {
-      "fiyat": 332,
+      "fiyat": 556,
+      "havayolu": "Pegasus",
+      "havalimani": "Madrid",
+      "not": "Salı SAW 11:30 → MAD 14:00"
+     },
+     {
+      "fiyat": 565,
       "havayolu": "Air Europa",
       "havalimani": "Madrid",
       "not": "Salı IST 16:45 → MAD 19:00"
      },
      {
-      "fiyat": 355,
-      "havayolu": "Pegasus",
+      "fiyat": 629,
+      "havayolu": "THY",
       "havalimani": "Madrid",
-      "not": "Salı SAW 11:30 → MAD 14:00"
+      "not": "Salı IST 10:25 → MAD 13:05"
      }
     ],
-    "seviye": "normal",
-    "normal_aralik": "140–225 €"
+    "seviye": "dusuk",
+    "normal_aralik": "175–335 €"
    },
    "havalimani_ulasim": {
     "fiyat": 0,
@@ -991,33 +997,31 @@
     {
      "ad": "The Palace",
      "kategori": "ikonik",
-     "toplam": 833,
+     "toplam": 834,
      "arama": "The Palace a Luxury Collection Hotel Madrid"
     },
     {
      "ad": "Gran Hotel Inglés",
      "kategori": "pahali",
-     "toplam": 635,
+     "toplam": 581,
      "arama": "Gran Hotel Ingles Madrid"
     },
     {
      "ad": "Rosewood Villa Magna",
      "kategori": "pahali",
-     "toplam": null,
-     "arama": "Rosewood Villa Magna Madrid",
-     "eski": true,
-     "kontrol": "2376 € bulundu, diğer otellerin ortancasının 6.0 katı: süit/özel oda olabilir, gösterilmiyor"
+     "toplam": 2216,
+     "arama": "Rosewood Villa Magna Madrid"
     },
     {
      "ad": "Catalonia Las Cortes",
      "kategori": "konforlu",
-     "toplam": 396,
+     "toplam": 434,
      "arama": "Catalonia Las Cortes Madrid"
     },
     {
      "ad": "Hotel Preciados",
      "kategori": "konforlu",
-     "toplam": 443,
+     "toplam": 450,
      "arama": "Hotel Preciados Madrid"
     },
     {
@@ -1030,14 +1034,15 @@
     {
      "ad": "ibis Styles Madrid Prado",
      "kategori": "ucuz",
-     "toplam": 311,
+     "toplam": 315,
      "arama": "ibis Styles Madrid Prado"
     },
     {
      "ad": "Hotel Europa",
      "kategori": "ucuz",
      "toplam": 249,
-     "arama": "Hotel Europa Calle del Carmen Madrid"
+     "arama": "Hotel Europa Calle del Carmen Madrid",
+     "eski": true
     }
    ],
    "gezi": [
@@ -1049,16 +1054,16 @@
    ],
    "butce": {
     "konforlu": {
-     "ucus": 332,
+     "ucus": 556,
      "transfer": 0,
-     "otel": 198,
+     "otel": 217,
      "bilet": 50,
      "ulasim": 23,
      "yemek": 150,
      "gezi": 33
     },
     "ucuz": {
-     "ucus": 332,
+     "ucus": 556,
      "transfer": 0,
      "otel": 125,
      "bilet": 50,
@@ -1190,8 +1195,10 @@
    "hikaye_video": "/img/hikaye/fenerbahce-madrid.mp4",
    "hikaye_not": "Ana sayfa hikâye görseli yapay zekâ ile üretildi (Higgsfield); bayraklar takım renklerinde, logosuz.",
    "uygun_plan": true,
-   "uyarilar": [],
-   "robot_son_arama": "2026-12-23"
+   "uyarilar": [
+    "Rosewood Villa Magna (Lüks, 2216 €) üst sınıftaki The Palace (İkonik, 834 €) otelinden pahalı"
+   ],
+   "robot_son_arama": "2026-12-30"
   }
  ],
  "kaynaklar": [
@@ -1219,9 +1226,9 @@
  "robot": {
   "aciklama": "scripts/deplasman-fiyat.mjs: yaklaşan maçların uçak + otel fiyatını günceller (2 günde bir). Kişi başı bütçenin uçak ve otel kalemleri buradan hesaplanır; diğer kalemler elle.",
   "her_kac_gun": 2,
-  "son_arama": "2026-12-23",
+  "son_arama": "2026-12-30",
   "butce_payi_usd": 5,
-  "son_maliyet_usd": 0.04
+  "son_maliyet_usd": 0.01
  },
  "bagimsiz": "Bağımsız bir seyahat planlayıcısıyız; Fenerbahçe Spor Kulübü ile resmî bir bağımız yoktur. Kulüp adı yalnızca maç bilgisini belirtmek için kullanılır.",
  "renk": {

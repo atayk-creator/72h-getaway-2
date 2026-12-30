@@ -7,7 +7,7 @@
   "a": "#FDB912",
   "b": "#A90432"
  },
- "guncellendi": "2026-12-23",
+ "guncellendi": "2026-12-30",
  "bilet": {
   "fiyat": 50,
   "yazi": "Deplasman tribünü biletleri kulüp üzerinden satılır. UEFA'nın deplasman bileti tavanı 2025-26'da 50 €'du; bu sezonun tavanını kulübün duyurusundan teyit et. İkinci el sitelerde fiyatlar çok daha yüksek ve deplasman tribününe giriş garanti değil.",
@@ -16,9 +16,9 @@
  "robot": {
   "aciklama": "scripts/deplasman-fiyat.mjs: yaklaşan maçların uçak + otel (+ tren) fiyatını 2 günde bir günceller.",
   "her_kac_gun": 2,
-  "son_arama": "2026-12-23",
+  "son_arama": "2026-12-30",
   "butce_payi_usd": 5,
-  "son_maliyet_usd": 0.02
+  "son_maliyet_usd": 0.04
  },
  "bagimsiz": "Bağımsız bir seyahat planlayıcısıyız; Galatasaray Spor Kulübü ile resmî bir bağımız yoktur. Kulüp adı yalnızca maç bilgisini belirtmek için kullanılır.",
  "maclar": [
@@ -318,84 +318,73 @@
    ],
    "ucus": {
     "oneri": {
-     "fiyat": 218,
-     "havayolu": "Air Serbia",
-     "aktarma": 1,
-     "havalimani": "Charles de Gaulle (CDG)",
-     "gidis": "Salı IST 05:25 → CDG 20:40 (JU427, JU242)",
-     "donus": "Perşembe CDG 10:00 → IST 17:00"
+     "fiyat": 416,
+     "havayolu": "Pegasus",
+     "aktarma": 0,
+     "havalimani": "Orly (ORY)",
+     "gidis": "Salı SAW 09:00 → ORY 10:45 (PC1133)",
+     "donus": "Perşembe ORY 11:50 → SAW 17:20"
     },
     "secenekler": [
      {
-      "fiyat": 205,
-      "havayolu": "TAROM",
+      "fiyat": 344,
+      "havayolu": "AJet",
       "havalimani": "Charles de Gaulle",
-      "not": "Salı IST 11:40 → CDG 15:30 · 1 aktarma"
+      "not": "Salı SAW 10:50 → CDG 12:45"
      },
      {
-      "fiyat": 209,
-      "havayolu": "Air Serbia",
-      "havalimani": "Charles de Gaulle",
-      "not": "Salı IST 05:25 → CDG 09:10 · 1 aktarma"
+      "fiyat": 385,
+      "havayolu": "Pegasus",
+      "havalimani": "Orly",
+      "not": "Salı SAW 12:55 → ORY 14:40"
      },
      {
-      "fiyat": 302,
-      "havayolu": "LOT",
-      "havalimani": "Charles de Gaulle",
-      "not": "Salı IST 15:00 → CDG 22:45 · 1 aktarma"
-     },
-     {
-      "fiyat": 312,
-      "havayolu": "Croatia",
-      "havalimani": "Charles de Gaulle",
-      "not": "Salı IST 21:30 → CDG 10:30 · 2 aktarma"
-     },
-     {
-      "fiyat": 332,
+      "fiyat": 487,
       "havayolu": "THY",
       "havalimani": "Charles de Gaulle",
-      "not": "Salı IST 08:10 → CDG 18:45 · 1 aktarma"
+      "not": "Salı IST 15:30 → CDG 17:15"
      },
      {
-      "fiyat": 368,
-      "havayolu": "KLM",
+      "fiyat": 680,
+      "havayolu": "Air France",
       "havalimani": "Charles de Gaulle",
-      "not": "Salı IST 18:00 → CDG 21:55 · 1 aktarma"
+      "not": "Salı IST 07:15 → CDG 09:00"
      }
     ],
-    "seviye": "normal",
-    "normal_aralik": "175–380 €"
+    "seviye": "dusuk",
+    "normal_aralik": "165–415 €"
    },
    "oteller": [
     {
      "ad": "Mandarin Oriental Lutetia",
      "kategori": "ikonik",
      "arama": "Mandarin Oriental Lutetia Paris",
-     "toplam": 3648
+     "toplam": 3705
     },
     {
      "ad": "Le Meurice",
      "kategori": "pahali",
      "arama": "Hotel Le Meurice Paris",
-     "toplam": 3042
+     "toplam": 3081
     },
     {
      "ad": "Hôtel Regina Louvre",
      "kategori": "pahali",
      "arama": "Hotel Regina Louvre Paris",
-     "toplam": 1119
+     "toplam": 1062
     },
     {
      "ad": "Hôtel Le Walt",
      "kategori": "konforlu",
      "arama": "Hotel Le Walt Paris",
-     "toplam": 838
+     "toplam": 838,
+     "eski": true
     },
     {
      "ad": "Hôtel Bachaumont",
      "kategori": "konforlu",
      "arama": "Hotel Bachaumont Paris",
-     "toplam": 758
+     "toplam": 1283
     },
     {
      "ad": "Hôtel Fabric",
@@ -407,13 +396,14 @@
      "ad": "Hôtel du Cygne",
      "kategori": "ucuz",
      "arama": "Hôtel du Cygne Paris",
-     "toplam": 293
+     "toplam": 293,
+     "eski": true
     },
     {
      "ad": "Hôtel Chopin",
      "kategori": "ucuz",
      "arama": "Hotel Chopin Paris Passage Jouffroy",
-     "toplam": 314
+     "toplam": 342
     }
    ],
    "havalimani_ulasim": {
@@ -544,7 +534,7 @@
    ],
    "butce": {
     "konforlu": {
-     "ucus": 218,
+     "ucus": 416,
      "transfer": 28,
      "otel": 419,
      "bilet": 50,
@@ -553,7 +543,7 @@
      "gezi": 40
     },
     "ucuz": {
-     "ucus": 205,
+     "ucus": 344,
      "transfer": 28,
      "otel": 147,
      "bilet": 50,
@@ -570,8 +560,10 @@
    "hikaye_video": "/img/hikaye/galatasaray-paris.mp4",
    "hikaye_not": "Ana sayfa hikâye görseli yapay zekâ ile üretildi (Higgsfield); bayraklar takım renklerinde, logosuz.",
    "uygun_plan": true,
-   "uyarilar": [],
-   "robot_son_arama": "2026-12-23"
+   "uyarilar": [
+    "Hôtel Bachaumont (Konforlu, 1283 €) üst sınıftaki Hôtel Regina Louvre (Lüks, 1062 €) otelinden pahalı"
+   ],
+   "robot_son_arama": "2026-12-30"
   }
  ],
  "kaynaklar": [
