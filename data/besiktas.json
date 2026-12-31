@@ -7,7 +7,7 @@
   "a": "#FFFFFF",
   "b": "#111111"
  },
- "guncellendi": "2026-12-24",
+ "guncellendi": "2026-12-31",
  "bilet": {
   "fiyat": 50,
   "yazi": "Deplasman tribünü biletleri kulüp üzerinden satılır. UEFA'nın deplasman bileti tavanı 2025-26'da 50 €'du; bu sezonun tavanını kulübün duyurusundan teyit et. İkinci el sitelerde fiyatlar çok daha yüksek ve deplasman tribününe giriş garanti değil.",
@@ -16,7 +16,7 @@
  "robot": {
   "aciklama": "scripts/deplasman-fiyat.mjs: yaklaşan maçların uçak + otel (+ tren) fiyatını 2 günde bir günceller.",
   "her_kac_gun": 2,
-  "son_arama": "2026-12-24",
+  "son_arama": "2026-12-31",
   "butce_payi_usd": 5,
   "son_maliyet_usd": 0
  },
@@ -456,8 +456,7 @@
      "ad": "Hilton Nicosia",
      "kategori": "pahali",
      "arama": "Hilton Nicosia",
-     "toplam": 360,
-     "eski": true
+     "toplam": 329
     },
     {
      "ad": "Cleopatra Hotel",
@@ -469,13 +468,13 @@
      "ad": "Classic Hotel",
      "kategori": "konforlu",
      "arama": "Classic Hotel Nicosia",
-     "toplam": 285
+     "toplam": 286
     },
     {
      "ad": "Centrum Hotel",
      "kategori": "konforlu",
      "arama": "Centrum Hotel Nicosia",
-     "toplam": 198
+     "toplam": 219
     },
     {
      "ad": "Asty Hotel",
@@ -605,7 +604,7 @@
     "konforlu": {
      "ucus": 256,
      "transfer": 16,
-     "otel": 99,
+     "otel": 110,
      "bilet": 50,
      "ulasim": 20,
      "yemek": 100,
@@ -633,7 +632,7 @@
    "foto_kaynak": "Unsplash · Maria Krasnova",
    "foto_alt": "Lefkoşa eski şehirde bir sokak",
    "foto_url": "https://unsplash.com/photos/VABDpI77JI0",
-   "robot_son_arama": "2026-12-24"
+   "robot_son_arama": "2026-12-31"
   }
  ],
  "kaynaklar": [
